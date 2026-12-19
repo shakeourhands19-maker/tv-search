@@ -1,0 +1,51 @@
+name: アーティストの追加・削除
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  manage:
+    # リポジトリの持ち主が立てた「追加:」「削除:」の Issue だけを処理する
+    if: >-
+      github.event.issue.user.login == github.repository_owner &&
+      (startsWith(github.event.issue.title, '追加') || startsWith(github.event.issue.title, '削除'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests beautifulsoup4
+      - name: 設定を更新
+        id: manage
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+        run: python scraper/manage.py
+      - name: データを取り直す
+        run: python scraper/fetch.py
+      - name: コミット
+        env:
+          MSG: ${{ steps.manage.outputs.msg }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add config docs/data
+          git diff --cached --quiet || git commit -m "$MSG"
+          git pull --rebase origin main
+          git push
+      - name: Issue を閉じる
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MSG: ${{ steps.manage.outputs.msg }}
+          NUM: ${{ github.event.issue.number }}
+        run: gh issue close "$NUM" -R "$GITHUB_REPOSITORY" -c "$MSG 検索ページに反映しました（数分でページに出ます）。"

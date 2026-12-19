@@ -31,7 +31,7 @@ DEBUG_DIR = os.path.join(ROOT, "debug")
 JST = dt.timezone(dt.timedelta(hours=9))
 NOW = dt.datetime.now(JST)
 DAYS_AHEAD = 8
-DETAIL_LIMIT = 120
+DETAIL_LIMIT = 180
 DELAY = 1.2  # 秒。相手サイトに負担をかけないための間隔
 UA = "Mozilla/5.0 (personal tv-search bot; GitHub Actions; 1-3 runs/day)"
 
@@ -203,76 +203,47 @@ def match_artist(text, artist):
 
 
 # ---------------------------------------------------------------- 1. Gガイド 札幌
-def gg_parse_grid(html, date):
+def gg_station_name(raw, band):
+    name = re.sub(r"^\d+\s*", "", clean(raw))
+    name = re.sub(r"[\d.．…]+$", "", name).strip()
+    if band == "地上波":
+        return canon_station(name) or name
+    return name
+
+
+def gg_parse_grid(html, date, band="地上波"):
     soup = BeautifulSoup(html, "html.parser")
-    anchors = [a for a in soup.find_all("a", href=True) if "/tv_events/" in a["href"]]
-
-    # チャンネル列の見出し（ページ上部に出てくる順）
-    header_names = []
-    for el in soup.find_all(string=True):
-        st = canon_station(el)
-        txt = clean(el)
-        if st and len(txt) <= 12 and st not in header_names:
-            header_names.append(st)
-        if len(header_names) >= 7:
-            break
-
+    headers = [gg_station_name(li.get_text(" "), band) for li in soup.select("li.js_channel.topmost")]
     entries = []
-    for a in anchors:
-        url = urllib.parse.urljoin(GG_BASE, a["href"])
-        m = re.search(r"/tv_events/([^?/#]+)", url)
-        if not m:
+    for ul in soup.select("ul[id^=program_line_]"):
+        try:
+            idx = int(ul["id"].rsplit("_", 1)[1]) - 1
+        except ValueError:
             continue
-        eid = m.group(1)
-        full = clean(a.get_text(" "))
-        pt, pd = a.find(class_="program_title"), a.find(class_="program_detail")
-        if pt:
-            title = clean(pt.get_text(" "))
+        station = headers[idx] if 0 <= idx < len(headers) else None
+        for li in ul.find_all("li", recursive=False):
+            a = li.find("a", href=re.compile(r"/tv_events/"))
+            if not a:
+                continue
+            url = urllib.parse.urljoin(GG_BASE, a["href"])
+            m = re.search(r"/tv_events/([^?/#]+)", url)
+            if not m:
+                continue
+            pt, pd = a.find(class_="program_title"), a.find(class_="program_detail")
+            full = clean(a.get_text(" "))
+            title = clean(pt.get_text(" ")) if pt else full[:60]
             desc = clean(pd.get_text(" ")) if pd else ""
-        else:
-            parts = [clean(x.get_text(" ")) for x in a.find_all("p") if clean(x.get_text(" "))]
-            title = parts[0] if parts else full[:60]
-            desc = full[len(title):].strip() if full.startswith(title) else full
-
-        start = end = None
-        station = None
-        node = a
-        for _ in range(6):
-            if node is None:
-                break
-            attrs = getattr(node, "attrs", {}) or {}
-            for k, v in attrs.items():
-                v = v if isinstance(v, str) else " ".join(v)
-                if re.fullmatch(r"\d{12}", v or ""):
-                    if k in ("s", "data-start", "data-s", "start", "data-start-time") and not start:
-                        start = dt.datetime.strptime(v, "%Y%m%d%H%M").replace(tzinfo=JST)
-                    if k in ("e", "data-end", "data-e", "end", "data-end-time") and not end:
-                        end = dt.datetime.strptime(v, "%Y%m%d%H%M").replace(tzinfo=JST)
-            node = node.parent
-
-        # 列の位置からチャンネルを推定
-        node = a
-        for _ in range(8):
-            p = node.parent if node is not None else None
-            if p is None:
-                break
-            sibs = [c for c in p.find_all(recursive=False) if c.find("a", href=re.compile(r"/tv_events/"))]
-            if header_names and len(sibs) == len(header_names) and node in sibs:
-                station = header_names[sibs.index(node)]
-                break
-            node = p
-
-        if not start:
-            tm = re.match(r"^(\d{1,2}):(\d{2})", full)
-            if tm:
-                start = make_dt(date.year, date.month, date.day, tm.group(1), tm.group(2))
-
-        entries.append({
-            "id": eid, "url": url, "title": title, "desc": desc[:400],
-            "start": start.isoformat() if start else None,
-            "end": end.isoformat() if end else None,
-            "date": date.isoformat(), "station": station, "detail": "",
-        })
+            start = end = None
+            if re.fullmatch(r"\d{12}", li.get("s", "")):
+                start = dt.datetime.strptime(li["s"], "%Y%m%d%H%M").replace(tzinfo=JST)
+            if re.fullmatch(r"\d{12}", li.get("e", "")):
+                end = dt.datetime.strptime(li["e"], "%Y%m%d%H%M").replace(tzinfo=JST)
+            entries.append({
+                "id": m.group(1), "url": url, "title": title, "desc": desc[:400],
+                "start": start.isoformat() if start else None,
+                "end": end.isoformat() if end else None,
+                "date": date.isoformat(), "station": station, "band": band, "detail": "",
+            })
     return entries
 
 
@@ -297,20 +268,26 @@ def gg_parse_detail(html):
     return info
 
 
+GG_BS = "https://bangumi.org/epg/bs?broad_cast_date={date}"
+
+
 def collect_epg():
     entries = {}
-    ok_days = 0
-    for i in range(DAYS_AHEAD):
-        day = (NOW - dt.timedelta(hours=5)).date() + dt.timedelta(days=i)  # 番組表の1日は朝5時始まり
-        html = fetch(GG_GRID.format(date=day.strftime("%Y%m%d")), debug_name="gguide_grid" if i == 0 else None)
-        if not html:
-            continue
-        got = gg_parse_grid(html, day)
-        if got:
-            ok_days += 1
-        for e in got:
-            entries.setdefault(e["id"], e)
-    status("Gガイド 札幌番組表", ok_days > 0, len(entries), f"{ok_days}/{DAYS_AHEAD}日分")
+    for band, tmpl, dbg in (("地上波", GG_GRID, "gguide_grid"), ("BS", GG_BS, "gguide_bs")):
+        ok_days = 0
+        n0 = len(entries)
+        for i in range(DAYS_AHEAD):
+            day = (NOW - dt.timedelta(hours=5)).date() + dt.timedelta(days=i)  # 番組表の1日は朝5時始まり
+            html = fetch(tmpl.format(date=day.strftime("%Y%m%d")), debug_name=dbg if i == 0 else None)
+            if not html:
+                continue
+            got = gg_parse_grid(html, day, band)
+            if got:
+                ok_days += 1
+            for e in got:
+                entries.setdefault(e["id"], e)
+        status(f"Gガイド 番組表（{'札幌 地上波' if band == '地上波' else 'BS'}）", ok_days > 0,
+               len(entries) - n0, f"{ok_days}/{DAYS_AHEAD}日分")
     return list(entries.values())
 
 
@@ -593,8 +570,11 @@ def epg_text(e):
 def find_epg_match(epg, title, station, start_iso):
     start = dt.datetime.fromisoformat(start_iso)
     best = None
+    band = "BS" if station == "BS" else "地上波"
     for e in epg:
-        if station and e.get("station") and e["station"] != station:
+        if e.get("band", "地上波") != band:
+            continue
+        if band == "地上波" and station and e.get("station") and e["station"] != station:
             continue
         ed = dt.datetime.fromisoformat(e["start"]) if e.get("start") else dt.datetime.fromisoformat(e["date"] + "T05:00:00+09:00")
         if not (start - dt.timedelta(days=1) <= ed <= start + dt.timedelta(days=14)):
@@ -614,7 +594,7 @@ def epg_item(e, artist_id, terms, source, note=""):
         "desc": (e["desc"] or "")[:200], "station": e.get("station"),
         "start": e.get("start"), "end": e.get("end"), "date": e["date"],
         "url": e["url"], "terms": terms, "sources": [source], "notes": [note] if note else [],
-        "epg_id": e["id"],
+        "epg_id": e["id"], "band": e.get("band", "地上波"),
     }
 
 
@@ -646,12 +626,12 @@ def build(cfg, epg, official, show_hits):
 
     # B. 公式スケジュール・テレ東（キー局の情報）→ 札幌の番組表と照合
     for o in official:
-        if o["sapporo_station"] == "BS":
+        if o["sapporo_station"] == "BS" and not find_epg_match(epg, o["title"], "BS", o["start"]):
             key = (o["artist"], "bs", norm(o["title"]), o["start"][:10])
             add(key, {"artist": o["artist"], "status": "bs", "title": o["title"], "desc": "",
                       "station": "BS", "start": o["start"] if o["has_time"] else None, "end": o["end"],
                       "date": o["start"][:10], "url": o["url"], "terms": [], "sources": [o["source"]],
-                      "notes": ["BS放送（札幌でもBSアンテナがあれば視聴可）"]})
+                      "notes": ["BS番組表ではまだ確認できていません"], "band": "BS"})
             continue
         e = find_epg_match(epg, o["title"], o["sapporo_station"], o["start"])
         if e:
@@ -663,7 +643,7 @@ def build(cfg, epg, official, show_hits):
             add(key, {"artist": o["artist"], "status": "key_only", "title": o["title"], "desc": "",
                       "station": o["sapporo_station"], "start": o["start"] if o["has_time"] else None,
                       "end": o["end"], "date": o["start"][:10], "url": o["url"], "terms": [],
-                      "sources": [o["source"]],
+                      "sources": [o["source"]], "band": "地上波",
                       "notes": ["東京での放送日時。札幌の番組表ではまだ確認できていません（時差放送・未放送の可能性）"]})
 
     # C. 歌番組の公式サイトに名前がある → 札幌での次回放送に付ける
@@ -683,7 +663,7 @@ def build(cfg, epg, official, show_hits):
             add((h["artist"], "show", h["show"]["name"]), {
                 "artist": h["artist"], "status": "show_site", "title": h["show"]["name"], "desc": "",
                 "station": None, "start": None, "end": None, "date": NOW.date().isoformat(),
-                "url": h["show"]["url"], "terms": h["terms"], "sources": ["番組公式サイト"],
+                "url": h["show"]["url"], "terms": h["terms"], "sources": ["番組公式サイト"], "band": "地上波",
                 "notes": [note + "。札幌の番組表に該当回が見つかりません"]})
 
     out = list(items.values())
@@ -742,7 +722,7 @@ def main():
     with open(os.path.join(OUT_DIR, "results.json"), "w", encoding="utf-8") as f:
         json.dump(result, f, ensure_ascii=False, indent=1)
     slim = [{"t": e["title"], "d": (e["desc"] + " " + e.get("detail", "")[:300]).strip()[:500],
-             "s": e.get("start"), "dt": e["date"], "st": e.get("station"), "u": e["url"]} for e in epg]
+             "s": e.get("start"), "dt": e["date"], "st": e.get("station"), "b": e.get("band", "地上波"), "u": e["url"]} for e in epg]
     with open(os.path.join(OUT_DIR, "epg.json"), "w", encoding="utf-8") as f:
         json.dump({"updated_at": NOW.isoformat(), "programs": slim}, f, ensure_ascii=False)
     log(f"items={len(items)} epg={len(epg)}")

@@ -55,6 +55,16 @@
   .news li, .srcs li { margin: 6px 0; font-size: 13px; }
   .ng { color: #d92d20; } .okc { color: var(--ok); }
   ul { padding-left: 18px; margin: 6px 0; }
+  .chips.bands { padding-top: 2px; }
+  .chips.bands .chip { padding: 4px 12px; font-size: 13px; }
+  .chip.custom::before { content: "☆ "; }
+  .addrow { display: flex; gap: 6px; margin: 10px 0 6px; }
+  .addrow input { flex: 1; font-size: 16px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--ink); }
+  .btn { border: 0; border-radius: 8px; padding: 8px 12px; font-size: 14px; font-weight: 700; background: var(--brand); color: #fff; cursor: pointer; text-decoration: none; display: inline-block; }
+  .btn.sub { background: var(--accent); color: #14213d; }
+  .btn.ghost { background: transparent; color: var(--sub); border: 1px solid var(--line); font-weight: 400; padding: 3px 8px; font-size: 12px; }
+  .wl li { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin: 6px 0; font-size: 14px; }
+  .help { font-size: 12px; color: var(--sub); margin: 4px 0; }
 </style>
 </head>
 <body>
@@ -64,13 +74,22 @@
   <div class="search"><input id="q" type="search" placeholder="アーティスト名・番組名・単語で検索" autocomplete="off"></div>
 </header>
 <div class="chips" id="chips"></div>
+<div class="chips bands" id="bands"></div>
 <main id="main"></main>
 
 <script>
 const $ = s => document.querySelector(s);
 const WD = "日月火水木金土";
 const STATUS_LABEL = { sapporo: "札幌の番組表で確認", key_only: "東京の情報のみ", bs: "BS", show_site: "番組公式に名前あり" };
-let DATA = null, EPG = [], current = "all";
+let DATA = null, EPG = [], current = "all", band = "all";
+const REPO = "https://github.com/shakeourhands19-maker/tv-search";
+const LS = "tvsearch.words";
+function getWords() { try { return JSON.parse(localStorage.getItem(LS) || "[]"); } catch { return []; } }
+function setWords(w) { try { localStorage.setItem(LS, JSON.stringify(w)); } catch {} }
+const bandOf = it => it.band || it.b || (it.status === "bs" ? "BS" : "地上波");
+function issueUrl(title) {
+  return `${REPO}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent("このまま「Submit new issue」を押すと、数分で自動的に反映されます。")}`;
+}
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const norm = s => String(s ?? "").normalize("NFKC").toLowerCase().replace(/\s+/g, "");
@@ -124,6 +143,11 @@ function hm(iso) {
   if (h < 5) h += 24; // 深夜は 25:00 表記
   return `${h}:${String(j.getMinutes()).padStart(2, "0")}`;
 }
+function statusLabel(it) {
+  if (it.status === "sapporo") return bandOf(it) === "BS" ? "BS番組表で確認" : "札幌の番組表で確認";
+  if (it.status === "bs") return "BS番組表は未確認";
+  return STATUS_LABEL[it.status] || "";
+}
 function artistName(id) { return (DATA.artists.find(a => a.id === id) || {}).name || id; }
 
 function card(it, q) {
@@ -135,7 +159,7 @@ function card(it, q) {
     <div class="row1"><span class="time">${time}</span>${st}</div>
     <div class="ttl"><a href="${esc(it.url)}" target="_blank" rel="noopener">${hl(it.title, q)}</a></div>
     ${it.desc ? `<div class="desc">${hl(it.desc, q)}</div>` : ""}
-    <div class="badges">${(it.artists || [it.artist]).map(a => `<span class="b art">${esc(artistName(a))}</span>`).join("")}<span class="b ${it.status}">${STATUS_LABEL[it.status] || ""}</span></div>
+    <div class="badges">${(it.artists || [it.artist]).map(a => `<span class="b art">${esc(artistName(a))}</span>`).join("")}<span class="b ${it.status}">${statusLabel(it)}</span>${bandOf(it) === "BS" ? '<span class="b bs">BS</span>' : ""}</div>
     ${notes}
     <div class="src">情報源：${esc((it.sources || []).join("・"))}${terms}</div>
   </div>`;
@@ -143,7 +167,7 @@ function card(it, q) {
 function epgCard(p, q) {
   const st = p.st ? `<span class="st">${esc(p.st)}</span>` : "";
   return `<div class="card">
-    <div class="row1"><span class="time">${p.s ? hm(p.s) : "時間未確認"}</span>${st}</div>
+    <div class="row1"><span class="time">${p.s ? hm(p.s) : "時間未確認"}</span>${st}${p.b === "BS" ? '<span class="b bs">BS</span>' : ""}</div>
     <div class="ttl"><a href="${esc(p.u)}" target="_blank" rel="noopener">${hl(p.t, q)}</a></div>
     ${p.d ? `<div class="desc">${hl(p.d, q)}</div>` : ""}
   </div>`;
@@ -159,9 +183,11 @@ function grouped(list, render, q) {
 }
 
 function render() {
-  const q = $("#q").value.trim();
+  const word = current.startsWith("w:") ? current.slice(2) : "";
+  const q = $("#q").value.trim() || word;
   const nq = norm(q);
-  let items = DATA.items.filter(it => current === "all" || it.artist === current);
+  const inBand = x => band === "all" || bandOf(x) === band;
+  let items = DATA.items.filter(it => (current === "all" || word || it.artist === current) && inBand(it));
   if (nq) items = items.filter(it => norm([it.title, it.desc, artistName(it.artist), (it.terms || []).join(" ")].join(" ")).includes(nq));
   items = mergeArtists(items);
 
@@ -171,7 +197,7 @@ function render() {
   html += items.length ? grouped(items, card, q) : `<div class="empty">該当する出演予定はありません</div>`;
 
   if (nq) {
-    const hits = EPG.filter(p => norm(p.t + " " + p.d).includes(nq))
+    const hits = EPG.filter(p => inBand(p) && norm(p.t + " " + p.d).includes(nq))
       .sort((a, b) => (a.s || a.dt).localeCompare(b.s || b.dt)).slice(0, 200);
     html += `<h2 class="sec">札幌の番組表全体から「${esc(q)}」（${hits.length}件）</h2>`;
     html += hits.length ? grouped(hits, epgCard, q) : `<div class="empty">番組表には見つかりませんでした</div>`;
@@ -179,6 +205,7 @@ function render() {
 
   // ニュース
   const newsArtists = current === "all" ? DATA.artists : DATA.artists.filter(a => a.id === current);
+  html += manageHtml();
   const newsHtml = newsArtists.map(a => {
     const list = (DATA.news[a.id] || []);
     if (!list.length) return "";
@@ -195,9 +222,48 @@ function render() {
 
 function renderChips() {
   const list = [{ id: "all", name: "すべて" }, ...DATA.artists];
-  $("#chips").innerHTML = list.map(a => `<button class="chip ${a.id === current ? "on" : ""}" data-id="${esc(a.id)}">${esc(a.name)}</button>`).join("");
-  $("#chips").querySelectorAll(".chip").forEach(b => b.onclick = () => { current = b.dataset.id; renderChips(); render(); });
+  const words = getWords().filter(w => !DATA.artists.some(a => norm(a.name) === norm(w)));
+  $("#chips").innerHTML = list.map(a => `<button class="chip ${a.id === current ? "on" : ""}" data-id="${esc(a.id)}">${esc(a.name)}</button>`).join("")
+    + words.map(w => `<button class="chip custom ${"w:" + w === current ? "on" : ""}" data-id="${esc("w:" + w)}">${esc(w)}</button>`).join("")
+    + `<button class="chip" data-act="open">＋ 追加</button>`;
+  $("#chips").querySelectorAll(".chip[data-id]").forEach(b => b.onclick = () => { current = b.dataset.id; $("#q").value = ""; renderChips(); render(); });
+  const bands = [["all", "地上波＋BS"], ["地上波", "地上波"], ["BS", "BS"]];
+  $("#bands").innerHTML = bands.map(([id, n]) => `<button class="chip ${id === band ? "on" : ""}" data-b="${id}">${n}</button>`).join("");
+  $("#bands").querySelectorAll(".chip").forEach(b => b.onclick = () => { band = b.dataset.b; renderChips(); render(); });
 }
+
+function manageHtml() {
+  const words = getWords();
+  return `<details id="manage"><summary>アーティスト・ワードの追加／管理</summary>
+    <div class="addrow"><input id="newword" placeholder="例：乃木坂46"><button class="btn" data-act="add">追加</button></div>
+    <div class="help">「追加」はこのスマホだけに保存され、すぐに札幌の番組表（地上波・BS 8日分）から探します。</div>
+    ${words.length ? `<ul class="wl">${words.map(w => `<li><span>☆ ${esc(w)}</span><span>
+      <a class="btn sub" href="${issueUrl("追加: " + w)}" target="_blank" rel="noopener">自動追跡に登録</a>
+      <button class="btn ghost" data-act="del" data-w="${esc(w)}">削除</button></span></li>`).join("")}</ul>
+      <div class="help">「自動追跡に登録」を押すとGitHubの投稿画面が開きます。そのまま送信すると、数分で公式サイト・歌番組サイト・ニュースも含めて毎日探す対象になります。メンバー名なども一緒に探したいときは「追加: グループ名、メンバー1、メンバー2」のように「、」で区切ってください。</div>` : ""}
+    <div class="help" style="margin-top:10px"><b>自動追跡中</b></div>
+    <ul class="wl">${DATA.artists.map(a => `<li><span>${esc(a.name)}</span><a class="btn ghost" href="${issueUrl("削除: " + a.name)}" target="_blank" rel="noopener">登録を外す</a></li>`).join("")}</ul>
+  </details>`;
+}
+document.addEventListener("click", e => {
+  const t = e.target.closest("[data-act]");
+  if (!t) return;
+  if (t.dataset.act === "open") {
+    const m = $("#manage"); if (m) { m.open = true; m.scrollIntoView({ behavior: "smooth", block: "center" }); setTimeout(() => $("#newword").focus(), 300); }
+  } else if (t.dataset.act === "add") {
+    const v = $("#newword").value.trim();
+    if (!v) return;
+    const w = getWords();
+    if (!w.some(x => norm(x) === norm(v))) w.push(v);
+    setWords(w); current = "w:" + v; renderChips(); render();
+    const m = $("#manage"); if (m) m.open = true;
+  } else if (t.dataset.act === "del") {
+    setWords(getWords().filter(x => x !== t.dataset.w));
+    if (current === "w:" + t.dataset.w) current = "all";
+    renderChips(); render();
+    const m = $("#manage"); if (m) m.open = true;
+  }
+});
 
 async function load() {
   try {
