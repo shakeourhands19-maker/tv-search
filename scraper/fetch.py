@@ -183,20 +183,26 @@ def load_config():
         return json.load(f)
 
 
+def term_hit(text, term):
+    """1語の一致判定。
+    英字を含む語：前後に英字が続く場合は除外（INI が mini / INITIAL に当たらない）。
+                  すべて大文字の語（INI, ME:I, MIU など）は大文字・小文字も区別する。
+    日本語の語：空白を無視した部分一致。"""
+    t = unicodedata.normalize("NFKC", term or "").strip()
+    if not t:
+        return False
+    if re.search(r"[A-Za-z]", t):
+        body = re.sub(r"\s+", " ", unicodedata.normalize("NFKC", text or ""))
+        pat = r"\s*".join(re.escape(ch) for ch in t.replace(" ", ""))
+        flags = 0 if t == t.upper() else re.I
+        return bool(re.search(rf"(?<![A-Za-z]){pat}(?![A-Za-z])", body, flags))
+    return norm(t) in norm(text)
+
+
 def match_artist(text, artist):
     """本文 text に artist が出てくれば、ヒットした語のリストを返す"""
-    n = norm(text)
-    groups = [t for t in artist["group_terms"] if norm(t) in n]
-    members = []
-    for m in artist.get("member_terms", []):
-        nm = norm(m)
-        if re.fullmatch(r"[a-z]+", nm):
-            # ローマ字名は単語として一致したときだけ（KEIKOが別人の名前に含まれる等を防ぐ）
-            if not re.search(rf"(?<![a-z]){nm}(?![a-z])", n):
-                continue
-        elif nm not in n:
-            continue
-        members.append(m)
+    groups = [t for t in artist["group_terms"] if term_hit(text, t)]
+    members = [m for m in artist.get("member_terms", []) if term_hit(text, m)]
     if artist.get("member_requires_group") and not groups:
         members = []
     return groups + members
@@ -377,50 +383,73 @@ def is_tv_text(text):
     return bool(re.search(r"\bTV\b|テレビ|\bNHK\b|\bNTV\b|\bEX\b|\bTBS\b|\bCX\b|\bTX\b|日テレ|テレ朝|フジ|テレ東", t))
 
 
+MAGAZINES = []
+
+
+def add_magazine(artist, y, mo, d, title, url, source, members=()):
+    key = (artist["id"], f"{y:04d}-{mo:02d}-{d:02d}", norm(title))
+    if any((m["artist"], m["date"], norm(m["title"])) == key for m in MAGAZINES):
+        return
+    MAGAZINES.append({"artist": artist["id"], "date": key[1], "title": title, "url": url,
+                      "source": source, "members": [m for m in members if m and m != artist["name"]]})
+
+
 def collect_mei(artist):
+    """ME:I 公式：ul.list--schedule > li（日付）> div.list__txt（分類・タイトル）"""
     items = []
     base = artist["official"]["url"]
-    pages = [base]
     html = fetch(base, debug_name="mei_schedule")
     if not html:
         status(f"{artist['name']} 公式スケジュール", False, 0, "取得失敗")
         return items
     soup = BeautifulSoup(html, "html.parser")
+    htmls = [(base, html)]
     nxt = [a["href"] for a in soup.find_all("a", href=True) if re.search(r"NEXT|次の月|翌月", a.get_text(), re.I)]
-    htmls = [html]
     if nxt:
-        h2 = fetch(urllib.parse.urljoin(base, nxt[0]))
+        u2 = urllib.parse.urljoin(base, nxt[0])
+        h2 = fetch(u2)
         if h2:
-            htmls.append(h2)
-            pages.append(nxt[0])
+            htmls.append((u2, h2))
     seen = set()
-    for h in htmls:
-        s = BeautifulSoup(h, "html.parser")
-        for a in s.find_all("a", href=True):
-            if "/schedule/detail/" not in a["href"]:
+    n_mag = 0
+    for page_url, h in htmls:
+        s2 = BeautifulSoup(h, "html.parser")
+        for li in s2.select("ul.list--schedule > li"):
+            dm = re.search(r"(\d{1,2})\.(\d{1,2})", clean(li.find(class_="date").get_text(" ")) if li.find(class_="date") else "")
+            if not dm:
                 continue
-            url = urllib.parse.urljoin(base, a["href"])
-            if url in seen:
-                continue
-            seen.add(url)
-            block = a.parent if a.parent is not None else a
-            text = clean(block.get_text(" "))
-            if not is_tv_text(text):
-                continue
-            detail = fetch(url, debug_name="mei_detail" if not items else None)
-            dtext = clean(BeautifulSoup(detail, "html.parser").get_text(" ")) if detail else ""
-            # 詳細本文の放送日を優先（一覧の日付と食い違うことがある）
-            ttl = extract_title(text)
-            idx = dtext.find(ttl) if (dtext and ttl) else -1
-            body = dtext[idx: idx + 800] if idx >= 0 else ""
-            it = make_official_item(artist, body, "ME:I 公式", url, ttl, broadcast_first=True) if body else None
-            if not it:
-                it = make_official_item(artist, text, "ME:I 公式", url, ttl)
-            if it:
-                if not it["sapporo_station"]:
-                    it["sapporo_station"] = key_to_sapporo(text)
-                items.append(it)
-    status(f"{artist['name']} 公式スケジュール", True, len(items), f"{len(seen)}件中TV")
+            mo, d = int(dm.group(1)), int(dm.group(2))
+            y = infer_year(mo)
+            for box in li.select(".list__txt"):
+                a = box.find("a", href=True)
+                cat = clean(box.find(class_="category").get_text(" ")) if box.find(class_="category") else ""
+                tit = clean(box.find(class_="tit").get_text(" ")) if box.find(class_="tit") else ""
+                if not a or not tit:
+                    continue
+                url = urllib.parse.urljoin(base, a["href"])
+                if url in seen:
+                    continue
+                seen.add(url)
+                if cat.upper() == "MAGAZINE":
+                    add_magazine(artist, y, mo, d, tit, url, "ME:I 公式")
+                    n_mag += 1
+                    continue
+                if cat.upper() != "TV":
+                    continue
+                text = f"{mo}/{d}（ ） {tit}"
+                detail = fetch(url, debug_name="mei_detail" if not items else None)
+                dtext = clean(BeautifulSoup(detail, "html.parser").get_text(" ")) if detail else ""
+                ttl = extract_title(tit)
+                idx = dtext.find(ttl) if (dtext and ttl) else -1
+                body = dtext[idx: idx + 800] if idx >= 0 else ""
+                it = make_official_item(artist, body, "ME:I 公式", url, ttl, broadcast_first=True) if body else None
+                if not it:
+                    it = make_official_item(artist, f"{y}.{mo}.{d} {tit}", "ME:I 公式", url, ttl or tit)
+                if it:
+                    if not it["sapporo_station"]:
+                        it["sapporo_station"] = key_to_sapporo(tit)
+                    items.append(it)
+    status(f"{artist['name']} 公式スケジュール", True, len(items), f"TV {len(items)}件・雑誌 {n_mag}件")
     return items
 
 
@@ -436,6 +465,17 @@ def collect_helloproject(artist):
             continue
         got_any = True
         soup = BeautifulSoup(html, "html.parser")
+        for el in soup.select('[data-category="MAGAZINE"]'):
+            day_el = el.find_parent(attrs={"data-day": True})
+            h2 = el.find(class_="ScheduleListItem__title") or el.find(["h2", "h3"])
+            if not day_el or not h2:
+                continue
+            y, mo, d = (int(x) for x in day_el["data-day"].split("-"))
+            tags = [clean(t.get_text(" ")) for t in el.select(".TagList__tag")]
+            link = el.find("a", class_="ScheduleListItem")
+            add_magazine(artist, y, mo, d, clean(h2.get_text(" ")),
+                         urllib.parse.urljoin(base, link["href"]) if link and link.get("href") else url,
+                         "ハロプロ公式", [re.sub(r"^.*?[:：]", "", t) for t in tags])
         for el in soup.select('[data-category="TV"]'):
             day_el = el.find_parent(attrs={"data-day": True})
             if not day_el:
@@ -718,6 +758,8 @@ def main():
         "artists": [{"id": a["id"], "name": a["name"],
                      "terms": a["group_terms"] + a.get("member_terms", [])} for a in cfg["artists"]],
         "items": items, "news": news, "sources": SOURCE_STATUS,
+        "magazines": sorted([m for m in MAGAZINES if m["date"] >= (NOW.date() - dt.timedelta(days=14)).isoformat()],
+                            key=lambda m: (m["date"], m["title"])),
     }
     with open(os.path.join(OUT_DIR, "results.json"), "w", encoding="utf-8") as f:
         json.dump(result, f, ensure_ascii=False, indent=1)

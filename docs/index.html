@@ -182,25 +182,55 @@ function grouped(list, render, q) {
   return html;
 }
 
+// 英字を含む語：前後に英字が続くものは除外。すべて大文字の語（INI など）は大文字・小文字も区別
+function termHit(text, term) {
+  const t = String(term || "").normalize("NFKC").trim();
+  if (!t) return false;
+  if (/[A-Za-z]/.test(t)) {
+    const body = String(text || "").normalize("NFKC");
+    const pat = [...t.replace(/\s+/g, "")].map(c => c.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("\\s*");
+    const flags = t === t.toUpperCase() ? "" : "i";
+    return new RegExp(`(?<![A-Za-z])${pat}(?![A-Za-z])`, flags).test(body);
+  }
+  return norm(text).includes(norm(t));
+}
+function magCard(m, q) {
+  const mem = (m.members || []).length ? `<div class="note">掲載：${esc(m.members.join("・"))}</div>` : "";
+  return `<div class="card">
+    <div class="row1"><span class="time">発売日</span><span class="b show_site">雑誌</span></div>
+    <div class="ttl"><a href="${esc(m.url)}" target="_blank" rel="noopener">${hl(m.title, q)}</a></div>
+    <div class="badges"><span class="b art">${esc(artistName(m.artist))}</span></div>
+    ${mem}<div class="src">情報源：${esc(m.source)}</div>
+  </div>`;
+}
+
 function render() {
   const word = current.startsWith("w:") ? current.slice(2) : "";
-  const q = $("#q").value.trim() || word;
-  const nq = norm(q);
-  const inBand = x => band === "all" || bandOf(x) === band;
-  let items = DATA.items.filter(it => (current === "all" || word || it.artist === current) && inBand(it));
-  if (nq) items = items.filter(it => norm([it.title, it.desc, artistName(it.artist), (it.terms || []).join(" ")].join(" ")).includes(nq));
-  items = mergeArtists(items);
-
+  const typed = $("#q").value.trim();
+  const q = typed || word;
+  const nq = norm(typed);
+  // ☆ワードは厳密一致、検索欄は部分一致
+  const hit = typed ? (txt => norm(txt).includes(nq)) : word ? (txt => termHit(txt, word)) : null;
   let html = "";
-  if (!q) html += `<h2 class="sec">登録アーティストの出演予定</h2>`;
-  else html += `<h2 class="sec">登録アーティストの出演予定から「${esc(q)}」</h2>`;
-  html += items.length ? grouped(items, card, q) : `<div class="empty">該当する出演予定はありません</div>`;
 
-  if (nq) {
-    const hits = EPG.filter(p => inBand(p) && norm(p.t + " " + p.d).includes(nq))
-      .sort((a, b) => (a.s || a.dt).localeCompare(b.s || b.dt)).slice(0, 200);
-    html += `<h2 class="sec">札幌の番組表全体から「${esc(q)}」（${hits.length}件）</h2>`;
-    html += hits.length ? grouped(hits, epgCard, q) : `<div class="empty">番組表には見つかりませんでした</div>`;
+  if (band === "雑誌") {
+    let mags = (DATA.magazines || []).filter(m => current === "all" || word || m.artist === current);
+    if (hit) mags = mags.filter(m => hit([m.title, artistName(m.artist), (m.members || []).join(" ")].join(" ")));
+    html += `<h2 class="sec">雑誌の発売予定${q ? `から「${esc(q)}」` : ""}</h2>`;
+    html += mags.length ? grouped(mags, magCard, typed) : `<div class="empty">該当する雑誌はありません${word ? "（雑誌は公式サイトを読み取っているアーティストのみ）" : ""}</div>`;
+  } else {
+    const inBand = x => band === "all" || bandOf(x) === band;
+    let items = DATA.items.filter(it => (current === "all" || word || it.artist === current) && inBand(it));
+    if (hit) items = items.filter(it => hit([it.title, it.desc, artistName(it.artist), (it.terms || []).join(" ")].join(" ")));
+    items = mergeArtists(items);
+    html += `<h2 class="sec">登録アーティストの出演予定${q ? `から「${esc(q)}」` : ""}</h2>`;
+    html += items.length ? grouped(items, card, typed) : `<div class="empty">該当する出演予定はありません</div>`;
+    if (hit) {
+      const hits = EPG.filter(p => inBand(p) && hit(p.t + " " + p.d))
+        .sort((a, b) => (a.s || a.dt).localeCompare(b.s || b.dt)).slice(0, 200);
+      html += `<h2 class="sec">札幌の番組表全体から「${esc(q)}」（${hits.length}件）</h2>`;
+      html += hits.length ? grouped(hits, epgCard, typed || word) : `<div class="empty">番組表には見つかりませんでした</div>`;
+    }
   }
 
   // ニュース
@@ -227,7 +257,7 @@ function renderChips() {
     + words.map(w => `<button class="chip custom ${"w:" + w === current ? "on" : ""}" data-id="${esc("w:" + w)}">${esc(w)}</button>`).join("")
     + `<button class="chip" data-act="open">＋ 追加</button>`;
   $("#chips").querySelectorAll(".chip[data-id]").forEach(b => b.onclick = () => { current = b.dataset.id; $("#q").value = ""; renderChips(); render(); });
-  const bands = [["all", "地上波＋BS"], ["地上波", "地上波"], ["BS", "BS"]];
+  const bands = [["all", "地上波＋BS"], ["地上波", "地上波"], ["BS", "BS"], ["雑誌", "雑誌"]];
   $("#bands").innerHTML = bands.map(([id, n]) => `<button class="chip ${id === band ? "on" : ""}" data-b="${id}">${n}</button>`).join("");
   $("#bands").querySelectorAll(".chip").forEach(b => b.onclick = () => { band = b.dataset.b; renderChips(); render(); });
 }
@@ -236,7 +266,7 @@ function manageHtml() {
   const words = getWords();
   return `<details id="manage"><summary>アーティスト・ワードの追加／管理</summary>
     <div class="addrow"><input id="newword" placeholder="例：乃木坂46"><button class="btn" data-act="add">追加</button></div>
-    <div class="help">「追加」はこのスマホだけに保存され、すぐに札幌の番組表（地上波・BS 8日分）から探します。</div>
+    <div class="help">「追加」はこのスマホだけに保存され、すぐに札幌の番組表（地上波・BS 8日分）から探します。英字の名前は大文字・小文字を区別し、ほかの英単語の一部（例：INI → mini）は拾いません。</div>
     ${words.length ? `<ul class="wl">${words.map(w => `<li><span>☆ ${esc(w)}</span><span>
       <a class="btn sub" href="${issueUrl("追加: " + w)}" target="_blank" rel="noopener">自動追跡に登録</a>
       <button class="btn ghost" data-act="del" data-w="${esc(w)}">削除</button></span></li>`).join("")}</ul>
