@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>札幌 出演番組サーチ</title>
+<meta name="theme-color" content="#14213d">
+<style>
+  :root {
+    --bg: #f5f6f8; --card: #fff; --ink: #1d2433; --sub: #667085; --line: #e4e7ec;
+    --brand: #14213d; --accent: #fca311;
+    --ok: #1f7a4d; --ok-bg: #e5f4ec; --warn: #9a5b00; --warn-bg: #fff3dc;
+    --bs: #1d4ed8; --bs-bg: #e6eeff; --site: #6b3fa0; --site-bg: #f1e9fb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0f131a; --card: #181d27; --ink: #e8ebf0; --sub: #98a2b3; --line: #2a3140;
+      --ok-bg: #12301f; --warn-bg: #3a2a0c; --bs-bg: #142245; --site-bg: #2a1d3d; --ok: #5fd39a; --warn: #f5b950; --bs: #8fb0ff; --site: #c7a6f0; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif;
+    background: var(--bg); color: var(--ink); font-size: 15px; line-height: 1.5; }
+  header { background: var(--brand); color: #fff; padding: 14px 16px 12px; position: sticky; top: 0; z-index: 5; }
+  header h1 { margin: 0; font-size: 18px; letter-spacing: .02em; }
+  header .upd { font-size: 12px; opacity: .75; margin-top: 2px; }
+  .search { display: flex; gap: 8px; margin-top: 10px; }
+  .search input { flex: 1; font-size: 16px; padding: 10px 12px; border-radius: 10px; border: 0; outline: none; }
+  .chips { display: flex; gap: 6px; overflow-x: auto; padding: 10px 16px 4px; scrollbar-width: none; }
+  .chip { flex: none; border: 1px solid var(--line); background: var(--card); color: var(--ink);
+    padding: 6px 14px; border-radius: 999px; font-size: 14px; cursor: pointer; }
+  .chip.on { background: var(--accent); border-color: var(--accent); color: #14213d; font-weight: 700; }
+  main { padding: 4px 12px 40px; max-width: 760px; margin: 0 auto; }
+  h2.day { font-size: 14px; color: var(--sub); margin: 18px 4px 6px; font-weight: 700; }
+  h2.sec { font-size: 15px; margin: 24px 4px 8px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin: 8px 0; }
+  .row1 { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+  .time { font-weight: 700; font-variant-numeric: tabular-nums; }
+  .st { font-size: 13px; padding: 1px 8px; border-radius: 6px; background: var(--bg); border: 1px solid var(--line); }
+  .ttl { font-weight: 700; margin: 4px 0 2px; }
+  .ttl a { color: inherit; text-decoration: none; }
+  .desc { font-size: 13px; color: var(--sub); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .badges { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
+  .b { font-size: 12px; padding: 2px 8px; border-radius: 6px; font-weight: 600; }
+  .b.sapporo { color: var(--ok); background: var(--ok-bg); }
+  .b.key_only { color: var(--warn); background: var(--warn-bg); }
+  .b.bs { color: var(--bs); background: var(--bs-bg); }
+  .b.show_site { color: var(--site); background: var(--site-bg); }
+  .b.art { background: var(--brand); color: #fff; }
+  .note { font-size: 12px; color: var(--sub); margin-top: 6px; }
+  .src { font-size: 12px; color: var(--sub); margin-top: 4px; }
+  mark { background: #ffe58a; color: #000; border-radius: 3px; padding: 0 2px; }
+  .empty { text-align: center; color: var(--sub); padding: 30px 10px; }
+  details { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin: 10px 0; }
+  summary { cursor: pointer; font-weight: 700; font-size: 14px; }
+  .news a { color: var(--ink); }
+  .news li, .srcs li { margin: 6px 0; font-size: 13px; }
+  .ng { color: #d92d20; } .okc { color: var(--ok); }
+  ul { padding-left: 18px; margin: 6px 0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>札幌 出演番組サーチ</h1>
+  <div class="upd" id="upd">読み込み中…</div>
+  <div class="search"><input id="q" type="search" placeholder="アーティスト名・番組名・単語で検索" autocomplete="off"></div>
+</header>
+<div class="chips" id="chips"></div>
+<main id="main"></main>
+
+<script>
+const $ = s => document.querySelector(s);
+const WD = "日月火水木金土";
+const STATUS_LABEL = { sapporo: "札幌の番組表で確認", key_only: "東京の情報のみ", bs: "BS", show_site: "番組公式に名前あり" };
+let DATA = null, EPG = [], current = "all";
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const norm = s => String(s ?? "").normalize("NFKC").toLowerCase().replace(/\s+/g, "");
+
+function hl(text, q) {
+  const t = esc(text);
+  if (!q) return t;
+  try {
+    const re = new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi");
+    return t.replace(re, m => `<mark>${m}</mark>`);
+  } catch { return t; }
+}
+function dayKey(it) {
+  // 放送日は朝5時区切り（25:00 は前日扱い）
+  const s = it.start || it.s;
+  if (s) {
+    const j = new Date(new Date(s).getTime() - 5 * 3600e3 + 9 * 3600e3);
+    return j.toISOString().slice(0, 10);
+  }
+  return it.date || it.dt || "";
+}
+function mergeArtists(list) {
+  const map = new Map(), out = [];
+  for (const it of list) {
+    const k = (it.epg_id || norm(it.title)) + "|" + (it.start || it.date);
+    if (map.has(k)) {
+      const m = map.get(k);
+      if (!m.artists.includes(it.artist)) m.artists.push(it.artist);
+      for (const s of it.sources || []) if (!m.sources.includes(s)) m.sources.push(s);
+      m.terms = [...new Set([...(m.terms || []), ...(it.terms || [])])];
+    } else {
+      const c = { ...it, artists: [it.artist], sources: [...(it.sources || [])] };
+      map.set(k, c); out.push(c);
+    }
+  }
+  return out;
+}
+function dayLabel(k) {
+  if (!k) return "日付未定";
+  const d = new Date(k + "T00:00:00+09:00");
+  const today = new Date(new Date().toLocaleString("en-US", { timeZone: "Asia/Tokyo" })); today.setHours(0,0,0,0);
+  const diff = Math.round((d - today) / 864e5);
+  const tag = diff === 0 ? "（今日）" : diff === 1 ? "（明日）" : "";
+  return `${d.getMonth() + 1}/${d.getDate()}（${WD[d.getDay()]}）${tag}`;
+}
+function hm(iso) {
+  if (!iso) return "";
+  const d = new Date(iso);
+  const j = new Date(d.toLocaleString("en-US", { timeZone: "Asia/Tokyo" }));
+  let h = j.getHours();
+  if (h < 5) h += 24; // 深夜は 25:00 表記
+  return `${h}:${String(j.getMinutes()).padStart(2, "0")}`;
+}
+function artistName(id) { return (DATA.artists.find(a => a.id === id) || {}).name || id; }
+
+function card(it, q) {
+  const time = it.start ? hm(it.start) + (it.end ? "〜" + hm(it.end) : "") : "時間未確認";
+  const st = it.station ? `<span class="st">${esc(it.station)}</span>` : "";
+  const notes = (it.notes || []).map(n => `<div class="note">※ ${esc(n)}</div>`).join("");
+  const terms = it.terms && it.terms.length ? ` ／ ヒット語：${esc(it.terms.join("・"))}` : "";
+  return `<div class="card">
+    <div class="row1"><span class="time">${time}</span>${st}</div>
+    <div class="ttl"><a href="${esc(it.url)}" target="_blank" rel="noopener">${hl(it.title, q)}</a></div>
+    ${it.desc ? `<div class="desc">${hl(it.desc, q)}</div>` : ""}
+    <div class="badges">${(it.artists || [it.artist]).map(a => `<span class="b art">${esc(artistName(a))}</span>`).join("")}<span class="b ${it.status}">${STATUS_LABEL[it.status] || ""}</span></div>
+    ${notes}
+    <div class="src">情報源：${esc((it.sources || []).join("・"))}${terms}</div>
+  </div>`;
+}
+function epgCard(p, q) {
+  const st = p.st ? `<span class="st">${esc(p.st)}</span>` : "";
+  return `<div class="card">
+    <div class="row1"><span class="time">${p.s ? hm(p.s) : "時間未確認"}</span>${st}</div>
+    <div class="ttl"><a href="${esc(p.u)}" target="_blank" rel="noopener">${hl(p.t, q)}</a></div>
+    ${p.d ? `<div class="desc">${hl(p.d, q)}</div>` : ""}
+  </div>`;
+}
+function grouped(list, render, q) {
+  let html = "", last = null;
+  for (const it of list) {
+    const k = dayKey(it);
+    if (k !== last) { html += `<h2 class="day">${dayLabel(k)}</h2>`; last = k; }
+    html += render(it, q);
+  }
+  return html;
+}
+
+function render() {
+  const q = $("#q").value.trim();
+  const nq = norm(q);
+  let items = DATA.items.filter(it => current === "all" || it.artist === current);
+  if (nq) items = items.filter(it => norm([it.title, it.desc, artistName(it.artist), (it.terms || []).join(" ")].join(" ")).includes(nq));
+  items = mergeArtists(items);
+
+  let html = "";
+  if (!q) html += `<h2 class="sec">登録アーティストの出演予定</h2>`;
+  else html += `<h2 class="sec">登録アーティストの出演予定から「${esc(q)}」</h2>`;
+  html += items.length ? grouped(items, card, q) : `<div class="empty">該当する出演予定はありません</div>`;
+
+  if (nq) {
+    const hits = EPG.filter(p => norm(p.t + " " + p.d).includes(nq))
+      .sort((a, b) => (a.s || a.dt).localeCompare(b.s || b.dt)).slice(0, 200);
+    html += `<h2 class="sec">札幌の番組表全体から「${esc(q)}」（${hits.length}件）</h2>`;
+    html += hits.length ? grouped(hits, epgCard, q) : `<div class="empty">番組表には見つかりませんでした</div>`;
+  }
+
+  // ニュース
+  const newsArtists = current === "all" ? DATA.artists : DATA.artists.filter(a => a.id === current);
+  const newsHtml = newsArtists.map(a => {
+    const list = (DATA.news[a.id] || []);
+    if (!list.length) return "";
+    return `<div><b>${esc(a.name)}</b><ul>${list.map(n => `<li><a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a></li>`).join("")}</ul></div>`;
+  }).join("");
+  if (newsHtml) html += `<details class="news"><summary>出演関連ニュース（参考・要確認）</summary>${newsHtml}</details>`;
+
+  html += `<details class="srcs"><summary>情報源の取得状況</summary><ul>${DATA.sources.map(s =>
+    `<li><span class="${s.ok ? "okc" : "ng"}">${s.ok ? "●" : "×"}</span> ${esc(s.name)}：${s.count}件 ${esc(s.note || "")}</li>`).join("")}</ul>
+    <div class="note">登録語：${DATA.artists.map(a => esc(a.name) + "（" + esc(a.terms.join("、")) + "）").join(" ／ ")}</div></details>`;
+
+  $("#main").innerHTML = html;
+}
+
+function renderChips() {
+  const list = [{ id: "all", name: "すべて" }, ...DATA.artists];
+  $("#chips").innerHTML = list.map(a => `<button class="chip ${a.id === current ? "on" : ""}" data-id="${esc(a.id)}">${esc(a.name)}</button>`).join("");
+  $("#chips").querySelectorAll(".chip").forEach(b => b.onclick = () => { current = b.dataset.id; renderChips(); render(); });
+}
+
+async function load() {
+  try {
+    const bust = "?t=" + Date.now();
+    const [r, e] = await Promise.all([fetch("data/results.json" + bust), fetch("data/epg.json" + bust)]);
+    DATA = await r.json();
+    EPG = e.ok ? (await e.json()).programs : [];
+    const u = new Date(DATA.updated_at);
+    $("#upd").textContent = `最終更新 ${u.toLocaleString("ja-JP", { timeZone: "Asia/Tokyo", month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" })}`;
+    renderChips(); render();
+  } catch (err) {
+    $("#upd").textContent = "データを読み込めませんでした";
+    $("#main").innerHTML = `<div class="empty">まだデータがありません。初回の自動取得が終わるとここに表示されます。</div>`;
+  }
+}
+let timer;
+$("#q").addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(render, 150); });
+load();
+</script>
+</body>
+</html>
