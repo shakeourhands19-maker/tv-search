@@ -224,10 +224,15 @@ def gg_parse_grid(html, date):
         if not m:
             continue
         eid = m.group(1)
-        parts = [clean(x.get_text(" ")) for x in a.find_all(["p", "h2", "h3", "span", "div"]) if clean(x.get_text(" "))]
         full = clean(a.get_text(" "))
-        title = parts[0] if parts else full[:60]
-        desc = full[len(title):].strip() if full.startswith(title) else full
+        pt, pd = a.find(class_="program_title"), a.find(class_="program_detail")
+        if pt:
+            title = clean(pt.get_text(" "))
+            desc = clean(pd.get_text(" ")) if pd else ""
+        else:
+            parts = [clean(x.get_text(" ")) for x in a.find_all("p") if clean(x.get_text(" "))]
+            title = parts[0] if parts else full[:60]
+            desc = full[len(title):].strip() if full.startswith(title) else full
 
         start = end = None
         station = None
@@ -439,6 +444,53 @@ def collect_mei(artist):
                     it["sapporo_station"] = key_to_sapporo(text)
                 items.append(it)
     status(f"{artist['name']} 公式スケジュール", True, len(items), f"{len(seen)}件中TV")
+    return items
+
+
+def collect_helloproject(artist):
+    """ハロプロ公式：div[data-day] > div[data-category=TV] の構造を読む"""
+    items, seen = [], set()
+    base = artist["official"]["url"]
+    urls = [base, urllib.parse.urljoin(base, "schedule/")]
+    got_any = False
+    for i, url in enumerate(urls):
+        html = fetch(url, debug_name=f"official_{artist['id']}" + ("" if i == 0 else "_schedule"))
+        if not html:
+            continue
+        got_any = True
+        soup = BeautifulSoup(html, "html.parser")
+        for el in soup.select('[data-category="TV"]'):
+            day_el = el.find_parent(attrs={"data-day": True})
+            if not day_el:
+                continue
+            h2 = el.find(class_="ScheduleListItem__title") or el.find(["h2", "h3"])
+            if not h2:
+                continue
+            head = clean(h2.get_text(" "))
+            meta = el.find(class_="ContentMeta__schedule")
+            tm = parse_time(clean(meta.get_text(" "))) if meta else None
+            tags = [clean(t.get_text(" ")) for t in el.select(".TagList__tag")]
+            station_part = head.split("「")[0]
+            sp = canon_station(station_part) or key_to_sapporo(station_part)
+            if not sp:
+                continue  # 北海道で見られない地方局
+            y, mo, d = (int(x) for x in day_el["data-day"].split("-"))
+            start = make_dt(y, mo, d, *(tm[:2] if tm else (0, 0)))
+            end = make_dt(y, mo, d, tm[2], tm[3]) if tm and tm[2] is not None else None
+            key = (head, start.isoformat())
+            if key in seen:
+                continue
+            seen.add(key)
+            link = el.find("a", class_="ScheduleListItem")
+            items.append({
+                "artist": artist["id"], "title": extract_title(head) or head,
+                "key_station_text": head, "sapporo_station": sp,
+                "start": start.isoformat(), "has_time": bool(tm),
+                "end": end.isoformat() if end else None,
+                "source": "ハロプロ公式" + (f"（{'・'.join(t for t in tags if t != artist['name'])}）" if [t for t in tags if t != artist['name']] else ""),
+                "url": urllib.parse.urljoin(base, link["href"]) if link and link.get("href") else url,
+            })
+    status(f"{artist['name']} 公式スケジュール", got_any, len(items))
     return items
 
 
@@ -654,6 +706,8 @@ def main():
         t = artist.get("official", {}).get("type")
         if t == "mei_schedule":
             official += collect_mei(artist)
+        elif t == "helloproject":
+            official += collect_helloproject(artist)
         elif t:
             official += collect_generic_official(artist)
         official += collect_tvtokyo(artist)
