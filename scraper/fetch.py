@@ -600,8 +600,11 @@ def find_epg_match(epg, title, station, start_iso):
         if not (start - dt.timedelta(days=1) <= ed <= start + dt.timedelta(days=14)):
             continue
         if title_similar(title, e["title"]):
-            if best is None or ed < best[0]:
-                best = (ed, e)
+            # 公式の日時にいちばん近い回（北海道は遅れて放送することが多いので、前倒しは不利に）
+            diff = (ed - start).total_seconds()
+            score = diff if diff >= -3600 else abs(diff) * 3
+            if best is None or score < best[0]:
+                best = (score, e)
     return best[1] if best else None
 
 
@@ -656,7 +659,7 @@ def build(cfg, epg, official, show_hits):
         else:
             if dt.datetime.fromisoformat(o["start"]) < NOW - dt.timedelta(hours=6):
                 continue
-            key = (o["artist"], "key", norm(o["title"]), o["start"][:10])
+            key = (o["artist"], "key", o["sapporo_station"], o["start"])
             add(key, {"artist": o["artist"], "status": "key_only", "title": o["title"], "desc": "",
                       "station": o["sapporo_station"], "start": o["start"] if o["has_time"] else None,
                       "end": o["end"], "date": o["start"][:10], "url": o["url"], "terms": [],
