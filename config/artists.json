@@ -3,35 +3,151 @@
     {
       "id": "mei",
       "name": "ME:I",
-      "group_terms": ["ME:I", "ミーアイ"],
-      "member_terms": ["MIU", "MOMONA", "RINON", "KEIKO", "AYANE", "SUZU", "TSUZUMI"],
+      "group_terms": [
+        "ME:I",
+        "ミーアイ"
+      ],
+      "member_terms": [
+        "MIU",
+        "MOMONA",
+        "RINON",
+        "KEIKO",
+        "AYANE",
+        "SUZU",
+        "TSUZUMI"
+      ],
       "member_requires_group": true,
-      "official": {"type": "mei_schedule", "url": "https://me-i.jp/schedule/list/"},
+      "official": {
+        "type": "mei_schedule",
+        "url": "https://me-i.jp/schedule/list/"
+      },
       "tvtokyo_talent": [],
-      "news_query": "\"ME:I\" 出演"
+      "news_query": "\"ME:I\" 出演",
+      "member_standalone": [
+        "TSUZUMI"
+      ]
     },
     {
       "id": "juicejuice",
       "name": "Juice=Juice",
-      "group_terms": ["Juice=Juice", "ジュースジュース"],
-      "member_terms": ["段原瑠々", "井上玲音", "工藤由愛", "松永里愛", "有澤一華", "入江里咲", "江端妃咲", "石山咲良", "遠藤彩加里", "川嶋美楓", "林仁愛"],
+      "group_terms": [
+        "Juice=Juice",
+        "ジュースジュース"
+      ],
+      "member_terms": [
+        "段原瑠々",
+        "井上玲音",
+        "工藤由愛",
+        "松永里愛",
+        "有澤一華",
+        "入江里咲",
+        "江端妃咲",
+        "石山咲良",
+        "遠藤彩加里",
+        "川嶋美楓",
+        "林仁愛"
+      ],
       "member_requires_group": false,
-      "official": {"type": "helloproject", "url": "https://www.helloproject.com/juicejuice/"},
-      "tvtokyo_talent": ["https://www.tv-tokyo.co.jp/talent/246745/"],
+      "official": {
+        "type": "helloproject",
+        "url": "https://www.helloproject.com/juicejuice/"
+      },
+      "tvtokyo_talent": [
+        "https://www.tv-tokyo.co.jp/talent/246745/"
+      ],
       "news_query": "\"Juice=Juice\" 出演"
+    },
+    {
+      "id": "ini",
+      "name": "INI",
+      "group_terms": [
+        "INI"
+      ],
+      "member_terms": [
+        "柾哉",
+        "フェンファン"
+      ],
+      "member_requires_group": false,
+      "official": {},
+      "tvtokyo_talent": [],
+      "news_query": "\"INI\" 出演"
     }
   ],
   "show_sites": [
-    {"name": "ミュージックステーション", "match": "ミュージックステーション", "url": "https://www.tv-asahi.co.jp/music/"},
-    {"name": "CDTVライブ!ライブ!", "match": "CDTV", "url": "https://www.tbs.co.jp/cdtv_livelive/"},
-    {"name": "with MUSIC", "match": "with MUSIC", "url": "https://www.ntv.co.jp/withmusic/"},
-    {"name": "バズリズム02", "match": "バズリズム", "url": "https://www.ntv.co.jp/buzzrhythm/"},
-    {"name": "Love music", "match": "Love music", "url": "https://www.fujitv.co.jp/lovemusic/"},
-    {"name": "ミュージックフェア", "match": "ミュージックフェア", "url": "https://www.fujitv.co.jp/MF/"},
-    {"name": "Hello! Music Lab。", "match": "Hello! Music Lab", "url": "https://www.tv-tokyo.co.jp/hellolab/"},
-    {"name": "うたコン", "match": "うたコン", "url": "https://www.nhk.jp/p/utacon/ts/PQ1JMZK3QK/"},
-    {"name": "Venue101", "match": "Venue101", "url": "https://www.nhk.jp/p/venue101/ts/2RXPMGPYNP/"},
-    {"name": "NHK紅白歌合戦", "match": "紅白歌合戦", "url": "https://www.nhk.or.jp/kouhaku/"}
+    {
+      "name": "ミュージックステーション",
+      "match": "ミュージックステーション",
+      "url": "https://www.tv-asahi.co.jp/music/"
+    },
+    {
+      "name": "CDTVライブ!ライブ!",
+      "match": "CDTV",
+      "url": "https://www.tbs.co.jp/cdtv_livelive/"
+    },
+    {
+      "name": "with MUSIC",
+      "match": "with MUSIC",
+      "url": "https://www.ntv.co.jp/withmusic/"
+    },
+    {
+      "name": "バズリズム02",
+      "match": "バズリズム",
+      "url": "https://www.ntv.co.jp/buzzrhythm/"
+    },
+    {
+      "name": "Love music",
+      "match": "Love music",
+      "url": "https://www.fujitv.co.jp/lovemusic/"
+    },
+    {
+      "name": "ミュージックフェア",
+      "match": "ミュージックフェア",
+      "url": "https://www.fujitv.co.jp/MF/"
+    },
+    {
+      "name": "Hello! Music Lab。",
+      "match": "Hello! Music Lab",
+      "url": "https://www.tv-tokyo.co.jp/hellolab/"
+    },
+    {
+      "name": "うたコン",
+      "match": "うたコン",
+      "url": "https://www.nhk.jp/p/utacon/ts/PQ1JMZK3QK/"
+    },
+    {
+      "name": "Venue101",
+      "match": "Venue101",
+      "url": "https://www.nhk.jp/p/venue101/ts/2RXPMGPYNP/"
+    },
+    {
+      "name": "NHK紅白歌合戦",
+      "match": "紅白歌合戦",
+      "url": "https://www.nhk.or.jp/kouhaku/"
+    }
   ],
-  "music_title_words": ["ミュージックステーション", "Mステ", "CDTV", "うたコン", "Venue101", "with MUSIC", "Love music", "バズリズム", "ミュージックフェア", "Hello! Music Lab", "歌謡祭", "紅白", "音楽の日", "THE MUSIC DAY", "ベストアーティスト", "SUPER LIVE", "Premium Music", "歌番組", "ライブ!ライブ!", "MUSIC", "ミュージック", "うたの", "歌の"]
+  "music_title_words": [
+    "ミュージックステーション",
+    "Mステ",
+    "CDTV",
+    "うたコン",
+    "Venue101",
+    "with MUSIC",
+    "Love music",
+    "バズリズム",
+    "ミュージックフェア",
+    "Hello! Music Lab",
+    "歌謡祭",
+    "紅白",
+    "音楽の日",
+    "THE MUSIC DAY",
+    "ベストアーティスト",
+    "SUPER LIVE",
+    "Premium Music",
+    "歌番組",
+    "ライブ!ライブ!",
+    "MUSIC",
+    "ミュージック",
+    "うたの",
+    "歌の"
+  ]
 }

@@ -204,7 +204,9 @@ def match_artist(text, artist):
     groups = [t for t in artist["group_terms"] if term_hit(text, t)]
     members = [m for m in artist.get("member_terms", []) if term_hit(text, m)]
     if artist.get("member_requires_group") and not groups:
-        members = []
+        # グループ名がなくても拾うメンバー（member_standalone）だけ残す
+        solo = set(artist.get("member_standalone", []))
+        members = [m for m in members if m in solo]
     return groups + members
 
 

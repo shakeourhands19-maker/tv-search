@@ -34,4 +34,7 @@ jobs:
           git add docs/data
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then git add debug; fi
           git diff --cached --quiet || git commit -m "データ更新 $(TZ=Asia/Tokyo date '+%m/%d %H:%M')"
+          git restore debug 2>/dev/null || true
+          git clean -fdq debug 2>/dev/null || true
+          git pull --rebase --autostash origin main
           git push
