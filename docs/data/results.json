@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T08:49:56.266152+09:00",
+ "updated_at": "2026-12-20T09:30:52.214023+09:00",
  "artists": [
   {
    "id": "mei",
@@ -33,6 +33,15 @@
     "遠藤彩加里",
     "川嶋美楓",
     "林仁愛"
+   ]
+  },
+  {
+   "id": "ini",
+   "name": "INI",
+   "terms": [
+    "INI",
+    "柾哉",
+    "フェンファン"
    ]
   }
  ],
@@ -99,6 +108,29 @@
    "sources": [
     "番組表",
     "ハロプロ公式",
+    "番組公式サイト"
+   ],
+   "notes": [
+    "「CDTVライブ!ライブ!」公式サイトに名前あり（どの回かは公式サイトで確認を）"
+   ],
+   "epg_id": "AmdBAQR7sAM",
+   "band": "地上波"
+  },
+  {
+   "artist": "ini",
+   "status": "sapporo",
+   "title": "CDTVライブ!ライブ!クリスマス 年間ランキングFes.字デ",
+   "desc": "★SixTONES★M!LK★EBiDAN★King & Prince★ILLIT★=LOVE★Number_i★BE:FIRST★FRUITS ZIPPER",
+   "station": "HBC",
+   "start": "2026-12-21T18:00:00+09:00",
+   "end": "2026-12-21T22:00:00+09:00",
+   "date": "2026-12-21",
+   "url": "https://bangumi.org/tv_events/AmdBAQR7sAM?overwrite_area=10",
+   "terms": [
+    "INI"
+   ],
+   "sources": [
+    "番組表",
     "番組公式サイト"
    ],
    "notes": [
@@ -293,12 +325,6 @@
     "source": "Lemino"
    },
    {
-    "title": "ME:I冠番組「美味美味ME:I」収録に80名招待、お腹が鳴りそう(音楽ナタリー) - Yahoo!ニュース",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYXzh3Rm1vZW1JSHJFQk9yN0dNaXdxMU1zMENBUGhUak1Md1ZTOHQ0NWZRVWRUaF9UY0FsOXkyLXdickRxTXExS25fTy1tXzdGeXNSSDlWSDV0XzZQR0N6NUYwMjBYRGY4UmdmS0huemVTSTFMcGpvbWVwd2VnZGM?oc=5",
-    "date": "Mon, 07 Dec 2026 08:00:00 GMT",
-    "source": "Yahoo!ニュース"
-   },
-   {
     "title": "ME:I、『LuckyFes’26』初出演 新曲「FLUTE」をパワフルに披露 - 山陽新聞",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SaHpkRWhxRjNOLVB3STdLbEJpTURfVUpDcEUydzZQalNySDlFX2VaNm1kQ25MM3FMb2pGeXFlT2tEdTlzdl80a3hqQ2pGLTVoTzVmUUc5ek0yRFk1SF9XbHRzR1JRQVczY200UW0yY3VnbHRUTFpUTjJ2aw?oc=5",
     "date": "Wed, 16 Dec 2026 20:56:25 GMT",
@@ -311,10 +337,22 @@
     "source": "佐賀新聞"
    },
    {
+    "title": "2026 FNS歌謡祭 - フジテレビ",
+    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE84SmFaUDdIMmk2S0xodDI2dlRiUGhoUncxT3liZFBJa3NHZFMtWk5TTjZHeGtsS3drbmI0eTFIY3dFODQ?oc=5",
+    "date": "Wed, 09 Dec 2026 08:00:00 GMT",
+    "source": "フジテレビ"
+   },
+   {
     "title": "本日放送「2026FNS歌謡祭」第2夜タイムテーブル発表!EBiDAN、KEY TO LIT、モナキ、King & Prince、≠MEら出演者の登場時間・歌唱曲は - ナタリー",
     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBMRXZNOTdmMG9HMHpkT29lXzc3OGdtTzVwSmVfRS05empDRmhIU1dXLUJJQXBGSmRwc2wzbzBabHVNNjk0ci1Kd1liLWk?oc=5",
     "date": "Wed, 09 Dec 2026 08:00:00 GMT",
     "source": "ナタリー"
+   },
+   {
+    "title": "ME:I冠番組「美味美味ME:I」収録に80名招待、お腹が鳴りそう (音楽ナタリー) - Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYVpmZzYzd0lSQ0FfT3ZsWnNCa2U4Nm43V2JkWEtDR0R5NU5qTElhb1gtZVpEZ3NXZ0poRTM4Vnh6VTh3UDJid3c1OFV0bnAzamozMG1weDY5QjBZOTVpaGRVZjYyTzNVVks0MkhoU3ZZT1hDamN2NW03VWFZU3FEOVlkc01PZTdDY3VCYTJB?oc=5",
+    "date": "Mon, 07 Dec 2026 08:00:00 GMT",
+    "source": "Yahoo!ニュース"
    },
    {
     "title": "元ME:I・佐々木心菜、MV初出演「楽しく撮影することができました」【コメント全文】 - 福井新聞社",
@@ -335,16 +373,16 @@
     "source": "調布経済新聞"
    },
    {
+    "title": "ME:I冠番組「美味美味ME:I」収録に80名招待、お腹が鳴りそう - JOYSOUND 音楽ニュース",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VZVJLTEtuVFVfMGY2eUhucGQzVk9sVVRaaVBqaU1ad0p2bnlkZFZwRXhFOHVxbVVJV05iQ1hlcnU1Y1NuOURMa3pTMmZ2LS0zZGc?oc=5",
+    "date": "Sun, 06 Dec 2026 15:01:00 GMT",
+    "source": "JOYSOUND 音楽ニュース"
+   },
+   {
     "title": "ME:I『Rock & Roll Pretty』が急上昇、再生数伸長率68.6%で1位 『FNS歌謡祭』出演で注目 - emogram",
     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1BRjdFVzkxUEVKUU9BUzUwcDdlTjZ3aXZEX1UtclpBQTNJdmpBTERqblVCem92N1MyZVFpNFBLc3hKeWJqYlpOVg?oc=5",
     "date": "Thu, 10 Dec 2026 08:00:00 GMT",
     "source": "emogram"
-   },
-   {
-    "title": "ME:I冠番組「美味美味ME:I」収録に80名招待、お腹が鳴りそう (音楽ナタリー) - Yahoo!ニュース",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYVpmZzYzd0lSQ0FfT3ZsWnNCa2U4Nm43V2JkWEtDR0R5NU5qTElhb1gtZVpEZ3NXZ0poRTM4Vnh6VTh3UDJid3c1OFV0bnAzamozMG1weDY5QjBZOTVpaGRVZjYyTzNVVks0MkhoU3ZZT1hDamN2NW03VWFZU3FEOVlkc01PZTdDY3VCYTJB?oc=5",
-    "date": "Mon, 07 Dec 2026 08:00:00 GMT",
-    "source": "Yahoo!ニュース"
    },
    {
     "title": "『FNS歌謡祭』第4弾出演アーティストAdo、Creepy Nuts、ME:Iら12組を解禁 今年もサンリオの仲間が大集結【一覧】 - 山陽新聞",
@@ -369,12 +407,6 @@
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMlpzaEFpVno2bVpxMnpsMy1VbndXM3RnXzhEUi1kYTdLTy1Fa2psRk5peUJLR3JNRGdRTEJGS1lsTm95RUpaZUJUaVF5UGhlQkRSN0p4UnVCb1JZZzZ3RE9DeUtPc1lJRGtOOXVIQy0zd0dtelZrUEhBZ3dRdVBQaDBtUk50dldtXzBZZDM5ZXRkQlRoMmExeEVTajhKUE5fdFFwTDZCalFSX0NqVFFNcUwzLTJ6c0FhRVRHZ1NKc1RRMjVFWTdkUmctX3p4bHpKcnNoeTZR?oc=5",
     "date": "Tue, 15 Dec 2026 19:56:57 GMT",
     "source": "WEBザテレビジョン"
-   },
-   {
-    "title": "『COUNTDOWN JAPAN 26/27』全179組の出演アーティスト発表 櫻坂46、幾田りら、西野カナ、モナキ、稲葉浩志、中島健人ら決定 - 山陽新聞",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53d2NzVVV5VkxqeXhmZko5VktmZlZyZEdFc2NJWXdvRUw4XzQ1LUxzSDlDSGwyZ1lNN1hzcUNNc3AyVWJLRlFmTjhKczBRajctX0JiZGROcHlzSFFvZXVzdGFNVC1xQm85?oc=5",
-    "date": "Tue, 15 Dec 2026 16:54:32 GMT",
-    "source": "山陽新聞"
    }
   ],
   "juicejuice": [
@@ -468,6 +500,98 @@
     "date": "Thu, 17 Dec 2026 22:16:09 GMT",
     "source": "Yahoo!ニュース"
    }
+  ],
+  "ini": [
+   {
+    "title": "3月28日(日)「CDTVライブ!ライブ!春の大感謝祭2027」出演決定! - INI OFFICIAL SITE",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNUlhtMmFCR0J4TnAzanRCRU5rOGVpZ0NIdWhERkxxXy1CU052RUNzWGYtcWt6aVZyRm5xRFg4bXNxd0taZU9RT1VwUnNFQUtRbUhR?oc=5",
+    "date": "Mon, 14 Dec 2026 12:34:54 GMT",
+    "source": "INI OFFICIAL SITE"
+   },
+   {
+    "title": "INIら第2弾出演アーティスト発表!Travis Japan × BE:FIRST × MAZZELがマイケル・ジャクソンSPステージも『発表!今年イチバン聴いた歌~年間ミュージックアワード2026~』 - CanCam.jp",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1KdWxkUnRLT0gtczJoLUUwLWhVUnpqOEE4RVBkRXB6a2N3SE9ZQ2JaRjJ1em8zUEs1QjN1cWh1M2Z1LXQ4UHlaQzFB?oc=5",
+    "date": "Thu, 17 Dec 2026 20:00:00 GMT",
+    "source": "CanCam.jp"
+   },
+   {
+    "title": "画像・写真 | INI、買い物上手なメンバーは後藤威尊 買い物術を披露「おトクな割引情報を常にチェックしています」 2枚目 - オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96VHM5UW1rTUllQ192a3VNT3FiMzRnc3NIcF9lMkotM1o2ek1FbUlsd19rTDYwcVVobFJwTGJlVG9lcnRxV0w3SlhES21fUUNpSW1jcXUyYW90UQ?oc=5",
+    "date": "Thu, 10 Dec 2026 08:00:00 GMT",
+    "source": "オリコンニュース"
+   },
+   {
+    "title": "画像・写真 | INI池﨑理人、知的なメガネ姿披露「メロではないです」 木村柾哉の衣装も絶賛 17枚目 - オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kSU5oRUo0YlJ3SVZYT2RmcTJLU0FWaEdtWFpwVDFyazlhbUx6TkFPbnBMWUFCMjItckRsVjVqQ1RIamVUVk1NYXFvYnJsWWN4VTJUWVBvblEwOHM?oc=5",
+    "date": "Thu, 10 Dec 2026 03:48:00 GMT",
+    "source": "オリコンニュース"
+   },
+   {
+    "title": "画像・写真 | INI池﨑理人、知的なメガネ姿披露「メロではないです」 木村柾哉の衣装も絶賛 21枚目 - オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42QjhXcFVtUXlSMEhjTE9KMVUyQl8xSmlkZkRieG9MUGczMFUtUmZPU0J0cnVWeGRvaG9lU1hzSjJCSU4yX1h4eHp0SDFWX2NINWs3a3JvRnJrVE0?oc=5",
+    "date": "Thu, 10 Dec 2026 03:48:00 GMT",
+    "source": "オリコンニュース"
+   },
+   {
+    "title": "画像・写真 | INI池﨑理人、知的なメガネ姿披露「メロではないです」 木村柾哉の衣装も絶賛 16枚目 - オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15SEExY3NJQ21fSkdrdkk3OXlNLXhpVDJzM3FVUDNsWklJelJkWHEtcDdHVXRuSzY3dVU4QzVJdmFOaGZ5cEFJc281dnNkTHlWY0JFTmdQbnV2ckU?oc=5",
+    "date": "Thu, 10 Dec 2026 03:48:00 GMT",
+    "source": "オリコンニュース"
+   },
+   {
+    "title": "画像・写真 | INI池﨑理人、知的なメガネ姿披露「メロではないです」 木村柾哉の衣装も絶賛 15枚目 - オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ua3hMWXU3VjNQSWp0Njh3MGlfakRidS1oZzNFWm9BbWhXN3dUODdKRU1ydVBMdW1Zc3RhUDlIbVpBVDZOSTRabVFNcnl0TVJyM01pYkYwZFVHNDA?oc=5",
+    "date": "Thu, 10 Dec 2026 08:00:00 GMT",
+    "source": "オリコンニュース"
+   },
+   {
+    "title": "画像・写真 | INI池﨑理人、知的なメガネ姿披露「メロではないです」 木村柾哉の衣装も絶賛 19枚目 - オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05Zm9adE1GRFY1QjluQlhRMjFlb0FfMjEwN09MZmdoVWhmRERlUUFxNnVaaHpReTRVT0xmc1NZM3pENWU1cVF3UE9FamdSRWcyRGd6MFJOZ1Y1bjA?oc=5",
+    "date": "Thu, 10 Dec 2026 08:00:00 GMT",
+    "source": "オリコンニュース"
+   },
+   {
+    "title": "画像・写真 | INI、買い物上手なメンバーは後藤威尊 買い物術を披露「おトクな割引情報を常にチェックしています」 17枚目 - オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Zd2ZZcWUwMkZTZ0Znck83S1V5Q21ic3VwUGZnck5tdXJucWM3dU50dkppQ3NYM0loeHhtT2RWN0dseFQwd0tLVXdLeENnNXZiWGlCYmVRY3hfVDA?oc=5",
+    "date": "Thu, 10 Dec 2026 04:18:00 GMT",
+    "source": "オリコンニュース"
+   },
+   {
+    "title": "画像・写真 | INI池﨑理人、知的なメガネ姿披露「メロではないです」 木村柾哉の衣装も絶賛 23枚目 - オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yVmlXT3M2RFpJRndoYmRVeEN3V29tSEJVSy00bjdjWmVPbGhpRlQ5YzZ6SjFVOGhpYUlYSVBsS1JDSHFGRXRERUcydmYzbURzQ2ZRUGdPSDhwWm8?oc=5",
+    "date": "Thu, 10 Dec 2026 03:48:00 GMT",
+    "source": "オリコンニュース"
+   },
+   {
+    "title": "画像・写真 | INI池﨑理人、知的なメガネ姿披露「メロではないです」 木村柾哉の衣装も絶賛 9枚目 - オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4Z2ZSc0dHTDNEaUlEclo3X2tkV1NLMVFDR0pRS3NlSUhrRWFTODBEeXhSd1BvMXV2VUhIQjZDUHFRSGF2dVFKT0RCNzFMRXhuaTJTWGZCMXZqZw?oc=5",
+    "date": "Thu, 10 Dec 2026 08:00:00 GMT",
+    "source": "オリコンニュース"
+   },
+   {
+    "title": "画像・写真 | INI池﨑理人、知的なメガネ姿披露「メロではないです」 木村柾哉の衣装も絶賛 12枚目 - オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IdjluakdVRnFlY2pWUGdTNUxWZW1nVkYtVWc4RFpMcjZPalpNSzB6R0ViRXByaEVqZTR6anQxUS1paFlpUUUxeF9OLXhWYVktUWcwSC1JX2NaUVk?oc=5",
+    "date": "Thu, 10 Dec 2026 08:00:00 GMT",
+    "source": "オリコンニュース"
+   },
+   {
+    "title": "画像・写真 | INI池﨑理人、知的なメガネ姿披露「メロではないです」 木村柾哉の衣装も絶賛 13枚目 - オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05WmtZdHdGVE5QT2RBNWphN1MzcWhTX1pIeERjdnpoZVR0b2gxTnh5TWx3VmRTeENJVDR2VXp1NVpQRlZPWl82NUtIZmNfcG9OYlcyUW41NlF1REk?oc=5",
+    "date": "Thu, 10 Dec 2026 08:00:00 GMT",
+    "source": "オリコンニュース"
+   },
+   {
+    "title": "画像・写真 | INI池﨑理人、知的なメガネ姿披露「メロではないです」 木村柾哉の衣装も絶賛 14枚目 - オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UcXFvdlYzV1RhUUpWbVFaMWhJbnhZQnBDOGEzNnlVRWwyN21jX3Bqd1k2YUxqOGdFMW95NEREbUtxdDA2LXVhaDJ5SV9ncTJTVkJheXBlUURydTA?oc=5",
+    "date": "Thu, 10 Dec 2026 08:00:00 GMT",
+    "source": "オリコンニュース"
+   },
+   {
+    "title": "画像・写真 | INI、買い物上手なメンバーは後藤威尊 買い物術を披露「おトクな割引情報を常にチェックしています」 15枚目 - オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hdlZMWmd1Q204QXAxRzJEby1US3F2UFk0SkNhdWNlbVB3MGREM05UdGw4TnMtV2JuN3IxeUtram1xeGdWQUlaeWlVaDl3Wk1KQ2hrc0pUUEhuUXc?oc=5",
+    "date": "Thu, 10 Dec 2026 04:18:00 GMT",
+    "source": "オリコンニュース"
+   }
   ]
  },
  "sources": [
@@ -510,7 +634,7 @@
   {
    "name": "番組公式：CDTVライブ!ライブ!",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "note": ""
   },
   {
@@ -575,6 +699,12 @@
   },
   {
    "name": "ニュース（Juice=Juice）",
+   "ok": true,
+   "count": 15,
+   "note": ""
+  },
+  {
+   "name": "ニュース（INI）",
    "ok": true,
    "count": 15,
    "note": ""
