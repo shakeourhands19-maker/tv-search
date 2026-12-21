@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T09:21:15.303656+09:00",
+ "updated_at": "2026-12-21T19:22:40.264558+09:00",
  "artists": [
   {
    "id": "mei",
@@ -197,15 +197,41 @@
   {
    "artist": "mei",
    "status": "sapporo",
-   "title": "ミュージックステーション SUPER LIVE 2026デ字",
-   "desc": "豪華アーティスト集結!",
+   "title": "世界の何だコレ!?ミステリー▽ホワイトハッカーが警鐘!恐怖のスマホ侵入字",
+   "desc": "今年のナゾ大調査▽1月中国へ...上野の双子パンダ...シャオシャオ・レイレイは今?▽W杯で躍進、カーボベルデどんな国?▽りくりゅう五輪金メダル!40年前の漫画が予言?",
+   "station": "UHB",
+   "start": "2026-12-23T19:00:00+09:00",
+   "end": "2026-12-23T20:54:00+09:00",
+   "date": "2026-12-23",
+   "url": "https://bangumi.org/tv_events/AmdhAoJWcAM?overwrite_area=10",
+   "terms": [
+    "KEIKO",
+    "ME:I",
+    "TSUZUMI"
+   ],
+   "sources": [
+    "番組表",
+    "ME:I 公式"
+   ],
+   "notes": [],
+   "epg_id": "AmdhAoJWcAM",
+   "band": "地上波"
+  },
+  {
+   "artist": "mei",
+   "status": "sapporo",
+   "title": "ミュージックステーション SUPER LIVE 2026 豪華60組が集結!デ字",
+   "desc": "中森明菜、松平健、槇原敬之、M!LK、Mrs. GREEN APPLE、Snow Man、timelesz、EXILE、Creepy Nuts、HANA......",
    "station": "HTB",
    "start": "2026-12-25T16:30:00+09:00",
    "end": "2026-12-25T23:10:00+09:00",
    "date": "2026-12-25",
    "url": "https://bangumi.org/tv_events/AmeBAgdv8AM?overwrite_area=10",
-   "terms": [],
+   "terms": [
+    "ME:I"
+   ],
    "sources": [
+    "番組表",
     "ME:I 公式"
    ],
    "notes": [],
@@ -215,16 +241,39 @@
   {
    "artist": "juicejuice",
    "status": "sapporo",
-   "title": "ミュージックステーション SUPER LIVE 2026デ字",
-   "desc": "豪華アーティスト集結!",
+   "title": "ミュージックステーション SUPER LIVE 2026 豪華60組が集結!デ字",
+   "desc": "中森明菜、松平健、槇原敬之、M!LK、Mrs. GREEN APPLE、Snow Man、timelesz、EXILE、Creepy Nuts、HANA......",
    "station": "HTB",
    "start": "2026-12-25T16:30:00+09:00",
    "end": "2026-12-25T23:10:00+09:00",
    "date": "2026-12-25",
    "url": "https://bangumi.org/tv_events/AmeBAgdv8AM?overwrite_area=10",
-   "terms": [],
+   "terms": [
+    "Juice=Juice"
+   ],
    "sources": [
+    "番組表",
     "ハロプロ公式"
+   ],
+   "notes": [],
+   "epg_id": "AmeBAgdv8AM",
+   "band": "地上波"
+  },
+  {
+   "artist": "ini",
+   "status": "sapporo",
+   "title": "ミュージックステーション SUPER LIVE 2026 豪華60組が集結!デ字",
+   "desc": "中森明菜、松平健、槇原敬之、M!LK、Mrs. GREEN APPLE、Snow Man、timelesz、EXILE、Creepy Nuts、HANA......",
+   "station": "HTB",
+   "start": "2026-12-25T16:30:00+09:00",
+   "end": "2026-12-25T23:10:00+09:00",
+   "date": "2026-12-25",
+   "url": "https://bangumi.org/tv_events/AmeBAgdv8AM?overwrite_area=10",
+   "terms": [
+    "INI"
+   ],
+   "sources": [
+    "番組表"
    ],
    "notes": [],
    "epg_id": "AmeBAgdv8AM",
@@ -299,18 +348,6 @@
  "news": {
   "mei": [
    {
-    "title": "ME:Iの冠番組「美味美味ME:I」番組観覧ご招待キャンペーン開始! - Lemino",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcEduTklDZ1dvcmVlZTduMjBucjNhbC1VS1I2d2RrOWZOLW54Vm5pU09sYVVVS1R3d3J5TVhBeWtXS2Z6WExFR2xkZ2hHXy03X3FVM1BQWmZxQUZsRUw2ZEpzV3Myd3RmMHh5bGVDWC1YOUtYb2oxZF9KeGFCdWl4Z0lGbGpFNWZ6NWR2YjNZRjBVRVpYeERKMkhHT0JxaHRo?oc=5",
-    "date": "Mon, 07 Dec 2026 08:00:00 GMT",
-    "source": "Lemino"
-   },
-   {
-    "title": "ME:I冠番組「美味美味ME:I」収録に80名招待、お腹が鳴りそう(音楽ナタリー) - Yahoo!ニュース",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYXzh3Rm1vZW1JSHJFQk9yN0dNaXdxMU1zMENBUGhUak1Md1ZTOHQ0NWZRVWRUaF9UY0FsOXkyLXdickRxTXExS25fTy1tXzdGeXNSSDlWSDV0XzZQR0N6NUYwMjBYRGY4UmdmS0huemVTSTFMcGpvbWVwd2VnZGM?oc=5",
-    "date": "Mon, 07 Dec 2026 08:00:00 GMT",
-    "source": "Yahoo!ニュース"
-   },
-   {
     "title": "ME:I、『LuckyFes’26』初出演 新曲「FLUTE」をパワフルに披露 - 山陽新聞",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SaHpkRWhxRjNOLVB3STdLbEJpTURfVUpDcEUydzZQalNySDlFX2VaNm1kQ25MM3FMb2pGeXFlT2tEdTlzdl80a3hqQ2pGLTVoTzVmUUc5ek0yRFk1SF9XbHRzR1JRQVczY200UW0yY3VnbHRUTFpUTjJ2aw?oc=5",
     "date": "Wed, 16 Dec 2026 20:56:25 GMT",
@@ -335,22 +372,10 @@
     "source": "福井新聞社"
    },
    {
-    "title": "ME:Iの冠番組「美味美味ME:I」番組観覧ご招待キャンペーン開始! - osaka style",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0wR0hVOFVtRzQ4RUZUcmw1QkR1a3g1VlUzMGxDR2RQS0RHZTdhRXdxc1F2d0FPanRUZnRkZkxaVGVrTnd6ZlJIclZSRFZldzV6?oc=5",
-    "date": "Mon, 07 Dec 2026 08:00:00 GMT",
-    "source": "osaka style"
-   },
-   {
     "title": "ME:I『Rock & Roll Pretty』が急上昇、再生数伸長率68.6%で1位 『FNS歌謡祭』出演で注目 - emogram",
     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1BRjdFVzkxUEVKUU9BUzUwcDdlTjZ3aXZEX1UtclpBQTNJdmpBTERqblVCem92N1MyZVFpNFBLc3hKeWJqYlpOVg?oc=5",
     "date": "Thu, 10 Dec 2026 08:00:00 GMT",
     "source": "emogram"
-   },
-   {
-    "title": "ME:Iの冠番組「美味美味ME:I」番組観覧ご招待キャンペーン開始! - 調布経済新聞",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zSndpWTQwUFJXZ0k4MlRIYXF0WGk3LXA4akJzU0VSQVBmTVFnRElRUTJnNkxTY3NfNjkyTTJtSXB4RDhEYVRZT1BGX1VOSklRdnc?oc=5",
-    "date": "Mon, 07 Dec 2026 08:00:00 GMT",
-    "source": "調布経済新聞"
    },
    {
     "title": "元ME:I・佐々木心菜、MV初出演「楽しく撮影することができました」【コメント全文】 - 山陽新聞",
@@ -359,15 +384,15 @@
     "source": "山陽新聞"
    },
    {
-    "title": "ME:I冠番組「美味美味ME:I」収録に80名招待、お腹が鳴りそう (音楽ナタリー) - Yahoo!ニュース",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYVpmZzYzd0lSQ0FfT3ZsWnNCa2U4Nm43V2JkWEtDR0R5NU5qTElhb1gtZVpEZ3NXZ0poRTM4Vnh6VTh3UDJid3c1OFV0bnAzamozMG1weDY5QjBZOTVpaGRVZjYyTzNVVks0MkhoU3ZZT1hDamN2NW03VWFZU3FEOVlkc01PZTdDY3VCYTJB?oc=5",
-    "date": "Mon, 07 Dec 2026 08:00:00 GMT",
-    "source": "Yahoo!ニュース"
-   },
-   {
     "title": "【写真・画像】元ME:I・佐々木心菜、MV初出演「楽しく撮影することができました」【コメント全文】 | | オリコンニュース - 佐賀新聞",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rc2ZwejdvYTB4b1BqclhWSkNxV1llODBXckF5YTZEUXRDWWRTcEV2Y0xMNmFmVkNxZjZScENZak1uQk1DSzJZUDVRdTFudHVSdHVvN0F2MjhGYVlwUUd1VDRzX2E?oc=5",
     "date": "Fri, 18 Dec 2026 04:29:30 GMT",
+    "source": "佐賀新聞"
+   },
+   {
+    "title": "『FNS歌謡祭』第4弾出演アーティストAdo、Creepy Nuts、ME:Iら12組を解禁 今年もサンリオの仲間が大集結【一覧】 - 佐賀新聞",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuWGxyTGFHXzdQdHM2Vnk3S1ZaVVRNTWpWVll1QThJWVBiSkcyZGNSNmU2WlJLdFRfaks1ZWEyZVpuTjMyMXRxNFBDekhSdDl2TDRMcmpHS2NpeVJpZUE?oc=5",
+    "date": "Tue, 15 Dec 2026 07:30:00 GMT",
     "source": "佐賀新聞"
    },
    {
@@ -377,16 +402,40 @@
     "source": "山陽新聞"
    },
    {
-    "title": "『FNS歌謡祭』第4弾出演アーティストAdo、Creepy Nuts、ME:Iら12組を解禁 今年もサンリオの仲間が大集結【一覧】 - 佐賀新聞",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuWGxyTGFHXzdQdHM2Vnk3S1ZaVVRNTWpWVll1QThJWVBiSkcyZGNSNmU2WlJLdFRfaks1ZWEyZVpuTjMyMXRxNFBDekhSdDl2TDRMcmpHS2NpeVJpZUE?oc=5",
-    "date": "Tue, 15 Dec 2026 07:30:00 GMT",
-    "source": "佐賀新聞"
-   },
-   {
     "title": "<THE MUSIC DAY 2025>ME:Iが登場!「合計で何回「Click」と言ったか数えてみてほしい」 - WEBザテレビジョン",
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMlpzaEFpVno2bVpxMnpsMy1VbndXM3RnXzhEUi1kYTdLTy1Fa2psRk5peUJLR3JNRGdRTEJGS1lsTm95RUpaZUJUaVF5UGhlQkRSN0p4UnVCb1JZZzZ3RE9DeUtPc1lJRGtOOXVIQy0zd0dtelZrUEhBZ3dRdVBQaDBtUk50dldtXzBZZDM5ZXRkQlRoMmExeEVTajhKUE5fdFFwTDZCalFSX0NqVFFNcUwzLTJ6c0FhRVRHZ1NKc1RRMjVFWTdkUmctX3p4bHpKcnNoeTZR?oc=5",
     "date": "Tue, 15 Dec 2026 19:56:57 GMT",
     "source": "WEBザテレビジョン"
+   },
+   {
+    "title": "ME:I、結成3周年のショーケースで全4曲を披露!山本すずの20歳をファンと祝福 - dメニューニュース",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaUVrRmxEVTNETEtKdjZDWTduZGhyUjhQSXBwZWJkbXZDNzBiSGh1U2RYSEQ3MXBnQkM5UXM2djh1VmNUckxMODRjajl3Q2JnRDI1YkVybGxwRl9TVUxSLUJhV1ZobFhOUTlaY2c3UHl5WTVtLUFFdVh1UXpZX3UtdzZwR0d2aHR3SXfSAY8BQVVfeXFMUHFrQ1VsTnktU0JBNzEyaFdHaXRod1diLUp6enNUTUxNb0ZSMlpmWmxhYXJBbTE2dEZmc3ByVzUxM2kxRjVTT0RJMDBldWRQaWtKUWVhWXRMeGxIeEVDWmtVaS1vb0haYlpPTW5CTHdkbVkxZzctVTA3VVB2OUZ1WkFXZjJCcWdpZzVnbUdvMGM?oc=5",
+    "date": "Sun, 20 Dec 2026 23:00:00 GMT",
+    "source": "ｄメニューニュース"
+   },
+   {
+    "title": "12/25「バズリズム02」出演アーティスト発表 - dメニューニュース",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbnMzVmluMjdCUDcyYW44QklsZzM2TDlVdVQtN2pwQXhWa1N6ekl2Nm9SUUZqNWhXLW91ZXRfb2tJakp2WWNFZlltUUhiM01nM21aRUoyMFAtRlJVWlJQUlc2a2xxTFVuemdUVHYyVklOTG1vMnZDUDF5TjlTbU9wUG8wdmhsQ1ZiemVkTWhVd3hDQ1pmZEVqLU1PQnJNc3ZRNlczbGYtUHFVR0o2cDg3VDFOd2pfRjBEakVJUE42cDRDUHlsblpxUjVxSTExcVZsYTZtVV9B0gGGAUFVX3lxTE5PWnhZZ3pTXy1rYW4yTUpNUTNMSW9JRG5ESFlRQ2UxOFBkT3R2M2I2a2NIaEktdVlOT3JfOGZOcHdUSVFRTWFtWDc1YmVWSjVyUEVfNlo4QWNTdUUwUEVHUTdlQUYwYm84TUJhZ1l2Qm5mN0J6VVR4VGhscGJ4aEs1aHNLRE1B?oc=5",
+    "date": "Sun, 20 Dec 2026 01:32:00 GMT",
+    "source": "ｄメニューニュース"
+   },
+   {
+    "title": "『2026FNS歌謡祭』第1夜タイムテーブル|出演者・歌唱曲、TVer見逃し配信情報 - THE FIRST TIMES",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xSmNZR3RfMU0zV2JPOEFodzFIaVRhQzVlQWlrYjFRMnFiZHJVSXl2NGdra3N1aU4zemJrMHdNbGdrQlBWUHA0ZnozQ3hrYzhvMXVJZHdQUFA?oc=5",
+    "date": "Wed, 09 Dec 2026 08:00:00 GMT",
+    "source": "THE FIRST TIMES"
+   },
+   {
+    "title": "『2026FNS歌謡祭』菊池風磨&“マッサマンファミリー”が登場 10年ぶり出演ポルノグラフィティが「サウダージ」披露【第2夜見どころ】 - Infoseek",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLZ09RRk0tSnFNTFY2RC12Skp2dVoyWEg3MTVPYzMwaGM2VzhzTWJfRl9YMmhrS0N5NHpZenFjQ3E5SGRERXE3dGdIa09MSVBvNHFKM1RIcV9JVGJaN2RCYQ?oc=5",
+    "date": "Wed, 09 Dec 2026 10:45:00 GMT",
+    "source": "Infoseek"
+   },
+   {
+    "title": "【2026FNS歌謡祭】Travis Japan、体調不良で不在の吉澤閑也が“ハンガー”で出演 6人で愛あふれるパフォーマンス - AGARA 紀伊民報",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JM0VONGFDWXE3SjhQQ3QycGJKWWlYc3FWbWROYkhwYlp2QUN1SEVnNkdMdHgtOVZfbnJMWmplWG5Tb1l4Mk9wem9JaE9EMUE?oc=5",
+    "date": "Wed, 09 Dec 2026 10:39:00 GMT",
+    "source": "AGARA 紀伊民報"
    }
   ],
   "juicejuice": [
@@ -415,16 +464,16 @@
     "source": "フジテレビ"
    },
    {
-    "title": "Juice=Juice人気メンバー、10年前は朝の顔...「おはスタ」30周年特別番組出演へ「あの子だって気づいて鳥肌立った」 - スポーツ報知",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fN3MxRkZZYTBOVHdSM3BfbnZlcmJ0VE1KMXN3NEEwVGFTanBLbWU5X3RRdjNGZUhad3J2a0w5U1Q2TEhDVGlnRS05U3Y1VWR5d1lDbXQxWlUtblZTdGtXbVFn?oc=5",
-    "date": "Fri, 18 Dec 2026 00:16:00 GMT",
-    "source": "スポーツ報知"
-   },
-   {
     "title": "May J.、尾崎裕哉、小林幸子、Juice=Juice、KEY TO LIT、スカパラ、Ayumu Imazuが出演!『ノンストップ!歌謡祭』開催 - めざましmedia",
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9OaXE2eGtfYkduQlhhT1JBc19mT2dIRTBCS0ZRYXRnUU1NRzZTYmpvbzlnMWJQZjhKTXlQWHVaNG1OOUFBbm1Bb0lVUkMyTFFvcmJN?oc=5",
     "date": "Thu, 17 Dec 2026 22:00:00 GMT",
     "source": "めざましmedia"
+   },
+   {
+    "title": "Juice=Juice人気メンバー、10年前は朝の顔...「おはスタ」30周年特別番組出演へ「あの子だって気づいて鳥肌立った」 - スポーツ報知",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fN3MxRkZZYTBOVHdSM3BfbnZlcmJ0VE1KMXN3NEEwVGFTanBLbWU5X3RRdjNGZUhad3J2a0w5U1Q2TEhDVGlnRS05U3Y1VWR5d1lDbXQxWlUtblZTdGtXbVFn?oc=5",
+    "date": "Fri, 18 Dec 2026 00:16:00 GMT",
+    "source": "スポーツ報知"
    },
    {
     "title": "Juice=Juice、見せた百戦錬磨の実力 歌姫・段原瑠々の不在を10人でカバー「大エースを欠いてもこの火力」<GIFT - WEBザテレビジョン",
@@ -445,12 +494,6 @@
     "source": "ファミ通"
    },
    {
-    "title": "KEY TO LIT・Juice=Juice・小林幸子ら出演「ノンストップ!歌謡祭」5日間のスタジオ生パフォーマンス - dメニューニュース",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQUtYVDk0dC1fc2ZMSzFCV3BoYmtrQWZnTnVhdjdhUzZHQ2E5OVpSRkJyZFVkeHROdHg3XzlwVXNnYjJrV1phdTRwaXZGc2VEUzdIODZ4R253eVhwSE1xMzJERUJQTGFxRVk2V2lmVng2Uk9jc19yZEJ0M0JhTnhYampicUNVQ1dYT194WlVXNlVJdmtjMFg1bHVYZ0tLdE95YjU0TW5jYVYwMEc4UmtqQTI3Tk1GVWhadDV4Ulk3cldncEUwWExSVmJfekhfbTBM0gGAAUFVX3lxTE5JQ1V1REV2ZmhQbndMdHo5RlRGbTEzQWprVzlfX2hwdTJZWkppaU55NnMyTjJYVFVRSU1hOWNYdll0dlFoVVBxR21MeE10MWVhSmRFbTRMS2hiN3dOVnM4MDRKQW8tQmowSTVMU2JFNk4zTUtiZ2pTdWoxWlRZNmVo?oc=5",
-    "date": "Thu, 17 Dec 2026 22:47:26 GMT",
-    "source": "ｄメニューニュース"
-   },
-   {
     "title": "Juice=Juice川嶋美楓が「ケンミンショー」1人で出演、もうすぐ誕生日 (音楽ナタリー) - Yahoo!ニュース",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN3ZTZV9ZM1JaZXh4U3dtdXNua0lKbEQ3TXlPR2NmOWZPcFR3YnYtRGZNSFdBV3FMUnZWUGMzNk5oUEEyUkstWVNmV09URGpySE14WlE5SEtaTkFlb3NJSkprWHAtRG90aDFFd1JUaXhXX3RVZk9KRUhPSWxfNnRrNTU4ZW42ZkJFbkpiRmtn?oc=5",
     "date": "Tue, 08 Dec 2026 08:00:00 GMT",
@@ -463,21 +506,27 @@
     "source": "ナタリー"
    },
    {
-    "title": "May J.、尾崎裕哉、小林幸子、Juice=Juice、KEY TO LIT、スカパラ、Ayumu Imazuが出演!『ノンストップ!歌謡祭』開催 - めざましmedia",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aRks4aXdDdGZoSGhNbllyZFdTWTNZUjVrQ2tublJXemw1QVNnSkRWZF9aM294cU1oRFNYT3VvR1VZdUY0NWZNVnBjdERKc19MTDZNcDBpS0l0T29peElzV1lZNGRnQQ?oc=5",
-    "date": "Fri, 18 Dec 2026 00:26:46 GMT",
-    "source": "めざましmedia"
+    "title": "Juice=Juice(じゅーすじゅーす)のプロフィール・画像・写真 - WEBザテレビジョン",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9teFQ3ekticlRTU0JiLXIzXzFxTmlPXzZkVU5lclZ6T2VjYWsxYjd1Vkp3aWNhby13TG5Cdjk1NTdKblZwTEhWaGYtTQ?oc=5",
+    "date": "Sun, 20 Dec 2026 14:19:15 GMT",
+    "source": "WEBザテレビジョン"
    },
    {
     "title": "KEY TO LIT・Juice=Juice・小林幸子ら出演「ノンストップ!歌謡祭」5日間のスタジオ生パフォーマンス (モデルプレス) - Yahoo!ニュース",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRXhCMGo4WlRjdTBKSFJlcURITjdoU2dDYzYyVFJvVjdyQW9RSmJsVGxUWlh3VFY0N1FzTlVTSTg3TktvTWk1WDlqMTNiM0Z5OTA3eV94b2YxSzJMbU9UVkFENi1iTEFDTWplUWNNVkloS2tSZlAyYmFPSVNqZHZ5RzBGa0hwUWVQeTFtZnZB?oc=5",
-    "date": "Thu, 17 Dec 2026 22:16:09 GMT",
+    "date": "Thu, 17 Dec 2026 22:00:05 GMT",
     "source": "Yahoo!ニュース"
    },
    {
     "title": "KEY TO LIT・Juice=Juice・小林幸子ら出演「ノンストップ!歌謡祭」5日間のスタジオ生パフォーマンス (2026年12月18日掲載) - ライブドアニュース",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50SFFxSDZGd3daUXpKbUc2bXEtX25lUFdGeVVWZ09JODNIb3RWUG9zTF9pYnJseUJhbzJKeXNJeUl5R0Itb1d3dnVYa1VkeV9rYk53NWpYbVh5UVRpZVE?oc=5",
     "date": "Thu, 17 Dec 2026 22:00:00 GMT",
+    "source": "ライブドアニュース"
+   },
+   {
+    "title": "Juice=Juice人気メンバー、10年前は朝の顔...「おはスタ」30周年特別番組出演へ「あの子だって気づいて鳥肌立った」 - ライブドアニュース",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JXzZzdW9Wc2Q5VUYtSnBiamJGdE5QVlkxRDdaclFXQWpRczRwY0dKMC1VRzJENVJMT2FVc1hRWGVqZDNOMzVpTFBlYnVKLUtjVlA5YUY0NkVTSFdKNHc?oc=5",
+    "date": "Fri, 18 Dec 2026 00:16:00 GMT",
     "source": "ライブドアニュース"
    }
   ],
@@ -578,7 +627,7 @@
   {
    "name": "Gガイド 番組表（札幌 地上波）",
    "ok": true,
-   "count": 2190,
+   "count": 2189,
    "note": "8/8日分"
   },
   {
@@ -590,8 +639,8 @@
   {
    "name": "ME:I 公式スケジュール",
    "ok": true,
-   "count": 9,
-   "note": "TV 9件・雑誌 5件"
+   "count": 10,
+   "note": "TV 10件・雑誌 5件"
   },
   {
    "name": "Juice=Juice 公式スケジュール",
@@ -607,7 +656,7 @@
   },
   {
    "name": "番組公式：ミュージックステーション",
-   "ok": false,
+   "ok": true,
    "count": 0,
    "note": ""
   },
@@ -668,7 +717,7 @@
   {
    "name": "Gガイド 番組詳細",
    "ok": true,
-   "count": 72,
+   "count": 75,
    "note": ""
   },
   {
