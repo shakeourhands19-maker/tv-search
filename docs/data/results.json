@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T00:13:24.686712+09:00",
+ "updated_at": "2026-12-21T09:21:15.303656+09:00",
  "artists": [
   {
    "id": "mei",
@@ -46,28 +46,6 @@
   }
  ],
  "items": [
-  {
-   "artist": "juicejuice",
-   "status": "sapporo",
-   "title": "Hello! Music Lab。",
-   "desc": "ハロー!プロジェクトの楽曲に焦点を当てた音楽番組 ▼佐藤優樹「Dominant Life!」 つんく♂作 ご挨拶ナンバーを深掘り ▼アンジュ「RED LI...",
-   "station": "BSテレ東",
-   "start": "2026-12-21T01:10:00+09:00",
-   "end": "2026-12-21T01:40:00+09:00",
-   "date": "2026-12-20",
-   "url": "https://bangumi.org/tv_events/AmdACrJk0AE",
-   "terms": [
-    "Juice=Juice"
-   ],
-   "sources": [
-    "番組公式サイト"
-   ],
-   "notes": [
-    "「Hello! Music Lab。」公式サイトに名前あり（どの回かは公式サイトで確認を）"
-   ],
-   "epg_id": "AmdACrJk0AE",
-   "band": "BS"
-  },
   {
    "artist": "juicejuice",
    "status": "sapporo",
@@ -308,9 +286,12 @@
    ],
    "sources": [
     "番組表",
-    "ハロプロ公式（HELLO! PROJECT）"
+    "ハロプロ公式（HELLO! PROJECT）",
+    "番組公式サイト"
    ],
-   "notes": [],
+   "notes": [
+    "「Hello! Music Lab。」公式サイトに名前あり（どの回かは公式サイトで確認を）"
+   ],
    "epg_id": "AmewCrJ24AE",
    "band": "BS"
   }
@@ -360,16 +341,16 @@
     "source": "osaka style"
    },
    {
-    "title": "ME:Iの冠番組「美味美味ME:I」番組観覧ご招待キャンペーン開始! - 調布経済新聞",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zSndpWTQwUFJXZ0k4MlRIYXF0WGk3LXA4akJzU0VSQVBmTVFnRElRUTJnNkxTY3NfNjkyTTJtSXB4RDhEYVRZT1BGX1VOSklRdnc?oc=5",
-    "date": "Mon, 07 Dec 2026 08:00:00 GMT",
-    "source": "調布経済新聞"
-   },
-   {
     "title": "ME:I『Rock & Roll Pretty』が急上昇、再生数伸長率68.6%で1位 『FNS歌謡祭』出演で注目 - emogram",
     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1BRjdFVzkxUEVKUU9BUzUwcDdlTjZ3aXZEX1UtclpBQTNJdmpBTERqblVCem92N1MyZVFpNFBLc3hKeWJqYlpOVg?oc=5",
     "date": "Thu, 10 Dec 2026 08:00:00 GMT",
     "source": "emogram"
+   },
+   {
+    "title": "ME:Iの冠番組「美味美味ME:I」番組観覧ご招待キャンペーン開始! - 調布経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zSndpWTQwUFJXZ0k4MlRIYXF0WGk3LXA4akJzU0VSQVBmTVFnRElRUTJnNkxTY3NfNjkyTTJtSXB4RDhEYVRZT1BGX1VOSklRdnc?oc=5",
+    "date": "Mon, 07 Dec 2026 08:00:00 GMT",
+    "source": "調布経済新聞"
    },
    {
     "title": "元ME:I・佐々木心菜、MV初出演「楽しく撮影することができました」【コメント全文】 - 山陽新聞",
@@ -390,16 +371,16 @@
     "source": "佐賀新聞"
    },
    {
-    "title": "『FNS歌謡祭』第4弾出演アーティストAdo、Creepy Nuts、ME:Iら12組を解禁 今年もサンリオの仲間が大集結【一覧】 - 佐賀新聞",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JSklNOGRmZldDcU9nX1ZleU9iVmJkdmxsNkRMTXlOX0NZMUNzOTFlanBfUy1QaV9jelpCUzNHX0wyT09nV3BtRTBIS2lZdVhqRHNvcl8yU19MeEgzYWVZbjlDaDI?oc=5",
-    "date": "Mon, 14 Dec 2026 21:11:17 GMT",
-    "source": "佐賀新聞"
-   },
-   {
     "title": "『FNS歌謡祭』第4弾出演アーティストAdo、Creepy Nuts、ME:Iら12組を解禁 今年もサンリオの仲間が大集結【一覧】 - 山陽新聞",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8ySVAyRVhkNDExUThxcVZJaWoycmtNcTRrTmtiLVhuTVNra1EtckM4T19XM2ZLdU90b0g1Vm5iSWFiTVVPM2FpdDk3SXU1UVdCRkE?oc=5",
     "date": "Sat, 12 Dec 2026 08:00:00 GMT",
     "source": "山陽新聞"
+   },
+   {
+    "title": "『FNS歌謡祭』第4弾出演アーティストAdo、Creepy Nuts、ME:Iら12組を解禁 今年もサンリオの仲間が大集結【一覧】 - 佐賀新聞",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuWGxyTGFHXzdQdHM2Vnk3S1ZaVVRNTWpWVll1QThJWVBiSkcyZGNSNmU2WlJLdFRfaks1ZWEyZVpuTjMyMXRxNFBDekhSdDl2TDRMcmpHS2NpeVJpZUE?oc=5",
+    "date": "Tue, 15 Dec 2026 07:30:00 GMT",
+    "source": "佐賀新聞"
    },
    {
     "title": "<THE MUSIC DAY 2025>ME:Iが登場!「合計で何回「Click」と言ったか数えてみてほしい」 - WEBザテレビジョン",
@@ -446,12 +427,6 @@
     "source": "めざましmedia"
    },
    {
-    "title": "【ハロプロ】モーニング娘。'26櫻井梨央とJuice=Juice石山咲良・遠藤彩加里の「ハロ通GAMES」が2026年12月18日21時より生放送。『SONIC PICO PARK』&『オーバークック』をプレイ - ファミ通",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9UNVotM1U3bnJTSElwaUpiN1JNbXViWGl2S3pxdWxaTE1BSU1WSzBIekQ3RWJOQ1hoVVdLb2lmejU2X2NtcGRhNGNqSGtRWXZqTm1qc3NxRQ?oc=5",
-    "date": "Thu, 17 Dec 2026 05:30:00 GMT",
-    "source": "ファミ通"
-   },
-   {
     "title": "Juice=Juice、見せた百戦錬磨の実力 歌姫・段原瑠々の不在を10人でカバー「大エースを欠いてもこの火力」<GIFT - WEBザテレビジョン",
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaS1aN3J5eU5TV1FMUkJ3ejFROGx0cV8xeG8zWlduOXk0TzJ4SG1XdjBHUFB0ajdZU01jVmZMSENCZGp5QTZVT2tSSGRBbkFkZlgtYWpXZ2JIN2hxQTFQTzhtUHlaNnNTVU9aMHl1LXZhOGhMTjI3bVVXeGNhYlh3VHNfVlJKeEhnWW9QN3oxT2lOV3laU2hjN2Y0ZVZzT2dCeV9SZ09Mb2RuSEJ3emVjM2RMRFdaY2NQTWcxUlA0Q01faXBpN1J1SXdsZEwzMVdGalA3ZktB?oc=5",
     "date": "Tue, 08 Dec 2026 16:16:16 GMT",
@@ -462,6 +437,12 @@
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1OcTFBOFZEQmlyb284YXkwekJTanhpTkhQOWJJNEM4VXJpMjJqSnhyX2V1TDVvZERhMjE4VFZmTFFhVDZBTXM3bnhvbDNkUE9pT1NIVXY4OXl5SG9kcWc?oc=5",
     "date": "Fri, 18 Dec 2026 14:50:15 GMT",
     "source": "ライブドアニュース"
+   },
+   {
+    "title": "【ハロプロ】モーニング娘。'26櫻井梨央とJuice=Juice石山咲良・遠藤彩加里の「ハロ通GAMES」が2026年12月18日21時より生放送。『SONIC PICO PARK』&『オーバークック』をプレイ - ファミ通",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9UNVotM1U3bnJTSElwaUpiN1JNbXViWGl2S3pxdWxaTE1BSU1WSzBIekQ3RWJOQ1hoVVdLb2lmejU2X2NtcGRhNGNqSGtRWXZqTm1qc3NxRQ?oc=5",
+    "date": "Thu, 17 Dec 2026 05:30:00 GMT",
+    "source": "ファミ通"
    },
    {
     "title": "KEY TO LIT・Juice=Juice・小林幸子ら出演「ノンストップ!歌謡祭」5日間のスタジオ生パフォーマンス - dメニューニュース",
@@ -597,13 +578,13 @@
   {
    "name": "Gガイド 番組表（札幌 地上波）",
    "ok": true,
-   "count": 2288,
+   "count": 2190,
    "note": "8/8日分"
   },
   {
    "name": "Gガイド 番組表（BS）",
    "ok": true,
-   "count": 5335,
+   "count": 5262,
    "note": "8/8日分"
   },
   {
@@ -687,7 +668,7 @@
   {
    "name": "Gガイド 番組詳細",
    "ok": true,
-   "count": 73,
+   "count": 72,
    "note": ""
   },
   {
