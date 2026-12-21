@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T19:22:40.264558+09:00",
+ "updated_at": "2026-12-22T03:53:03.784434+09:00",
  "artists": [
   {
    "id": "mei",
@@ -48,88 +48,16 @@
  "items": [
   {
    "artist": "juicejuice",
-   "status": "sapporo",
-   "title": "CDTVライブ!ライブ!クリスマス 年間ランキングFes.字デ",
-   "desc": "★SixTONES★M!LK★EBiDAN★King & Prince★ILLIT★=LOVE★Number_i★BE:FIRST★FRUITS ZIPPER",
-   "station": "HBC",
-   "start": "2026-12-21T18:00:00+09:00",
-   "end": "2026-12-21T22:00:00+09:00",
-   "date": "2026-12-21",
-   "url": "https://bangumi.org/tv_events/AmdBAQR7sAM?overwrite_area=10",
-   "terms": [
-    "Juice=Juice",
-    "井上玲音",
-    "段原瑠々"
-   ],
-   "sources": [
-    "番組表",
-    "ハロプロ公式",
-    "番組公式サイト"
-   ],
-   "notes": [
-    "「CDTVライブ!ライブ!」公式サイトに名前あり（どの回かは公式サイトで確認を）"
-   ],
-   "epg_id": "AmdBAQR7sAM",
-   "band": "地上波"
-  },
-  {
-   "artist": "ini",
-   "status": "sapporo",
-   "title": "CDTVライブ!ライブ!クリスマス 年間ランキングFes.字デ",
-   "desc": "★SixTONES★M!LK★EBiDAN★King & Prince★ILLIT★=LOVE★Number_i★BE:FIRST★FRUITS ZIPPER",
-   "station": "HBC",
-   "start": "2026-12-21T18:00:00+09:00",
-   "end": "2026-12-21T22:00:00+09:00",
-   "date": "2026-12-21",
-   "url": "https://bangumi.org/tv_events/AmdBAQR7sAM?overwrite_area=10",
-   "terms": [
-    "INI"
-   ],
-   "sources": [
-    "番組表",
-    "番組公式サイト"
-   ],
-   "notes": [
-    "「CDTVライブ!ライブ!」公式サイトに名前あり（どの回かは公式サイトで確認を）"
-   ],
-   "epg_id": "AmdBAQR7sAM",
-   "band": "地上波"
-  },
-  {
-   "artist": "mei",
-   "status": "sapporo",
-   "title": "CDTVライブ!ライブ!クリスマス 年間ランキングFes.字デ",
-   "desc": "★SixTONES★M!LK★EBiDAN★King & Prince★ILLIT★=LOVE★Number_i★BE:FIRST★FRUITS ZIPPER",
-   "station": "HBC",
-   "start": "2026-12-21T18:00:00+09:00",
-   "end": "2026-12-21T22:00:00+09:00",
-   "date": "2026-12-21",
-   "url": "https://bangumi.org/tv_events/AmdBAQR7sAM?overwrite_area=10",
-   "terms": [
-    "ME:I"
-   ],
-   "sources": [
-    "番組公式サイト"
-   ],
-   "notes": [
-    "「CDTVライブ!ライブ!」公式サイトに名前あり（どの回かは公式サイトで確認を）"
-   ],
-   "epg_id": "AmdBAQR7sAM",
-   "band": "地上波"
-  },
-  {
-   "artist": "juicejuice",
    "status": "key_only",
    "title": "Hello! Music Lab。",
    "desc": "",
    "station": "TVh",
    "start": "2026-12-22T01:00:00+09:00",
-   "end": "2026-12-22T01:30:00+09:00",
+   "end": null,
    "date": "2026-12-22",
-   "url": "https://www.tv-tokyo.co.jp/hellolab/",
+   "url": "https://www.tv-tokyo.co.jp/talent/246745/",
    "terms": [],
    "sources": [
-    "ハロプロ公式（HELLO! PROJECT）",
     "テレ東 出演番組"
    ],
    "band": "地上波",
@@ -140,16 +68,15 @@
   {
    "artist": "juicejuice",
    "status": "key_only",
-   "title": "プレミアMelodiX!",
+   "title": "MelodiX!年末総集編☆EBiDAN/モナキ/AKB48/MAZZEL/のん/平手友梨奈/KO1KEYZほか",
    "desc": "",
    "station": "TVh",
    "start": "2026-12-22T02:50:00+09:00",
-   "end": "2026-12-22T03:20:00+09:00",
+   "end": null,
    "date": "2026-12-22",
-   "url": "https://www.tv-tokyo.co.jp/melodix_premium/",
+   "url": "https://www.tv-tokyo.co.jp/talent/246745/",
    "terms": [],
    "sources": [
-    "ハロプロ公式",
     "テレ東 出演番組"
    ],
    "band": "地上波",
@@ -343,6 +270,66 @@
    ],
    "epg_id": "AmewCrJ24AE",
    "band": "BS"
+  },
+  {
+   "artist": "juicejuice",
+   "status": "sapporo",
+   "title": "おはスタ30周年直前!平成令和30年まるわかりスペシャル!字",
+   "desc": "OHA!小学生必見!ワクワクが詰まってる情報ステーション・おはスタ!話題のゲームやホビー、アニメ、映画など...見逃せない最新情報をお届け!!",
+   "station": "TVh",
+   "start": "2026-12-28T08:00:00+09:00",
+   "end": "2026-12-28T09:00:00+09:00",
+   "date": "2026-12-28",
+   "url": "https://bangumi.org/tv_events/AmexAwMUYAM?overwrite_area=10",
+   "terms": [
+    "Juice=Juice",
+    "井上玲音"
+   ],
+   "sources": [
+    "番組表",
+    "ハロプロ公式（Juice=Juice:井上玲音）"
+   ],
+   "notes": [],
+   "epg_id": "AmexAwMUYAM",
+   "band": "地上波"
+  },
+  {
+   "artist": "juicejuice",
+   "status": "key_only",
+   "title": "Hello! Music Lab。",
+   "desc": "",
+   "station": "TVh",
+   "start": "2026-12-29T01:00:00+09:00",
+   "end": "2026-12-29T01:30:00+09:00",
+   "date": "2026-12-29",
+   "url": "https://www.tv-tokyo.co.jp/hellolab/",
+   "terms": [],
+   "sources": [
+    "ハロプロ公式（HELLO! PROJECT）"
+   ],
+   "band": "地上波",
+   "notes": [
+    "東京での放送日時。札幌の番組表ではまだ確認できていません（時差放送・未放送の可能性）"
+   ]
+  },
+  {
+   "artist": "mei",
+   "status": "key_only",
+   "title": "CDTVライブ!ライブ!年越しカウントダウンFes.2026→2027",
+   "desc": "",
+   "station": "HBC",
+   "start": "2026-12-31T23:45:00+09:00",
+   "end": "2027-01-01T05:00:00+09:00",
+   "date": "2026-12-31",
+   "url": "https://me-i.jp/schedule/detail/1568",
+   "terms": [],
+   "sources": [
+    "ME:I 公式"
+   ],
+   "band": "地上波",
+   "notes": [
+    "東京での放送日時。札幌の番組表ではまだ確認できていません（時差放送・未放送の可能性）"
+   ]
   }
  ],
  "news": {
@@ -378,6 +365,12 @@
     "source": "emogram"
    },
    {
+    "title": "BoAから&TEAMまで「CDTVライブ!ライブ!年越しカウントダウンFes.2026→2027」出演者75組を発表 - Kstyle",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFUzFzQ29tYmlIWkhwRWZBVVJQeV9VRzcxQ2VKd0o5QXFxdGJMRnRlV1JuTlkwMGE5OWJ6Y3NOYVBuZjgteTZZR2JzRTB1NzRPR3duSllMVVI3QmF6?oc=5",
+    "date": "Mon, 21 Dec 2026 13:00:00 GMT",
+    "source": "Kstyle"
+   },
+   {
     "title": "元ME:I・佐々木心菜、MV初出演「楽しく撮影することができました」【コメント全文】 - 山陽新聞",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlTXk0aEhYZDBUUHFXVUFlLXJDS0R5alE1QW5DRHZJTGdTcDQtWHRiSFd6a0Q1QnJMRVdBbEFPSWhOOG5pTV9KZkxxRE9XbUZHMTBEQ1UwM195M1VXSzhkdGtObHlLbWFhbzVwaDNhQQ?oc=5",
     "date": "Sun, 20 Dec 2026 01:07:30 GMT",
@@ -388,6 +381,12 @@
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rc2ZwejdvYTB4b1BqclhWSkNxV1llODBXckF5YTZEUXRDWWRTcEV2Y0xMNmFmVkNxZjZScENZak1uQk1DSzJZUDVRdTFudHVSdHVvN0F2MjhGYVlwUUd1VDRzX2E?oc=5",
     "date": "Fri, 18 Dec 2026 04:29:30 GMT",
     "source": "佐賀新聞"
+   },
+   {
+    "title": "「CDTVライブ!ライブ!年越しFes.」出演者は=LOVE、KEY TO LIT、HANA、ミセス、M!LKら70組以上 - ナタリー",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zWklhbmVnZ1NITXFmemU0SS1rcXNiSEpaRDN0ZXhYZjR2YTlfNDgtV0hkWXNRNjhNRzBMT09hNVIyempyeFdjU1NrM2M?oc=5",
+    "date": "Mon, 21 Dec 2026 13:00:00 GMT",
+    "source": "ナタリー"
    },
    {
     "title": "『FNS歌謡祭』第4弾出演アーティストAdo、Creepy Nuts、ME:Iら12組を解禁 今年もサンリオの仲間が大集結【一覧】 - 佐賀新聞",
@@ -408,15 +407,15 @@
     "source": "WEBザテレビジョン"
    },
    {
-    "title": "ME:I、結成3周年のショーケースで全4曲を披露!山本すずの20歳をファンと祝福 - dメニューニュース",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaUVrRmxEVTNETEtKdjZDWTduZGhyUjhQSXBwZWJkbXZDNzBiSGh1U2RYSEQ3MXBnQkM5UXM2djh1VmNUckxMODRjajl3Q2JnRDI1YkVybGxwRl9TVUxSLUJhV1ZobFhOUTlaY2c3UHl5WTVtLUFFdVh1UXpZX3UtdzZwR0d2aHR3SXfSAY8BQVVfeXFMUHFrQ1VsTnktU0JBNzEyaFdHaXRod1diLUp6enNUTUxNb0ZSMlpmWmxhYXJBbTE2dEZmc3ByVzUxM2kxRjVTT0RJMDBldWRQaWtKUWVhWXRMeGxIeEVDWmtVaS1vb0haYlpPTW5CTHdkbVkxZzctVTA3VVB2OUZ1WkFXZjJCcWdpZzVnbUdvMGM?oc=5",
-    "date": "Sun, 20 Dec 2026 23:00:00 GMT",
+    "title": "12/25「バズリズム02」出演アーティスト発表 - dメニューニュース",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT1p4WWd6U18ta2FuMk1KTVEzTElvSURuREhZUUNlMThQZE90djNiNmtjSGhJLXVZTk9yXzhmTnB3VElRUU1hbVg3NWJlVko1clBFXzZaOEFjU3VFMFBFR1E3ZUFGMGJvOE1CYWdZdkJuZjdCelVUeFRobHBieGhLNWhzS0RNQdIBhgFBVV95cUxOT1p4WWd6U18ta2FuMk1KTVEzTElvSURuREhZUUNlMThQZE90djNiNmtjSGhJLXVZTk9yXzhmTnB3VElRUU1hbVg3NWJlVko1clBFXzZaOEFjU3VFMFBFR1E3ZUFGMGJvOE1CYWdZdkJuZjdCelVUeFRobHBieGhLNWhzS0RNQQ?oc=5",
+    "date": "Sun, 20 Dec 2026 01:32:00 GMT",
     "source": "ｄメニューニュース"
    },
    {
-    "title": "12/25「バズリズム02」出演アーティスト発表 - dメニューニュース",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbnMzVmluMjdCUDcyYW44QklsZzM2TDlVdVQtN2pwQXhWa1N6ekl2Nm9SUUZqNWhXLW91ZXRfb2tJakp2WWNFZlltUUhiM01nM21aRUoyMFAtRlJVWlJQUlc2a2xxTFVuemdUVHYyVklOTG1vMnZDUDF5TjlTbU9wUG8wdmhsQ1ZiemVkTWhVd3hDQ1pmZEVqLU1PQnJNc3ZRNlczbGYtUHFVR0o2cDg3VDFOd2pfRjBEakVJUE42cDRDUHlsblpxUjVxSTExcVZsYTZtVV9B0gGGAUFVX3lxTE5PWnhZZ3pTXy1rYW4yTUpNUTNMSW9JRG5ESFlRQ2UxOFBkT3R2M2I2a2NIaEktdVlOT3JfOGZOcHdUSVFRTWFtWDc1YmVWSjVyUEVfNlo4QWNTdUUwUEVHUTdlQUYwYm84TUJhZ1l2Qm5mN0J6VVR4VGhscGJ4aEs1aHNLRE1B?oc=5",
-    "date": "Sun, 20 Dec 2026 01:32:00 GMT",
+    "title": "ME:I、結成3周年のショーケースで全4曲を披露!山本すずの20歳をファンと祝福 - dメニューニュース",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaUVrRmxEVTNETEtKdjZDWTduZGhyUjhQSXBwZWJkbXZDNzBiSGh1U2RYSEQ3MXBnQkM5UXM2djh1VmNUckxMODRjajl3Q2JnRDI1YkVybGxwRl9TVUxSLUJhV1ZobFhOUTlaY2c3UHl5WTVtLUFFdVh1UXpZX3UtdzZwR0d2aHR3SXfSAY8BQVVfeXFMUHFrQ1VsTnktU0JBNzEyaFdHaXRod1diLUp6enNUTUxNb0ZSMlpmWmxhYXJBbTE2dEZmc3ByVzUxM2kxRjVTT0RJMDBldWRQaWtKUWVhWXRMeGxIeEVDWmtVaS1vb0haYlpPTW5CTHdkbVkxZzctVTA3VVB2OUZ1WkFXZjJCcWdpZzVnbUdvMGM?oc=5",
+    "date": "Sun, 20 Dec 2026 23:00:00 GMT",
     "source": "ｄメニューニュース"
    },
    {
@@ -424,18 +423,6 @@
     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xSmNZR3RfMU0zV2JPOEFodzFIaVRhQzVlQWlrYjFRMnFiZHJVSXl2NGdra3N1aU4zemJrMHdNbGdrQlBWUHA0ZnozQ3hrYzhvMXVJZHdQUFA?oc=5",
     "date": "Wed, 09 Dec 2026 08:00:00 GMT",
     "source": "THE FIRST TIMES"
-   },
-   {
-    "title": "『2026FNS歌謡祭』菊池風磨&“マッサマンファミリー”が登場 10年ぶり出演ポルノグラフィティが「サウダージ」披露【第2夜見どころ】 - Infoseek",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLZ09RRk0tSnFNTFY2RC12Skp2dVoyWEg3MTVPYzMwaGM2VzhzTWJfRl9YMmhrS0N5NHpZenFjQ3E5SGRERXE3dGdIa09MSVBvNHFKM1RIcV9JVGJaN2RCYQ?oc=5",
-    "date": "Wed, 09 Dec 2026 10:45:00 GMT",
-    "source": "Infoseek"
-   },
-   {
-    "title": "【2026FNS歌謡祭】Travis Japan、体調不良で不在の吉澤閑也が“ハンガー”で出演 6人で愛あふれるパフォーマンス - AGARA 紀伊民報",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JM0VONGFDWXE3SjhQQ3QycGJKWWlYc3FWbWROYkhwYlp2QUN1SEVnNkdMdHgtOVZfbnJMWmplWG5Tb1l4Mk9wem9JaE9EMUE?oc=5",
-    "date": "Wed, 09 Dec 2026 10:39:00 GMT",
-    "source": "AGARA 紀伊民報"
    }
   ],
   "juicejuice": [
@@ -482,16 +469,22 @@
     "source": "WEBザテレビジョン"
    },
    {
+    "title": "【ハロプロ】モーニング娘。'26櫻井梨央とJuice=Juice石山咲良・遠藤彩加里の「ハロ通GAMES」が2026年12月18日21時より生放送。『SONIC PICO PARK』&『オーバークック』をプレイ - ファミ通",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9UNVotM1U3bnJTSElwaUpiN1JNbXViWGl2S3pxdWxaTE1BSU1WSzBIekQ3RWJOQ1hoVVdLb2lmejU2X2NtcGRhNGNqSGtRWXZqTm1qc3NxRQ?oc=5",
+    "date": "Thu, 17 Dec 2026 05:30:00 GMT",
+    "source": "ファミ通"
+   },
+   {
     "title": "Juice=Juice、JUNON最新号に登場 今年多数出演、音楽番組での心がけを明かす (2026年12月18日掲載) - ライブドアニュース",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1OcTFBOFZEQmlyb284YXkwekJTanhpTkhQOWJJNEM4VXJpMjJqSnhyX2V1TDVvZERhMjE4VFZmTFFhVDZBTXM3bnhvbDNkUE9pT1NIVXY4OXl5SG9kcWc?oc=5",
     "date": "Fri, 18 Dec 2026 14:50:15 GMT",
     "source": "ライブドアニュース"
    },
    {
-    "title": "【ハロプロ】モーニング娘。'26櫻井梨央とJuice=Juice石山咲良・遠藤彩加里の「ハロ通GAMES」が2026年12月18日21時より生放送。『SONIC PICO PARK』&『オーバークック』をプレイ - ファミ通",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9UNVotM1U3bnJTSElwaUpiN1JNbXViWGl2S3pxdWxaTE1BSU1WSzBIekQ3RWJOQ1hoVVdLb2lmejU2X2NtcGRhNGNqSGtRWXZqTm1qc3NxRQ?oc=5",
-    "date": "Thu, 17 Dec 2026 05:30:00 GMT",
-    "source": "ファミ通"
+    "title": "KEY TO LIT・Juice=Juice・小林幸子ら出演「ノンストップ!歌謡祭」5日間のスタジオ生パフォーマンス - dメニューニュース",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZUNrWnN6X3g3VEhjRVNyWGFsdmw3QzNoZDZ1ZHMtTXQzTmMyS3htWXlmRVQ1bmp4YkJPSXZOV0draWdnamRRTXVfekZHRGtFYUFzYTRzRk44REZRV2drazBWVTBNX3JxRUlsUWNaNEp0ZHNhdVd2VEtDLWVjLWg2RVpYZkjSAYABQVVfeXFMTklDVXVERXZmaFBud0x0ejlGVEZtMTNBamtXOV9faHB1MllaSmlpTnk2czJOMlhUVVFJTWE5Y1h2WXR2UWhVUHFHbUx4TXQxZWFKZEVtNExLaGI3d05WczgwNEpBby1CajBJNUxTYkU2TjNNS2JnalN1ajFaVFk2ZWg?oc=5",
+    "date": "Thu, 17 Dec 2026 22:00:00 GMT",
+    "source": "ｄメニューニュース"
    },
    {
     "title": "Juice=Juice川嶋美楓が「ケンミンショー」1人で出演、もうすぐ誕生日 (音楽ナタリー) - Yahoo!ニュース",
@@ -508,7 +501,7 @@
    {
     "title": "Juice=Juice(じゅーすじゅーす)のプロフィール・画像・写真 - WEBザテレビジョン",
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9teFQ3ekticlRTU0JiLXIzXzFxTmlPXzZkVU5lclZ6T2VjYWsxYjd1Vkp3aWNhby13TG5Cdjk1NTdKblZwTEhWaGYtTQ?oc=5",
-    "date": "Sun, 20 Dec 2026 14:19:15 GMT",
+    "date": "Sun, 20 Dec 2026 14:40:57 GMT",
     "source": "WEBザテレビジョン"
    },
    {
@@ -521,12 +514,6 @@
     "title": "KEY TO LIT・Juice=Juice・小林幸子ら出演「ノンストップ!歌謡祭」5日間のスタジオ生パフォーマンス (2026年12月18日掲載) - ライブドアニュース",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50SFFxSDZGd3daUXpKbUc2bXEtX25lUFdGeVVWZ09JODNIb3RWUG9zTF9pYnJseUJhbzJKeXNJeUl5R0Itb1d3dnVYa1VkeV9rYk53NWpYbVh5UVRpZVE?oc=5",
     "date": "Thu, 17 Dec 2026 22:00:00 GMT",
-    "source": "ライブドアニュース"
-   },
-   {
-    "title": "Juice=Juice人気メンバー、10年前は朝の顔...「おはスタ」30周年特別番組出演へ「あの子だって気づいて鳥肌立った」 - ライブドアニュース",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JXzZzdW9Wc2Q5VUYtSnBiamJGdE5QVlkxRDdaclFXQWpRczRwY0dKMC1VRzJENVJMT2FVc1hRWGVqZDNOMzVpTFBlYnVKLUtjVlA5YUY0NkVTSFdKNHc?oc=5",
-    "date": "Fri, 18 Dec 2026 00:16:00 GMT",
     "source": "ライブドアニュース"
    }
   ],
@@ -627,25 +614,25 @@
   {
    "name": "Gガイド 番組表（札幌 地上波）",
    "ok": true,
-   "count": 2189,
+   "count": 2253,
    "note": "8/8日分"
   },
   {
    "name": "Gガイド 番組表（BS）",
    "ok": true,
-   "count": 5262,
+   "count": 5401,
    "note": "8/8日分"
   },
   {
    "name": "ME:I 公式スケジュール",
    "ok": true,
-   "count": 10,
-   "note": "TV 10件・雑誌 5件"
+   "count": 11,
+   "note": "TV 11件・雑誌 5件"
   },
   {
    "name": "Juice=Juice 公式スケジュール",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "note": ""
   },
   {
@@ -656,7 +643,7 @@
   },
   {
    "name": "番組公式：ミュージックステーション",
-   "ok": true,
+   "ok": false,
    "count": 0,
    "note": ""
   },
@@ -717,7 +704,7 @@
   {
    "name": "Gガイド 番組詳細",
    "ok": true,
-   "count": 75,
+   "count": 86,
    "note": ""
   },
   {
@@ -772,6 +759,26 @@
    "source": "ハロプロ公式",
    "members": [
     "林仁愛"
+   ]
+  },
+  {
+   "artist": "juicejuice",
+   "date": "2026-12-22",
+   "title": "MAQUIA 2月号",
+   "url": "https://www.helloproject.com/juicejuice/",
+   "source": "ハロプロ公式",
+   "members": [
+    "川嶋美楓"
+   ]
+  },
+  {
+   "artist": "juicejuice",
+   "date": "2026-12-28",
+   "title": "東京ニュース通信社「B.L.T.」連載「ハロラボ!!」",
+   "url": "https://bltweb.jp/",
+   "source": "ハロプロ公式",
+   "members": [
+    "HELLO! PROJECT"
    ]
   }
  ]
