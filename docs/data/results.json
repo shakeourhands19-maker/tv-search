@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T11:38:47.989345+09:00",
+ "updated_at": "2026-12-22T19:00:27.998248+09:00",
  "artists": [
   {
    "id": "mei",
@@ -110,15 +110,18 @@
   {
    "artist": "juicejuice",
    "status": "sapporo",
-   "title": "ノンストップ!字",
+   "title": "ノンストップ! 危険ヒートショック▽歌謡祭ラスボス降臨&Juice=Juice字",
    "desc": "MCバナナマン設楽統▼生活に直結するニュース・天気&注目のスポーツ・エンタメ・生活情報まで!旬な情報を、明るく・ノンストップ!でお届けします!",
    "station": "UHB",
    "start": "2026-12-23T09:00:00+09:00",
    "end": "2026-12-23T11:25:00+09:00",
    "date": "2026-12-23",
    "url": "https://bangumi.org/tv_events/AmdhAoJV0AM?overwrite_area=10",
-   "terms": [],
+   "terms": [
+    "Juice=Juice"
+   ],
    "sources": [
+    "番組表",
     "ハロプロ公式"
    ],
    "notes": [],
@@ -353,12 +356,6 @@
     "source": "佐賀新聞"
    },
    {
-    "title": "2026 FNS歌謡祭 - フジテレビ",
-    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE84SmFaUDdIMmk2S0xodDI2dlRiUGhoUncxT3liZFBJa3NHZFMtWk5TTjZHeGtsS3drbmI0eTFIY3dFODQ?oc=5",
-    "date": "Wed, 09 Dec 2026 08:00:00 GMT",
-    "source": "フジテレビ"
-   },
-   {
     "title": "元ME:I・佐々木心菜、MV初出演「楽しく撮影することができました」【コメント全文】 - 福井新聞社",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rUjN3clY4aXZfeDZicTNfYVpPcU1wWHBEbHd2UlBmdUNwYl9GMFhRT1h3aV8wLVllUE1fdE1rMUNSbm5vTjVQLXNITFlPWjREYTZyQXJyYTNpaG5fc213NWQzR01hZw?oc=5",
     "date": "Fri, 18 Dec 2026 05:46:52 GMT",
@@ -375,12 +372,6 @@
     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1BRjdFVzkxUEVKUU9BUzUwcDdlTjZ3aXZEX1UtclpBQTNJdmpBTERqblVCem92N1MyZVFpNFBLc3hKeWJqYlpOVg?oc=5",
     "date": "Thu, 10 Dec 2026 08:00:00 GMT",
     "source": "emogram"
-   },
-   {
-    "title": "BoAから&TEAMまで「CDTVライブ!ライブ!年越しカウントダウンFes.2026→2027」出演者75組を発表 - Kstyle",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFUzFzQ29tYmlIWkhwRWZBVVJQeV9VRzcxQ2VKd0o5QXFxdGJMRnRlV1JuTlkwMGE5OWJ6Y3NOYVBuZjgteTZZR2JzRTB1NzRPR3duSllMVVI3QmF6?oc=5",
-    "date": "Mon, 21 Dec 2026 13:00:00 GMT",
-    "source": "Kstyle"
    },
    {
     "title": "元ME:I・佐々木心菜、MV初出演「楽しく撮影することができました」【コメント全文】 - 山陽新聞",
@@ -413,9 +404,21 @@
     "source": "山陽新聞"
    },
    {
+    "title": "BoAから&TEAMまで「CDTVライブ!ライブ!年越しカウントダウンFes.2026→2027」出演者75組を発表 - Kstyle",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFUzFzQ29tYmlIWkhwRWZBVVJQeV9VRzcxQ2VKd0o5QXFxdGJMRnRlV1JuTlkwMGE5OWJ6Y3NOYVBuZjgteTZZR2JzRTB1NzRPR3duSllMVVI3QmF6?oc=5",
+    "date": "Mon, 21 Dec 2026 13:00:00 GMT",
+    "source": "Kstyle"
+   },
+   {
+    "title": "『2026 FNS歌謡祭』第2夜タイムテーブル。SixTONES、キンプリ、Ado、スピッツ、工藤静香ら出演【時間帯別の出演者・曲目一覧】 - ハフポスト",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zWVVTdUxXWmR3RmlkV3JKbFpUMkJjVkxDSUp4cDgycy1MNmlOV0Y0LU9QXzVFTEs4ZjBpRzQtVDA2b0k0MXlHNWlNc2c0YlB1R1E3Z2w1bzEzcklLTUg0aXRsOHFEZERfeWx4X2dHYzJsT0pXbHRjRA?oc=5",
+    "date": "Wed, 09 Dec 2026 08:00:00 GMT",
+    "source": "ハフポスト"
+   },
+   {
     "title": "<THE MUSIC DAY 2025>ME:Iが登場!「合計で何回「Click」と言ったか数えてみてほしい」 - WEBザテレビジョン",
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMlpzaEFpVno2bVpxMnpsMy1VbndXM3RnXzhEUi1kYTdLTy1Fa2psRk5peUJLR3JNRGdRTEJGS1lsTm95RUpaZUJUaVF5UGhlQkRSN0p4UnVCb1JZZzZ3RE9DeUtPc1lJRGtOOXVIQy0zd0dtelZrUEhBZ3dRdVBQaDBtUk50dldtXzBZZDM5ZXRkQlRoMmExeEVTajhKUE5fdFFwTDZCalFSX0NqVFFNcUwzLTJ6c0FhRVRHZ1NKc1RRMjVFWTdkUmctX3p4bHpKcnNoeTZR?oc=5",
-    "date": "Tue, 15 Dec 2026 19:56:57 GMT",
+    "date": "Tue, 22 Dec 2026 03:24:08 GMT",
     "source": "WEBザテレビジョン"
    },
    {
@@ -432,12 +435,6 @@
    }
   ],
   "juicejuice": [
-   {
-    "title": "Juice=Juice川嶋美楓が「ケンミンショー」1人で出演、もうすぐ誕生日 - ナタリー",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE94V1JCMlVabTZfTmRwOHJKNW1NZEV2UjlYb2FvUjVabWxHS3llQmpPbEZRb0V5U3N2M0JZTnR0cThLZWx6WWFNandoNWc?oc=5",
-    "date": "Tue, 08 Dec 2026 08:00:00 GMT",
-    "source": "ナタリー"
-   },
    {
     "title": "KEY TO LIT・Juice=Juice・小林幸子ら出演「ノンストップ!歌謡祭」5日間のスタジオ生パフォーマンス(モデルプレス) - Yahoo!ニュース",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRbUN3eUhzeXQ3QmduTFZYV1gxNjM4blc3Yk5EZF9xeVBfc0NSdk55NWg2MW5YY3BocXVhREJmRFdWSDdLWF9JVUhVVW1pV19JSUtyVDNaMmpNVjJ4SEZUaVJIYjh3aVVuVk1iTXJXU1g1N3hsenNYUVdBN3c2M00?oc=5",
@@ -457,6 +454,12 @@
     "source": "フジテレビ"
    },
    {
+    "title": "「ノンストップ!歌謡祭」5日間放送!KEY TO LIT、スカパラ、Juice=Juice、Ayumu Imazuら登場 - ナタリー",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9GQ0pnMFV5bmNJekNxa2lkVzJzTl9KUzYtV1VfaWdXWmNWRUFRdUgwaEMzTVh1a3R4WXF2eko2SENHNU5RQUdhSHc5d00?oc=5",
+    "date": "Thu, 17 Dec 2026 22:00:00 GMT",
+    "source": "ナタリー"
+   },
+   {
     "title": "May J.、尾崎裕哉、小林幸子、Juice=Juice、KEY TO LIT、スカパラ、Ayumu Imazuが出演!『ノンストップ!歌謡祭』開催 - めざましmedia",
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9OaXE2eGtfYkduQlhhT1JBc19mT2dIRTBCS0ZRYXRnUU1NRzZTYmpvbzlnMWJQZjhKTXlQWHVaNG1OOUFBbm1Bb0lVUkMyTFFvcmJN?oc=5",
     "date": "Thu, 17 Dec 2026 22:00:00 GMT",
@@ -467,12 +470,6 @@
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fN3MxRkZZYTBOVHdSM3BfbnZlcmJ0VE1KMXN3NEEwVGFTanBLbWU5X3RRdjNGZUhad3J2a0w5U1Q2TEhDVGlnRS05U3Y1VWR5d1lDbXQxWlUtblZTdGtXbVFn?oc=5",
     "date": "Fri, 18 Dec 2026 00:16:00 GMT",
     "source": "スポーツ報知"
-   },
-   {
-    "title": "Juice=Juice、見せた百戦錬磨の実力 歌姫・段原瑠々の不在を10人でカバー「大エースを欠いてもこの火力」<GIFT - WEBザテレビジョン",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaS1aN3J5eU5TV1FMUkJ3ejFROGx0cV8xeG8zWlduOXk0TzJ4SG1XdjBHUFB0ajdZU01jVmZMSENCZGp5QTZVT2tSSGRBbkFkZlgtYWpXZ2JIN2hxQTFQTzhtUHlaNnNTVU9aMHl1LXZhOGhMTjI3bVVXeGNhYlh3VHNfVlJKeEhnWW9QN3oxT2lOV3laU2hjN2Y0ZVZzT2dCeV9SZ09Mb2RuSEJ3emVjM2RMRFdaY2NQTWcxUlA0Q01faXBpN1J1SXdsZEwzMVdGalA3ZktB?oc=5",
-    "date": "Tue, 08 Dec 2026 16:16:16 GMT",
-    "source": "WEBザテレビジョン"
    },
    {
     "title": "【ハロプロ】モーニング娘。'26櫻井梨央とJuice=Juice石山咲良・遠藤彩加里の「ハロ通GAMES」が2026年12月18日21時より生放送。『SONIC PICO PARK』&『オーバークック』をプレイ - ファミ通",
@@ -487,28 +484,10 @@
     "source": "ライブドアニュース"
    },
    {
-    "title": "Juice=Juice川嶋美楓が「ケンミンショー」1人で出演、もうすぐ誕生日 (音楽ナタリー) - Yahoo!ニュース",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN3ZTZV9ZM1JaZXh4U3dtdXNua0lKbEQ3TXlPR2NmOWZPcFR3YnYtRGZNSFdBV3FMUnZWUGMzNk5oUEEyUkstWVNmV09URGpySE14WlE5SEtaTkFlb3NJSkprWHAtRG90aDFFd1JUaXhXX3RVZk9KRUhPSWxfNnRrNTU4ZW42ZkJFbkpiRmtn?oc=5",
-    "date": "Tue, 08 Dec 2026 08:00:00 GMT",
-    "source": "Yahoo!ニュース"
-   },
-   {
-    "title": "「ノンストップ!歌謡祭」5日間放送!KEY TO LIT、スカパラ、Juice=Juice、Ayumu Imazuら登場 - ナタリー",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9GQ0pnMFV5bmNJekNxa2lkVzJzTl9KUzYtV1VfaWdXWmNWRUFRdUgwaEMzTVh1a3R4WXF2eko2SENHNU5RQUdhSHc5d00?oc=5",
-    "date": "Thu, 17 Dec 2026 22:00:00 GMT",
-    "source": "ナタリー"
-   },
-   {
-    "title": "Juice=Juice江端妃咲、体調不良できょう16日のコンサート欠席を発表 あす17日の出演は改めて案内 - 山陽新聞",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdFhDNDRrc1pDRmlzT1RhbTFwZEI1TFJ3VHlJa21rN0tQNTJ6OTh1RVVBTmozU2Q5QmxrTlo5SHhHUjJaUTNCa2NGeS1FLUJ0WVhrbDg0dDBiS1EtYXcxZXgwYm9ZUFJyaWg3R3h6bXRfTnpDaHpsa21tdXpPUjE4OGlVd3ZEdw?oc=5",
-    "date": "Tue, 22 Dec 2026 00:17:28 GMT",
-    "source": "山陽新聞"
-   },
-   {
-    "title": "師走のラスト5日間 「ノンストップ!歌謡祭」をお届け - フジテレビ",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3M1JyaUM0TlVYaExmRUxjNGxnZ3hIYWIwbUJSdmJraDd0cU1pWFJnMjZmdW9yMkJFaHdzQkNrb2VnLTdhT2NJaUZ2N3pLTHVUb3pZdA?oc=5",
-    "date": "Fri, 18 Dec 2026 01:01:45 GMT",
-    "source": "フジテレビ"
+    "title": "Juice=Juice、見せた百戦錬磨の実力 歌姫・段原瑠々の不在を10人でカバー「大エースを欠いてもこの火力」<GIFT - WEBザテレビジョン",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaS1aN3J5eU5TV1FMUkJ3ejFROGx0cV8xeG8zWlduOXk0TzJ4SG1XdjBHUFB0ajdZU01jVmZMSENCZGp5QTZVT2tSSGRBbkFkZlgtYWpXZ2JIN2hxQTFQTzhtUHlaNnNTVU9aMHl1LXZhOGhMTjI3bVVXeGNhYlh3VHNfVlJKeEhnWW9QN3oxT2lOV3laU2hjN2Y0ZVZzT2dCeV9SZ09Mb2RuSEJ3emVjM2RMRFdaY2NQTWcxUlA0Q01faXBpN1J1SXdsZEwzMVdGalA3ZktB?oc=5",
+    "date": "Tue, 08 Dec 2026 16:16:16 GMT",
+    "source": "WEBザテレビジョン"
    },
    {
     "title": "KEY TO LIT・Juice=Juice・小林幸子ら出演「ノンストップ!歌謡祭」5日間のスタジオ生パフォーマンス (モデルプレス) - Yahoo!ニュース",
@@ -517,10 +496,34 @@
     "source": "Yahoo!ニュース"
    },
    {
+    "title": "師走のラスト5日間 「ノンストップ!歌謡祭」をお届け - フジテレビ",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3M1JyaUM0TlVYaExmRUxjNGxnZ3hIYWIwbUJSdmJraDd0cU1pWFJnMjZmdW9yMkJFaHdzQkNrb2VnLTdhT2NJaUZ2N3pLTHVUb3pZdA?oc=5",
+    "date": "Fri, 18 Dec 2026 01:01:45 GMT",
+    "source": "フジテレビ"
+   },
+   {
     "title": "Juice=Juice(じゅーすじゅーす)のプロフィール・画像・写真 - WEBザテレビジョン",
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9teFQ3ekticlRTU0JiLXIzXzFxTmlPXzZkVU5lclZ6T2VjYWsxYjd1Vkp3aWNhby13TG5Cdjk1NTdKblZwTEhWaGYtTQ?oc=5",
     "date": "Mon, 21 Dec 2026 14:32:32 GMT",
     "source": "WEBザテレビジョン"
+   },
+   {
+    "title": "KEY TO LIT・Juice=Juice・小林幸子ら出演「ノンストップ!歌謡祭」5日間のスタジオ生パフォーマンス (2026年12月18日掲載) - ライブドアニュース",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50SFFxSDZGd3daUXpKbUc2bXEtX25lUFdGeVVWZ09JODNIb3RWUG9zTF9pYnJseUJhbzJKeXNJeUl5R0Itb1d3dnVYa1VkeV9rYk53NWpYbVh5UVRpZVE?oc=5",
+    "date": "Thu, 17 Dec 2026 22:00:00 GMT",
+    "source": "ライブドアニュース"
+   },
+   {
+    "title": "Juice=Juice江端妃咲、体調不良できょう16日のコンサート欠席を発表 あす17日の出演は改めて案内 - 山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DOWI5bjV4XzFmUVFYMFdNVjBLc2VQMnNyNEhFRkFYSUYzOFNZT0FCRXJzZ1VZa1dsWkhHaXk4MTF6SmdMcFlhNHotbGN5MVh1OUE?oc=5",
+    "date": "Tue, 22 Dec 2026 02:01:18 GMT",
+    "source": "山陽新聞"
+   },
+   {
+    "title": "Juice=Juice人気メンバー、10年前は朝の顔...「おはスタ」30周年特別番組出演へ「あの子だって気づいて鳥肌立った」 - ライブドアニュース",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JXzZzdW9Wc2Q5VUYtSnBiamJGdE5QVlkxRDdaclFXQWpRczRwY0dKMC1VRzJENVJMT2FVc1hRWGVqZDNOMzVpTFBlYnVKLUtjVlA5YUY0NkVTSFdKNHc?oc=5",
+    "date": "Fri, 18 Dec 2026 00:16:00 GMT",
+    "source": "ライブドアニュース"
    }
   ],
   "ini": [
@@ -531,10 +534,10 @@
     "source": "INI OFFICIAL SITE"
    },
    {
-    "title": "画像・写真 | INI、買い物上手なメンバーは後藤威尊 買い物術を披露「おトクな割引情報を常にチェックしています」 2枚目 - オリコンニュース",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96VHM5UW1rTUllQ192a3VNT3FiMzRnc3NIcF9lMkotM1o2ek1FbUlsd19rTDYwcVVobFJwTGJlVG9lcnRxV0w3SlhES21fUUNpSW1jcXUyYW90UQ?oc=5",
-    "date": "Thu, 10 Dec 2026 08:00:00 GMT",
-    "source": "オリコンニュース"
+    "title": "8・31『CDTVライブ!ライブ!』出演アーティスト発表 BE:FIRST、INI、NCT WISH、TXT、MAZZELら【歌唱曲一覧】 - 山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTGFHUE4yRkhnYlJVTGVOdGQ5RmVwZG5xRTlZbXk5bWlEMTVOYlhsN3hNWE1MNjkwMW5hTWk4WTlqbWJMWW5uNUU3cFB1VUZIMVRBTGRxVm5NZXBMN05zV0d2SGxBYlo1U3pkOGZyQWJUSV9Oay1iRDgySktXaW9VSXF2czN1TWxKZzhrRVZPTTZUOXhzQklBQndNRmpWYzk2dWUtc09tSGZCd3Y0LXh6aUpwWEt6Y21lZHpFWFBXRDhFdE82VDAteUdrZ1haMU02Uy13SG0wdGZrNGFaTWp2UW9n?oc=5",
+    "date": "Mon, 21 Dec 2026 17:49:43 GMT",
+    "source": "山陽新聞"
    },
    {
     "title": "画像・写真 | INI池﨑理人、知的なメガネ姿披露「メロではないです」 木村柾哉の衣装も絶賛 20枚目 - オリコンニュース",
@@ -546,6 +549,12 @@
     "title": "画像・写真 | INI池﨑理人、知的なメガネ姿披露「メロではないです」 木村柾哉の衣装も絶賛 17枚目 - オリコンニュース",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kSU5oRUo0YlJ3SVZYT2RmcTJLU0FWaEdtWFpwVDFyazlhbUx6TkFPbnBMWUFCMjItckRsVjVqQ1RIamVUVk1NYXFvYnJsWWN4VTJUWVBvblEwOHM?oc=5",
     "date": "Thu, 10 Dec 2026 03:48:00 GMT",
+    "source": "オリコンニュース"
+   },
+   {
+    "title": "画像・写真 | INI、買い物上手なメンバーは後藤威尊 買い物術を披露「おトクな割引情報を常にチェックしています」 2枚目 - オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96VHM5UW1rTUllQ192a3VNT3FiMzRnc3NIcF9lMkotM1o2ek1FbUlsd19rTDYwcVVobFJwTGJlVG9lcnRxV0w3SlhES21fUUNpSW1jcXUyYW90UQ?oc=5",
+    "date": "Thu, 10 Dec 2026 08:00:00 GMT",
     "source": "オリコンニュース"
    },
    {
@@ -567,15 +576,15 @@
     "source": "オリコンニュース"
    },
    {
-    "title": "画像・写真 | INI池﨑理人、知的なメガネ姿披露「メロではないです」 木村柾哉の衣装も絶賛 15枚目 - オリコンニュース",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ua3hMWXU3VjNQSWp0Njh3MGlfakRidS1oZzNFWm9BbWhXN3dUODdKRU1ydVBMdW1Zc3RhUDlIbVpBVDZOSTRabVFNcnl0TVJyM01pYkYwZFVHNDA?oc=5",
-    "date": "Thu, 10 Dec 2026 08:00:00 GMT",
-    "source": "オリコンニュース"
-   },
-   {
     "title": "画像・写真 | INI、買い物上手なメンバーは後藤威尊 買い物術を披露「おトクな割引情報を常にチェックしています」 17枚目 - オリコンニュース",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Zd2ZZcWUwMkZTZ0Znck83S1V5Q21ic3VwUGZnck5tdXJucWM3dU50dkppQ3NYM0loeHhtT2RWN0dseFQwd0tLVXdLeENnNXZiWGlCYmVRY3hfVDA?oc=5",
     "date": "Thu, 10 Dec 2026 04:18:00 GMT",
+    "source": "オリコンニュース"
+   },
+   {
+    "title": "画像・写真 | INI池﨑理人、知的なメガネ姿披露「メロではないです」 木村柾哉の衣装も絶賛 15枚目 - オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ua3hMWXU3VjNQSWp0Njh3MGlfakRidS1oZzNFWm9BbWhXN3dUODdKRU1ydVBMdW1Zc3RhUDlIbVpBVDZOSTRabVFNcnl0TVJyM01pYkYwZFVHNDA?oc=5",
+    "date": "Thu, 10 Dec 2026 08:00:00 GMT",
     "source": "オリコンニュース"
    },
    {
@@ -603,12 +612,6 @@
     "source": "オリコンニュース"
    },
    {
-    "title": "画像・写真 | INI池﨑理人、知的なメガネ姿披露「メロではないです」 木村柾哉の衣装も絶賛 14枚目 - オリコンニュース",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UcXFvdlYzV1RhUUpWbVFaMWhJbnhZQnBDOGEzNnlVRWwyN21jX3Bqd1k2YUxqOGdFMW95NEREbUtxdDA2LXVhaDJ5SV9ncTJTVkJheXBlUURydTA?oc=5",
-    "date": "Thu, 10 Dec 2026 08:00:00 GMT",
-    "source": "オリコンニュース"
-   },
-   {
     "title": "画像・写真 | INI池﨑理人、知的なメガネ姿披露「メロではないです」 木村柾哉の衣装も絶賛 13枚目 - オリコンニュース",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05WmtZdHdGVE5QT2RBNWphN1MzcWhTX1pIeERjdnpoZVR0b2gxTnh5TWx3VmRTeENJVDR2VXp1NVpQRlZPWl82NUtIZmNfcG9OYlcyUW41NlF1REk?oc=5",
     "date": "Thu, 10 Dec 2026 08:00:00 GMT",
@@ -620,13 +623,13 @@
   {
    "name": "Gガイド 番組表（札幌 地上波）",
    "ok": true,
-   "count": 2165,
+   "count": 2170,
    "note": "8/8日分"
   },
   {
    "name": "Gガイド 番組表（BS）",
    "ok": true,
-   "count": 5183,
+   "count": 5187,
    "note": "8/8日分"
   },
   {
@@ -710,7 +713,7 @@
   {
    "name": "Gガイド 番組詳細",
    "ok": true,
-   "count": 86,
+   "count": 88,
    "note": ""
   },
   {
