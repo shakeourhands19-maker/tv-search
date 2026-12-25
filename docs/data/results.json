@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T19:12:36.471785+09:00",
+ "updated_at": "2026-12-26T01:30:24.077870+09:00",
  "artists": [
   {
    "id": "mei",
@@ -81,8 +81,7 @@
     "Juice=Juice"
    ],
    "sources": [
-    "番組表",
-    "ハロプロ公式"
+    "番組表"
    ],
    "notes": [],
    "epg_id": "AmeBAgdv8AM",
@@ -109,25 +108,6 @@
    "band": "地上波"
   },
   {
-   "artist": "juicejuice",
-   "status": "key_only",
-   "title": "とっておきのクリスマスプレゼント!GIFT 〜Girls Idol Festival Tokyo〜 ダイジェスト",
-   "desc": "",
-   "station": "HTB",
-   "start": "2026-12-26T00:40:00+09:00",
-   "end": "2026-12-26T02:00:00+09:00",
-   "date": "2026-12-26",
-   "url": "https://www.tv-asahi.co.jp/pr/sphone/20261225_06446.html",
-   "terms": [],
-   "sources": [
-    "ハロプロ公式（モーニング娘。'26・OCHA NORMA）"
-   ],
-   "band": "地上波",
-   "notes": [
-    "東京での放送日時。札幌の番組表ではまだ確認できていません（時差放送・未放送の可能性）"
-   ]
-  },
-  {
    "artist": "mei",
    "status": "sapporo",
    "title": "バズリズム02▽今年芸能人が踊った「踊ってみた動画」大放出!ミルク・イコラブ続々",
@@ -146,26 +126,6 @@
    "sources": [
     "番組表",
     "ME:I 公式"
-   ],
-   "notes": [],
-   "epg_id": "AmeRAYI9YAM",
-   "band": "地上波"
-  },
-  {
-   "artist": "juicejuice",
-   "status": "sapporo",
-   "title": "バズリズム02▽今年芸能人が踊った「踊ってみた動画」大放出!ミルク・イコラブ続々",
-   "desc": "今年芸能人が踊った「踊ってみた動画」大放出!ミルク・イコラブ・モナキ・サカナクション・マイケルジャクソン・アイリット・中島健人のヒット曲続々登場",
-   "station": "STV",
-   "start": "2026-12-26T01:14:00+09:00",
-   "end": "2026-12-26T02:11:00+09:00",
-   "date": "2026-12-25",
-   "url": "https://bangumi.org/tv_events/AmeRAYI9YAM?overwrite_area=10",
-   "terms": [
-    "Juice=Juice"
-   ],
-   "sources": [
-    "番組表"
    ],
    "notes": [],
    "epg_id": "AmeRAYI9YAM",
@@ -335,6 +295,12 @@
     "source": "TBSテレビ"
    },
    {
+    "title": "今夜「バズリズム02」にDXTEEN、MON7A、TAGRIGHTら出演 芸能人の「踊ってみた動画」で今年のヒット曲振り返りも - Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmcGt2djBiT0VLR3FIcXc2d1JCeEZzYUdJS2dybXNOQ0hJWlBLazlGVW1TZW1rNVk4ZHBWOWxjcVpKbzREeGdFZm9ielpwOXYweUZuM3FxcUd1X3BFVHpmSy0zbF9XdlE2OVAxaWx2Rm03cDVueEJGZ2ZGLVdJUTg?oc=5",
+    "date": "Fri, 25 Dec 2026 10:51:11 GMT",
+    "source": "Yahoo!ニュース"
+   },
+   {
     "title": "「CDTVライブ!ライブ!年越しFes.」出演者は=LOVE、KEY TO LIT、HANA、ミセス、M!LKら70組以上 - ナタリー",
     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zWklhbmVnZ1NITXFmemU0SS1rcXNiSEpaRDN0ZXhYZjR2YTlfNDgtV0hkWXNRNjhNRzBMT09hNVIyempyeFdjU1NrM2M?oc=5",
     "date": "Mon, 21 Dec 2026 13:00:00 GMT",
@@ -365,12 +331,6 @@
     "source": "山陽新聞"
    },
    {
-    "title": "『FNS歌謡祭』第4弾出演アーティストAdo、Creepy Nuts、ME:Iら12組を解禁 今年もサンリオの仲間が大集結【一覧】 - 佐賀新聞",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuWGxyTGFHXzdQdHM2Vnk3S1ZaVVRNTWpWVll1QThJWVBiSkcyZGNSNmU2WlJLdFRfaks1ZWEyZVpuTjMyMXRxNFBDekhSdDl2TDRMcmpHS2NpeVJpZUE?oc=5",
-    "date": "Tue, 15 Dec 2026 07:30:00 GMT",
-    "source": "佐賀新聞"
-   },
-   {
     "title": "BoAから&TEAMまで「CDTVライブ!ライブ!年越しカウントダウンFes.2026→2027」出演者75組を発表 - Kstyle",
     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFUzFzQ29tYmlIWkhwRWZBVVJQeV9VRzcxQ2VKd0o5QXFxdGJMRnRlV1JuTlkwMGE5OWJ6Y3NOYVBuZjgteTZZR2JzRTB1NzRPR3duSllMVVI3QmF6?oc=5",
     "date": "Mon, 21 Dec 2026 13:00:00 GMT",
@@ -383,22 +343,22 @@
     "source": "ｄメニューニュース"
    },
    {
+    "title": "12月31日放送「CDTV」年越しカウントダウンFes出演アーティスト総勢75組解禁 M!LK・Mrs. GREEN APPLE・乃木坂46ほか - au Webポータル",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBdlg1VDVwTWZNenFacGhoR3hIOUhoYW5kanlVSHFZMEhlRENIQnQyNEljYWp4X2NicDAxcnNhaE95Z3pkeVJnNmE3NlBjaUMwWDY5M2VjU0hYVFdxeTZKYzZmVjFBSnI3V0c5Mkpn?oc=5",
+    "date": "Mon, 21 Dec 2026 13:00:00 GMT",
+    "source": "au Webポータル"
+   },
+   {
     "title": "本日放送!aespaら出演「ミュージックステーション SUPER LIVE 2026」タイムテーブルが解禁 - Kstyle",
     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE02WmJUMzhzX1JBY0ZRV1JVOGYtWlpVcFdzZ25VbU1pNXVvZDh5T25qWHpLN0V3TjVEcXkwbi1mbmt2WFNoOVFjWm1sc2prR1dWb0pnLVZGeVJHMWgt?oc=5",
     "date": "Fri, 25 Dec 2026 01:40:00 GMT",
     "source": "Kstyle"
    },
    {
-    "title": "『CDTV』年越しカウントダウン出演者75組が決定! タイムテーブルは12月31日正午発表 - ふくおかナビ",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB1VWNHQzFPakJmU0FrZlZ1TldybVZLQUJKbVRXUDd4SlZES1RyVE5MLVhWa19UNXYxOVV3eDFWeWFiZWhZMXZkb1Bn?oc=5",
-    "date": "Tue, 22 Dec 2026 01:37:09 GMT",
-    "source": "ふくおかナビ"
-   },
-   {
-    "title": "12月31日放送「CDTV」年越しカウントダウンFes出演アーティスト総勢75組解禁 M!LK・Mrs. GREEN APPLE・乃木坂46ほか - au Webポータル",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBdlg1VDVwTWZNenFacGhoR3hIOUhoYW5kanlVSHFZMEhlRENIQnQyNEljYWp4X2NicDAxcnNhaE95Z3pkeVJnNmE3NlBjaUMwWDY5M2VjU0hYVFdxeTZKYzZmVjFBSnI3V0c5Mkpn?oc=5",
-    "date": "Mon, 21 Dec 2026 13:00:00 GMT",
-    "source": "au Webポータル"
+    "title": "12/25「バズリズム02」出演アーティスト発表 - dメニューニュース",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa0k5TlVUbWUxWTRMRERnSnlhTk1XVVhlWFppc3dWaEhZNWtHYmhDS0dFYkhLbU94bXp4M0VjMW5JMk10TVhXcnV5TnZ3MThqRTdhcGEzWGVXMzVYVkkyLW5JZ1dYTDFzLWIyRXU2M2xGNTV2NUdlWS1pWFg2aTluNdIBhgFBVV95cUxOT1p4WWd6U18ta2FuMk1KTVEzTElvSURuREhZUUNlMThQZE90djNiNmtjSGhJLXVZTk9yXzhmTnB3VElRUU1hbVg3NWJlVko1clBFXzZaOEFjU3VFMFBFR1E3ZUFGMGJvOE1CYWdZdkJuZjdCelVUeFRobHBieGhLNWhzS0RNQQ?oc=5",
+    "date": "Sun, 20 Dec 2026 01:32:00 GMT",
+    "source": "ｄメニューニュース"
    }
   ],
   "juicejuice": [
@@ -409,15 +369,9 @@
     "source": "テレビ朝日"
    },
    {
-    "title": "“今年の顔”と言えるアーティスト勢ぞろい!年内最後の週は豪華歌謡祭!May J.、尾崎裕哉、小林幸子、Juice=Juice、KEY TO LIT、東京スカパラ、Ayumu Imazuが出演 - フジテレビ",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rWl9RSFRONTV5R3pFUUpaeWU3dGQ3Z1J1cnBfdUFBakNVdkRtampERGRieUFucGJzMkdKSnl3eG5ibFF6azUxYU5SVlNUY3FUUmZLT1hEMnhlSk5SanpB?oc=5",
-    "date": "Thu, 17 Dec 2026 22:15:05 GMT",
-    "source": "フジテレビ"
-   },
-   {
-    "title": "KEY TO LIT・Juice=Juice・小林幸子ら出演「ノンストップ!歌謡祭」5日間のスタジオ生パフォーマンス (モデルプレス) - Yahoo!ニュース",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRXhCMGo4WlRjdTBKSFJlcURITjdoU2dDYzYyVFJvVjdyQW9RSmJsVGxUWlh3VFY0N1FzTlVTSTg3TktvTWk1WDlqMTNiM0Z5OTA3eV94b2YxSzJMbU9UVkFENi1iTEFDTWplUWNNVkloS2tSZlAyYmFPSVNqZHZ5RzBGa0hwUWVQeTFtZnZB?oc=5",
-    "date": "Thu, 17 Dec 2026 22:00:05 GMT",
+    "title": "Juice=Juiceは何時から? 話題の「盛れ!ミ・アモーレ」を生披露【Mステスーパーライブ2026】(映画チャンネル) - Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZRUhRZ0Z0a1lMVEVRaXV0NWxzTVFBYlplWkVoLXUtUjZaV18wNWM1ODFKeklXRWxmMmJnNFE1Si13dmYzckkyM1lWZkJNNXBpNERMSEhHU29odnhTekd3T2VSNUg3RVVNanh6VG5fSXdqV1dvWkwxU3g5di03SHc?oc=5",
+    "date": "Fri, 25 Dec 2026 08:20:02 GMT",
     "source": "Yahoo!ニュース"
    },
    {
@@ -425,6 +379,12 @@
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40YjRqbTN0d3FNQWtNVk9HSlF2SVRDeUpzSDVuN2VnSTZvMWxyeVNoYTZObUF1T05lbXhyOVoyaVBOa3cyd1ZJQXhESHlwWVI0RVI3VzVwNVMtMTlqbHNDR1ZYYThGVWUtdy13em9KNFFQUW9GU0ZFUGt3?oc=5",
     "date": "Wed, 23 Dec 2026 16:06:49 GMT",
     "source": "山陽新聞"
+   },
+   {
+    "title": "“今年の顔”と言えるアーティスト勢ぞろい!年内最後の週は豪華歌謡祭!May J.、尾崎裕哉、小林幸子、Juice=Juice、KEY TO LIT、東京スカパラ、Ayumu Imazuが出演 - フジテレビ",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rWl9RSFRONTV5R3pFUUpaeWU3dGQ3Z1J1cnBfdUFBakNVdkRtampERGRieUFucGJzMkdKSnl3eG5ibFF6azUxYU5SVlNUY3FUUmZLT1hEMnhlSk5SanpB?oc=5",
+    "date": "Thu, 17 Dec 2026 22:15:05 GMT",
+    "source": "フジテレビ"
    },
    {
     "title": "May J.、尾崎裕哉、小林幸子、Juice=Juice、KEY TO LIT、スカパラ、Ayumu Imazuが出演!『ノンストップ!歌謡祭』開催 - めざましmedia",
@@ -445,12 +405,6 @@
     "source": "ナタリー"
    },
    {
-    "title": "Juice=Juice、見せた百戦錬磨の実力 歌姫・段原瑠々の不在を10人でカバー「大エースを欠いてもこの火力」<GIFT - WEBザテレビジョン",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUlZIM3A2bEJOOHlkN2FCZ1g0WEFwVmlPSFJZc3VxaHVCaGFnOTJXQjFSczloVHB1bGZmcFpWUEk1b0gtZllFVWZKX1A3S2JlUWJkU0tsMHhVaFRReng1YzllOEdNandBbDFhSjBKOWdRc1pRNDJKQUNHenZmUlVtZkpOSlo3OFN6R1FNYTJWd2tLSkRYdlYtT0ZwLVdlUDNIX3Bhb1ZvdHNvbXRTd0kxaWhuMnJSWEl3SHotTm1adUZYWmlkckRBUmM1RW15Qjdadml6bTV3?oc=5",
-    "date": "Mon, 21 Dec 2026 20:56:53 GMT",
-    "source": "WEBザテレビジョン"
-   },
-   {
     "title": "Juice=Juice、JUNON最新号に登場 今年多数出演、音楽番組での心がけを明かす (2026年12月18日掲載) - ライブドアニュース",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1OcTFBOFZEQmlyb284YXkwekJTanhpTkhQOWJJNEM4VXJpMjJqSnhyX2V1TDVvZERhMjE4VFZmTFFhVDZBTXM3bnhvbDNkUE9pT1NIVXY4OXl5SG9kcWc?oc=5",
     "date": "Thu, 17 Dec 2026 22:30:23 GMT",
@@ -467,6 +421,12 @@
     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9UNVotM1U3bnJTSElwaUpiN1JNbXViWGl2S3pxdWxaTE1BSU1WSzBIekQ3RWJOQ1hoVVdLb2lmejU2X2NtcGRhNGNqSGtRWXZqTm1qc3NxRQ?oc=5",
     "date": "Thu, 17 Dec 2026 05:30:00 GMT",
     "source": "ファミ通"
+   },
+   {
+    "title": "KEY TO LIT・Juice=Juice・小林幸子ら出演「ノンストップ!歌謡祭」5日間のスタジオ生パフォーマンス (モデルプレス) - Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRXhCMGo4WlRjdTBKSFJlcURITjdoU2dDYzYyVFJvVjdyQW9RSmJsVGxUWlh3VFY0N1FzTlVTSTg3TktvTWk1WDlqMTNiM0Z5OTA3eV94b2YxSzJMbU9UVkFENi1iTEFDTWplUWNNVkloS2tSZlAyYmFPSVNqZHZ5RzBGa0hwUWVQeTFtZnZB?oc=5",
+    "date": "Thu, 17 Dec 2026 22:00:05 GMT",
+    "source": "Yahoo!ニュース"
    },
    {
     "title": "師走のラスト5日間 「ノンストップ!歌謡祭」をお届け - フジテレビ",
@@ -549,39 +509,39 @@
     "source": "オリコンニュース"
    },
    {
-    "title": "『Mステ SUPER LIVE 2026』タイムテーブル公開 豪華60組が出演&6時間40分生放送【全アーティスト出演時間】 - オリコンニュース",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zR09aV2h1blhWV0E0UUZCbFY1YXgyVUtvT1ZqbWtWTC1mM2FWWVMxZnVRUktYSmJzXzd4alpWbGpfY2RXMUowVV80TXVPdkhuVXFfUkZCd2VZUDg?oc=5",
-    "date": "Fri, 25 Dec 2026 00:52:14 GMT",
-    "source": "オリコンニュース"
-   },
-   {
     "title": "よるのブランチ [字] M!LK・INI・Stray Kids大人気グループ貴重映像大放出SP - TBSテレビ",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82S3o1NDFPbDFrRFNyNW1IZzhHZDA3Wnl4RHhwZ3dUWFZTWWZWTTJnWUwtVzcyUUViT09RRkNDNXRISk9NZEtrV2MybjhicUVvN2FYMlh3?oc=5",
     "date": "Wed, 16 Dec 2026 08:00:00 GMT",
     "source": "TBSテレビ"
    },
    {
-    "title": "【イベントレポ】グローバルボーイズグループ INI、日本開催のK-POP年末スペシャルイベント「2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN」に出演―多幸感溢れるウィンターソングを披露 - 韓スタ!",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9hckpxaDFXSmtjYzdFZ2tXUnhoSVhzSlF3eWZ2WVpMUVpmSGkydjNpSFl4Wkk0TWFTYzZIYlFxeWEteEJFYUdjcWZB?oc=5",
-    "date": "Sun, 13 Dec 2026 08:00:00 GMT",
-    "source": "韓スタ！"
+    "title": "『Mステ SUPER LIVE 2026』タイムテーブル公開 豪華60組が出演&6時間40分生放送【全アーティスト出演時間】 - オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zR09aV2h1blhWV0E0UUZCbFY1YXgyVUtvT1ZqbWtWTC1mM2FWWVMxZnVRUktYSmJzXzd4alpWbGpfY2RXMUowVV80TXVPdkhuVXFfUkZCd2VZUDg?oc=5",
+    "date": "Thu, 24 Dec 2026 23:30:00 GMT",
+    "source": "オリコンニュース"
    },
    {
-    "title": "「今年イチバン聴いた歌」第2弾出演者発表 米津玄師が特別インタビュー、橋本環奈や沢尻エリカの歌唱も - au Webポータル",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qMzdLRUhqRWp0eElZbkJYazdBV3h6VnFDNGkwdmpURWxjS0h0VGVzZVAtRVBETTE0OXM5T1R2cERzS2tBWGdJY2xKRlpybVE4aWpSZTdhU3JZYnlsaC1LWlRLSURxcG9QVXJDcHR3?oc=5",
-    "date": "Thu, 17 Dec 2026 20:00:00 GMT",
-    "source": "au Webポータル"
+    "title": "『Mステ SUPER LIVE 2026』午後5時台の出演アーティスト Aぇ! group、JO1、なにわ男子、Travis Japanら【生放送中】 - オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HTUY4d0FvcVNNb0JFRXhyQzdMekYtNVVxWGpjVXdrcmU0STV4RTlqWmd1QnJHZDI2aTJkaUhFWW8tdzZxRUl5SklUXzdYT2g5OUpFYWRHLTYzNjA?oc=5",
+    "date": "Fri, 25 Dec 2026 07:55:00 GMT",
+    "source": "オリコンニュース"
    },
    {
-    "title": "CDTVライブ!ライブ!クリスマス 年間ランキングFes. [字] [デ] - TBSテレビ",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12bVFiSGhnMU5mRHdwdkZKXzRfMEhTemZuVGlRcmNaUlVHanlSSndSRUFuUEZZNHZaOG1RcXRZcnlxRXdWWlZHdm9KWkdOendkYnVLZFpB?oc=5",
-    "date": "Mon, 21 Dec 2026 08:00:00 GMT",
-    "source": "TBSテレビ"
+    "title": "『Mステ SUPER LIVE 2026』午後6時台の出演アーティスト ゆず、King & Prince、BE:FIRSTら【生放送中】 - オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EZ2VuN3YwZ2pITmRQY2pUOS15NGFiY0ltelNsVzZLRHRQVXJzU2Ntcl9tRFBiYjJXUllfdEpuN2ZKWmtNU1JNbEJScXVPT190bUhiTW1JcElCMlU?oc=5",
+    "date": "Fri, 25 Dec 2026 08:55:00 GMT",
+    "source": "オリコンニュース"
    },
    {
-    "title": "沢尻エリカ、20年ぶり音楽番組歌唱へ 『今年イチバン聴いた歌』橋本環奈もドラマ主題歌初披露【出演アーティスト一覧】 - オリコンニュース",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zUE50azJZNEtqbjFVZ1hmYlFHNE5oUWZZLVNfRnRRQVluNjJrZmJleU9UUFRJbHRJSHVJTnVqRUROTzlxWDQ4X29tcElmUVc2VF85T1RSSXlBWVk?oc=5",
-    "date": "Thu, 17 Dec 2026 20:00:00 GMT",
+    "title": "『Mステ SUPER LIVE 2026』午後7時台の出演アーティスト Snow Man、中森明菜ら【生放送中】 - オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CcFFURGkwUWpCb0w3ZlZ0TGN6WlN1MjZzMm1PcVg0b3NlQVdkVExWRE9mQkpwUFE4MFVzMDhXTk8yQ2RnQVdTX1hoYlhiRmk0cVR0UkdsVU85LXc?oc=5",
+    "date": "Fri, 25 Dec 2026 09:55:00 GMT",
+    "source": "オリコンニュース"
+   },
+   {
+    "title": "【きょう放送】テレ朝『Mステ SUPER LIVE 2026』豪華60組の出演時間を発表 Snow Man、ミセス、SixTONES、豪華コラボも - オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HOGFsWjVoWmRsTXB2WWNQMUdsOXNmTUt2cnozRTVOMDlIelFrcHhnemRhMmRhLVIzSDV1d05hbXVXQmFOc2VScWx2TW1mZl9YM1BuRFI5bnh2ekk?oc=5",
+    "date": "Fri, 25 Dec 2026 03:01:00 GMT",
     "source": "オリコンニュース"
    }
   ]
@@ -590,13 +550,13 @@
   {
    "name": "Gガイド 番組表（札幌 地上波）",
    "ok": true,
-   "count": 1924,
+   "count": 1977,
    "note": "8/8日分"
   },
   {
    "name": "Gガイド 番組表（BS）",
    "ok": true,
-   "count": 4808,
+   "count": 4921,
    "note": "8/8日分"
   },
   {
@@ -608,7 +568,7 @@
   {
    "name": "Juice=Juice 公式スケジュール",
    "ok": true,
-   "count": 6,
+   "count": 4,
    "note": ""
   },
   {
@@ -680,7 +640,7 @@
   {
    "name": "Gガイド 番組詳細",
    "ok": true,
-   "count": 123,
+   "count": 124,
    "note": ""
   },
   {
