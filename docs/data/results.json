@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T01:25:37.728182+09:00",
+ "updated_at": "2026-12-25T10:14:19.753614+09:00",
  "artists": [
   {
    "id": "mei",
@@ -49,8 +49,8 @@
   {
    "artist": "mei",
    "status": "sapporo",
-   "title": "ミュージックステーション SUPER LIVE 2026 豪華60組が集結!デ字",
-   "desc": "中森明菜、松平健、槇原敬之、M!LK、Mrs. GREEN APPLE、Snow Man、timelesz、EXILE、Creepy Nuts、HANA......",
+   "title": "ミュージックステーション SUPER LIVE 豪華60組!重大発表も!!デ字",
+   "desc": "クリスマスに涙のサプライズ...超重大発表は19時半頃!40年分の感謝届けます! 中森明菜、槇原敬之、M!LK、Mrs. GREEN APPLE、Snow M...",
    "station": "HTB",
    "start": "2026-12-25T16:30:00+09:00",
    "end": "2026-12-25T23:10:00+09:00",
@@ -70,8 +70,8 @@
   {
    "artist": "juicejuice",
    "status": "sapporo",
-   "title": "ミュージックステーション SUPER LIVE 2026 豪華60組が集結!デ字",
-   "desc": "中森明菜、松平健、槇原敬之、M!LK、Mrs. GREEN APPLE、Snow Man、timelesz、EXILE、Creepy Nuts、HANA......",
+   "title": "ミュージックステーション SUPER LIVE 豪華60組!重大発表も!!デ字",
+   "desc": "クリスマスに涙のサプライズ...超重大発表は19時半頃!40年分の感謝届けます! 中森明菜、槇原敬之、M!LK、Mrs. GREEN APPLE、Snow M...",
    "station": "HTB",
    "start": "2026-12-25T16:30:00+09:00",
    "end": "2026-12-25T23:10:00+09:00",
@@ -91,8 +91,8 @@
   {
    "artist": "ini",
    "status": "sapporo",
-   "title": "ミュージックステーション SUPER LIVE 2026 豪華60組が集結!デ字",
-   "desc": "中森明菜、松平健、槇原敬之、M!LK、Mrs. GREEN APPLE、Snow Man、timelesz、EXILE、Creepy Nuts、HANA......",
+   "title": "ミュージックステーション SUPER LIVE 豪華60組!重大発表も!!デ字",
+   "desc": "クリスマスに涙のサプライズ...超重大発表は19時半頃!40年分の感謝届けます! 中森明菜、槇原敬之、M!LK、Mrs. GREEN APPLE、Snow M...",
    "station": "HTB",
    "start": "2026-12-25T16:30:00+09:00",
    "end": "2026-12-25T23:10:00+09:00",
@@ -329,6 +329,12 @@
     "source": "福井新聞社"
    },
    {
+    "title": "『CDTVライブ!ライブ!年越しカウントダウンFes.2026→2027』総勢75組のアーティストを大発表! - TBSテレビ",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GZVN2V2psbElYMzZuRk1ranZ6Y3pzTnM3M0ZvRWhNQkJ1V1ZJRGZoRTdIU3JKYVdpcGMzTXQ4UW5qWHF0LWJSWDZUanJ3dUdYb3llWnV6ajBiYWNsZFE?oc=5",
+    "date": "Mon, 21 Dec 2026 13:06:30 GMT",
+    "source": "TBSテレビ"
+   },
+   {
     "title": "「CDTVライブ!ライブ!年越しFes.」出演者は=LOVE、KEY TO LIT、HANA、ミセス、M!LKら70組以上 - ナタリー",
     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zWklhbmVnZ1NITXFmemU0SS1rcXNiSEpaRDN0ZXhYZjR2YTlfNDgtV0hkWXNRNjhNRzBMT09hNVIyempyeFdjU1NrM2M?oc=5",
     "date": "Mon, 21 Dec 2026 13:00:00 GMT",
@@ -371,12 +377,6 @@
     "source": "Kstyle"
    },
    {
-    "title": "『CDTVライブ!ライブ!年越しカウントダウンFes.2026→2027』総勢75組のアーティストを大発表! - TBSテレビ",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GZVN2V2psbElYMzZuRk1ranZ6Y3pzTnM3M0ZvRWhNQkJ1V1ZJRGZoRTdIU3JKYVdpcGMzTXQ4UW5qWHF0LWJSWDZUanJ3dUdYb3llWnV6ajBiYWNsZFE?oc=5",
-    "date": "Mon, 21 Dec 2026 13:06:30 GMT",
-    "source": "TBSテレビ"
-   },
-   {
     "title": "<THE MUSIC DAY 2025>ME:Iが登場!「合計で何回「Click」と言ったか数えてみてほしい」 - WEBザテレビジョン",
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMlpzaEFpVno2bVpxMnpsMy1VbndXM3RnXzhEUi1kYTdLTy1Fa2psRk5peUJLR3JNRGdRTEJGS1lsTm95RUpaZUJUaVF5UGhlQkRSN0p4UnVCb1JZZzZ3RE9DeUtPc1lJRGtOOXVIQy0zd0dtelZrUEhBZ3dRdVBQaDBtUk50dldtXzBZZDM5ZXRkQlRoMmExeEVTajhKUE5fdFFwTDZCalFSX0NqVFFNcUwzLTJ6c0FhRVRHZ1NKc1RRMjVFWTdkUmctX3p4bHpKcnNoeTZR?oc=5",
     "date": "Tue, 15 Dec 2026 19:56:57 GMT",
@@ -395,10 +395,10 @@
     "source": "au Webポータル"
    },
    {
-    "title": "『COUNTDOWN JAPAN 26/27』全179組の出演アーティスト発表 櫻坂46、幾田りら、西野カナ、モナキ、稲葉浩志、中島健人ら決定 - 山陽新聞",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53d2NzVVV5VkxqeXhmZko5VktmZlZyZEdFc2NJWXdvRUw4XzQ1LUxzSDlDSGwyZ1lNN1hzcUNNc3AyVWJLRlFmTjhKczBRajctX0JiZGROcHlzSFFvZXVzdGFNVC1xQm85?oc=5",
-    "date": "Tue, 15 Dec 2026 16:54:32 GMT",
-    "source": "山陽新聞"
+    "title": "【総勢75組】ミセス、M!LK、HANAら『CDTVライブ!ライブ!』年越しSP出演アーティスト発表 - 音楽 - ニュース - クランクイン!",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Ga2s4TnljaG5VTU1KMlJENmRQeXA1VENNTHNmQ3lRVWtwazJmQVRMQkFSajk1QkJINWhpMzJJZWR1MGpwZDdUMWFUamlQNEE?oc=5",
+    "date": "Mon, 21 Dec 2026 13:00:00 GMT",
+    "source": "クランクイン！"
    }
   ],
   "juicejuice": [
@@ -469,6 +469,12 @@
     "source": "フジテレビ"
    },
    {
+    "title": "Juice=Juice(じゅーすじゅーす)のプロフィール・画像・写真 - WEBザテレビジョン",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9teFQ3ekticlRTU0JiLXIzXzFxTmlPXzZkVU5lclZ6T2VjYWsxYjd1Vkp3aWNhby13TG5Cdjk1NTdKblZwTEhWaGYtTQ?oc=5",
+    "date": "Thu, 24 Dec 2026 13:51:53 GMT",
+    "source": "WEBザテレビジョン"
+   },
+   {
     "title": "Juice=Juice江端妃咲、体調不良できょう16日のコンサート欠席を発表 あす17日の出演は改めて案内 - 山陽新聞",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DOWI5bjV4XzFmUVFYMFdNVjBLc2VQMnNyNEhFRkFYSUYzOFNZT0FCRXJzZ1VZa1dsWkhHaXk4MTF6SmdMcFlhNHotbGN5MVh1OUE?oc=5",
     "date": "Tue, 22 Dec 2026 02:01:18 GMT",
@@ -485,12 +491,6 @@
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50SFFxSDZGd3daUXpKbUc2bXEtX25lUFdGeVVWZ09JODNIb3RWUG9zTF9pYnJseUJhbzJKeXNJeUl5R0Itb1d3dnVYa1VkeV9rYk53NWpYbVh5UVRpZVE?oc=5",
     "date": "Thu, 17 Dec 2026 22:00:00 GMT",
     "source": "ライブドアニュース"
-   },
-   {
-    "title": "Juice=Juice人気メンバー、10年前は朝の顔...「おはスタ」30周年特別番組出演へ「あの子だって気づいて鳥肌立った」 - ライブドアニュース",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JXzZzdW9Wc2Q5VUYtSnBiamJGdE5QVlkxRDdaclFXQWpRczRwY0dKMC1VRzJENVJMT2FVc1hRWGVqZDNOMzVpTFBlYnVKLUtjVlA5YUY0NkVTSFdKNHc?oc=5",
-    "date": "Fri, 18 Dec 2026 00:16:00 GMT",
-    "source": "ライブドアニュース"
    }
   ],
   "ini": [
@@ -501,10 +501,22 @@
     "source": "INI OFFICIAL SITE"
    },
    {
+    "title": "INI|ミュージックステーション - テレビ朝日",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YX1YwcV9SSkJid2h5dnRaallYdnk0clBUMFBydDFmMU1ORDZsbnZzUFJEWjVHUkFPMGduZEpZVWJiVEo4RWgwcnFQSjAta2lUeG03OUdadUdlbmMtY3ZULUFmZmtPRFBGNUI4?oc=5",
+    "date": "Thu, 24 Dec 2026 08:48:15 GMT",
+    "source": "テレビ朝日"
+   },
+   {
     "title": "8・31『CDTVライブ!ライブ!』出演アーティスト発表 BE:FIRST、INI、NCT WISH、TXT、MAZZELら【歌唱曲一覧】 - 山陽新聞",
     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTGFHUE4yRkhnYlJVTGVOdGQ5RmVwZG5xRTlZbXk5bWlEMTVOYlhsN3hNWE1MNjkwMW5hTWk4WTlqbWJMWW5uNUU3cFB1VUZIMVRBTGRxVm5NZXBMN05zV0d2SGxBYlo1U3pkOGZyQWJUSV9Oay1iRDgySktXaW9VSXF2czN1TWxKZzhrRVZPTTZUOXhzQklBQndNRmpWYzk2dWUtc09tSGZCd3Y0LXh6aUpwWEt6Y21lZHpFWFBXRDhFdE82VDAteUdrZ1haMU02Uy13SG0wdGZrNGFaTWp2UW9n?oc=5",
     "date": "Mon, 21 Dec 2026 17:49:43 GMT",
     "source": "山陽新聞"
+   },
+   {
+    "title": "INIら第2弾出演アーティスト発表!Travis Japan × BE:FIRST × MAZZELがマイケル・ジャクソンSPステージも『発表!今年イチバン聴いた歌~年間ミュージックアワード2026~』 - CanCam.jp",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1KdWxkUnRLT0gtczJoLUUwLWhVUnpqOEE4RVBkRXB6a2N3SE9ZQ2JaRjJ1em8zUEs1QjN1cWh1M2Z1LXQ4UHlaQzFB?oc=5",
+    "date": "Thu, 17 Dec 2026 20:00:00 GMT",
+    "source": "CanCam.jp"
    },
    {
     "title": "沢尻エリカ、20年ぶり音楽番組歌唱へ 亀梨和也、INIら『今年イチバン聴いた歌』第2弾出演者発表 - マイナビニュース",
@@ -522,12 +534,6 @@
     "title": "INI、MUFGスタジアム(国立競技場)で初パフォーマンス!華やかな衣装で2曲披露(THE FIRST TIMES) - Yahoo!ニュース",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBac2JIS3dSNVpRRkhHYWpINGVkTmhlMW9ZSEYyeEFBV0lfRFJYc0Z3eGRrSk5qLUxoeHc0NUdoUkFyWGRILUdsYl8wYkFMcVpSZDMzMlVtdGk2dkszbUdjRmNQanFsTFFEdmsyUm9nQjlmZTQzVElmN01iV1RsWHc?oc=5",
     "date": "Sun, 13 Dec 2026 08:00:00 GMT",
-    "source": "Yahoo!ニュース"
-   },
-   {
-    "title": "『発表!今年イチバン聴いた歌2026』日本テレビの音楽番組初、米津玄師のインタビュー出演が決定!沢尻エリカが20年ぶりとなる地上波での歌唱(THE FIRST TIMES) - Yahoo!ニュース",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QMjhvYkVHN3hsM2E3OGloSHBSMTNHMW5qWVNNVWpuLURhM0xPZUNVZEFZNjhKV2QwdV9sNWZvN25LSjBpa0lFdG90YmRuN2RwcTZ2Y0JtaTBEM3A5Ty1fSXhJV1hFWVg2MGtLMnlxcDROOWxpTUZCNWFSanlIc2c?oc=5",
-    "date": "Thu, 17 Dec 2026 20:00:44 GMT",
     "source": "Yahoo!ニュース"
    },
    {
@@ -567,22 +573,16 @@
     "source": "au Webポータル"
    },
    {
-    "title": "TXT「CDTVライブ!ライブ!クリスマス年間ランキングFes.」に出演決定!BoA&ILLIT ミンジュは「メリクリ」披露へ - Kstyle",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCQ0JOWTlYTUFXRE9fUWI3c0pRUUp2YkU2c3NDcF9YeUFQZER1SmVwVlZObG5tQjQ4ano1VTZPYXdGZWI3MDVLbjFOVDYyZmc1SXBOdXBDclU4SGtR?oc=5",
-    "date": "Tue, 15 Dec 2026 01:59:45 GMT",
-    "source": "Kstyle"
+    "title": "沢尻エリカ、20年ぶり音楽番組歌唱へ 『今年イチバン聴いた歌』橋本環奈もドラマ主題歌初披露【出演アーティスト一覧】 - オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zUE50azJZNEtqbjFVZ1hmYlFHNE5oUWZZLVNfRnRRQVluNjJrZmJleU9UUFRJbHRJSHVJTnVqRUROTzlxWDQ4X29tcElmUVc2VF85T1RSSXlBWVk?oc=5",
+    "date": "Thu, 17 Dec 2026 20:00:00 GMT",
+    "source": "オリコンニュース"
    },
    {
     "title": "「CDTVライブ!ライブ!」きょう21日特番、出演者・歌唱曲一覧 クリスマス年間ランキングFes、Snow Manは3曲フルサイズ - au Webポータル",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ranlFNERlRFc0UUxZc2hNRFhwOGF4Tk9Qai1xVDA3TFpQdk1WdVpmZDUxVnJ2Y2ZDdUx5aHJHQzMwSXNoRUtKQ1FTYUJYTTczY2RvYld5dnQ0RDFEQ2RDTHdYTTN0R1h0Tl9EYXJ3?oc=5",
     "date": "Sun, 20 Dec 2026 21:35:00 GMT",
     "source": "au Webポータル"
-   },
-   {
-    "title": "沢尻エリカ、20年ぶり音楽番組歌唱へ 『今年イチバン聴いた歌』橋本環奈もドラマ主題歌初披露【出演アーティスト一覧】 - オリコンニュース",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zUE50azJZNEtqbjFVZ1hmYlFHNE5oUWZZLVNfRnRRQVluNjJrZmJleU9UUFRJbHRJSHVJTnVqRUROTzlxWDQ4X29tcElmUVc2VF85T1RSSXlBWVk?oc=5",
-    "date": "Thu, 17 Dec 2026 20:00:00 GMT",
-    "source": "オリコンニュース"
    }
   ]
  },
@@ -590,13 +590,13 @@
   {
    "name": "Gガイド 番組表（札幌 地上波）",
    "ok": true,
-   "count": 2086,
+   "count": 1927,
    "note": "8/8日分"
   },
   {
    "name": "Gガイド 番組表（BS）",
    "ok": true,
-   "count": 5084,
+   "count": 4806,
    "note": "8/8日分"
   },
   {
@@ -680,7 +680,7 @@
   {
    "name": "Gガイド 番組詳細",
    "ok": true,
-   "count": 129,
+   "count": 122,
    "note": ""
   },
   {
