@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T02:07:47.406036+09:00",
+ "updated_at": "2027-01-01T10:52:21.505035+09:00",
  "artists": [
   {
    "id": "mei",
@@ -47,72 +47,25 @@
  ],
  "items": [
   {
-   "artist": "mei",
-   "status": "sapporo",
-   "title": "CDTVライブ!ライブ!年越しカウントダウンFes.★総勢75組が大集結!字デ",
-   "desc": "年越しの瞬間生中継!ミセス★M!LK★BE:FIRST★HANA★イコラブ★中島健人★LiSA★坂道★フルーツジッパー★山下智久★SUPER BEAVER他",
-   "station": "HBC",
-   "start": "2026-12-31T23:45:00+09:00",
-   "end": "2027-01-01T05:00:00+09:00",
-   "date": "2026-12-31",
-   "url": "https://bangumi.org/tv_events/AmfhAQS7sAM?overwrite_area=10",
-   "terms": [
-    "ME:I"
-   ],
-   "sources": [
-    "番組表",
-    "番組公式サイト"
-   ],
-   "notes": [
-    "「CDTVライブ!ライブ!」公式サイトに名前あり（どの回かは公式サイトで確認を）"
-   ],
-   "epg_id": "AmfhAQS7sAM",
-   "band": "地上波"
-  },
-  {
-   "artist": "juicejuice",
-   "status": "sapporo",
-   "title": "CDTVライブ!ライブ!年越しカウントダウンFes.★総勢75組が大集結!字デ",
-   "desc": "年越しの瞬間生中継!ミセス★M!LK★BE:FIRST★HANA★イコラブ★中島健人★LiSA★坂道★フルーツジッパー★山下智久★SUPER BEAVER他",
-   "station": "HBC",
-   "start": "2026-12-31T23:45:00+09:00",
-   "end": "2027-01-01T05:00:00+09:00",
-   "date": "2026-12-31",
-   "url": "https://bangumi.org/tv_events/AmfhAQS7sAM?overwrite_area=10",
-   "terms": [
-    "Juice=Juice"
-   ],
-   "sources": [
-    "番組表",
-    "番組公式サイト"
-   ],
-   "notes": [
-    "「CDTVライブ!ライブ!」公式サイトに名前あり（どの回かは公式サイトで確認を）"
-   ],
-   "epg_id": "AmfhAQS7sAM",
-   "band": "地上波"
-  },
-  {
    "artist": "ini",
-   "status": "sapporo",
-   "title": "CDTVライブ!ライブ!年越しカウントダウンFes.★総勢75組が大集結!字デ",
-   "desc": "年越しの瞬間生中継!ミセス★M!LK★BE:FIRST★HANA★イコラブ★中島健人★LiSA★坂道★フルーツジッパー★山下智久★SUPER BEAVER他",
-   "station": "HBC",
-   "start": "2026-12-31T23:45:00+09:00",
-   "end": "2027-01-01T05:00:00+09:00",
-   "date": "2026-12-31",
-   "url": "https://bangumi.org/tv_events/AmfhAQS7sAM?overwrite_area=10",
+   "status": "show_site",
+   "title": "CDTVライブ!ライブ!",
+   "desc": "",
+   "station": null,
+   "start": null,
+   "end": null,
+   "date": "2027-01-01",
+   "url": "https://www.tbs.co.jp/cdtv_livelive/",
    "terms": [
     "INI"
    ],
    "sources": [
     "番組公式サイト"
    ],
+   "band": "地上波",
    "notes": [
-    "「CDTVライブ!ライブ!」公式サイトに名前あり（どの回かは公式サイトで確認を）"
-   ],
-   "epg_id": "AmfhAQS7sAM",
-   "band": "地上波"
+    "「CDTVライブ!ライブ!」公式サイトに名前あり（どの回かは公式サイトで確認を）。札幌の番組表に該当回が見つかりません"
+   ]
   },
   {
    "artist": "juicejuice",
@@ -210,16 +163,16 @@
     "source": "Yahoo!ニュース"
    },
    {
-    "title": "『CDTVライブ!ライブ!年越しカウントダウンFes.2026→2027』総勢75組のアーティストを大発表! - TBSテレビ",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GZVN2V2psbElYMzZuRk1ranZ6Y3pzTnM3M0ZvRWhNQkJ1V1ZJRGZoRTdIU3JKYVdpcGMzTXQ4UW5qWHF0LWJSWDZUanJ3dUdYb3llWnV6ajBiYWNsZFE?oc=5",
-    "date": "Mon, 21 Dec 2026 08:00:00 GMT",
-    "source": "TBSテレビ"
-   },
-   {
     "title": "〈CDTVライブ!ライブ!〉年越し放送 出演者75組発表 - OTOTOY",
     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5fU3dfaVM5ZEN2MzZ5dzY4WFEtbkRyaEpzWDJhcmY3dnk2N0VpaFJtU1RUZVFvN056RjlqakhMdjZFeWc?oc=5",
     "date": "Mon, 28 Dec 2026 03:00:00 GMT",
     "source": "OTOTOY"
+   },
+   {
+    "title": "『CDTVライブ!ライブ!年越しカウントダウンFes.2026→2027』総勢75組のアーティストを大発表! - TBSテレビ",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GZVN2V2psbElYMzZuRk1ranZ6Y3pzTnM3M0ZvRWhNQkJ1V1ZJRGZoRTdIU3JKYVdpcGMzTXQ4UW5qWHF0LWJSWDZUanJ3dUdYb3llWnV6ajBiYWNsZFE?oc=5",
+    "date": "Mon, 21 Dec 2026 08:00:00 GMT",
+    "source": "TBSテレビ"
    },
    {
     "title": "【イベントレポ】「PRODUCE 101 JAPAN THE GIRLS」発ガールズグループ ME:I(ミーアイ)、「COUNTDOWN JAPAN 26/27」に出演!2026年を締めくくるクール&キュート―「2026年も1年間ありがとう」 - 韓スタ!",
@@ -258,6 +211,12 @@
     "source": "Yahoo!ニュース"
    },
    {
+    "title": "今夜「バズリズム02」にDXTEEN、MON7A、TAGRIGHTら出演 芸能人の「踊ってみた動画」で今年のヒット曲振り返りも - ナタリー",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBKRFNqS2FyRVltM3VBeEk5SXYwSnIyazFLaWN6T3NTTTRuUjZiSzlfLWEyWEY2U0ktSmtrSkFkSm9JX29ZQ0l6ZFZBRDA?oc=5",
+    "date": "Fri, 25 Dec 2026 10:50:00 GMT",
+    "source": "ナタリー"
+   },
+   {
     "title": "元ME:I・佐々木心菜、MV初出演「楽しく撮影することができました」【コメント全文】 - 山陽新聞",
     "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOWjRqb3k1a0E0UWpfS2oxbGplZG5UTG1xcW1XVFZCX3FHdzhRd0NmZjhiLXBfWTJ4TUgzRktESnBGMzNSQXV0Y2tsYjRxNTN2eU9ZM3RXX01fWUtjSmJjdWRYMXdQMWV1QUlpYXNVSGNwZVBBR2M0b1JnOWk4bE1YbnpvRGFNNVk3Y1JvU042STU1dUJoMkZZQ3VkTzRDdEUwU3hLNk5UeThyVGN2WHFhZTNnWnBldjh1VmpDeFRCbFlHRk9zekozYU9fcGpKYV9VSE9sbjFuODJCOURlcXpUblBkUlFsY2F1ZE96UTdmMlVwUm5ZNkNlbWdDeDF6WUFOMmVFclgtWFZFVUFLUXE5U3JiRURianJzNll1dGlkU29Ka0JYcGV6Rlk4MHlXT2xUREVfanZIOHpzNXd2VGhDeWdDUVR3Q2JvR0k4aUZXM0taa0c2aXBSMkY5M19CUG8wTl8yTg?oc=5",
     "date": "Sun, 27 Dec 2026 21:58:35 GMT",
@@ -280,12 +239,6 @@
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPT1ZETDBUQkJMRGNIQ3o1WnZyTHlkOEJ5RXBWaUVQSUZHUEZrTW8tbnJzejhMcE1qS3ladDlxbWVvckVHcktoU1Ixa1FKUWRBYlYySUVwcTFMRFBZNkRrSTViUGM4RGhRdGg5SmhFZHlhbzQ2NWtzc3ZITUw0YU5zdHRwVmVFSkxHX3YtLV9CNkktTjdweGdvcHZ3WV9wVXdCRkVOQUxzOEJBS0Jpb0VFcFA2RkFBUnJzMV83N2tHdkpqaFJYLU9QN0JCTQ?oc=5",
     "date": "Tue, 29 Dec 2026 21:47:52 GMT",
     "source": "山陽新聞"
-   },
-   {
-    "title": "今夜「バズリズム02」にDXTEEN、MON7A、TAGRIGHTら出演 芸能人の「踊ってみた動画」で今年のヒット曲振り返りも - ナタリー",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBKRFNqS2FyRVltM3VBeEk5SXYwSnIyazFLaWN6T3NTTTRuUjZiSzlfLWEyWEY2U0ktSmtrSkFkSm9JX29ZQ0l6ZFZBRDA?oc=5",
-    "date": "Fri, 25 Dec 2026 10:50:00 GMT",
-    "source": "ナタリー"
    }
   ],
   "juicejuice": [
@@ -308,6 +261,12 @@
     "source": "山陽新聞"
    },
    {
+    "title": "TBS安住アナ、生放送での“台本なし”対応 Juice=Juiceの井上玲音が感激 - オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYQkQ4MXBtYVhTaHpsVjRPUFd5ZEdlRGpEYUd5Tm4tVG1sV2czTW9WLXdoQVFkT3c3WXp2UW82OFlrbnQydnhmTGpsNklqUFg5Sl9IWVJR?oc=5",
+    "date": "Thu, 31 Dec 2026 02:42:00 GMT",
+    "source": "オリコンニュース"
+   },
+   {
     "title": "「ノンストップ!歌謡祭」5日間放送!KEY TO LIT、スカパラ、Juice=Juice、Ayumu Imazuら登場 - ナタリー",
     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9GQ0pnMFV5bmNJekNxa2lkVzJzTl9KUzYtV1VfaWdXWmNWRUFRdUgwaEMzTVh1a3R4WXF2eko2SENHNU5RQUdhSHc5d00?oc=5",
     "date": "Fri, 18 Dec 2026 08:00:00 GMT",
@@ -326,12 +285,6 @@
     "source": "WEBザテレビジョン"
    },
    {
-    "title": "Juice=Juice、JUNON最新号に登場 今年多数出演、音楽番組での心がけを明かす (2026年12月18日掲載) - ライブドアニュース",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1OcTFBOFZEQmlyb284YXkwekJTanhpTkhQOWJJNEM4VXJpMjJqSnhyX2V1TDVvZERhMjE4VFZmTFFhVDZBTXM3bnhvbDNkUE9pT1NIVXY4OXl5SG9kcWc?oc=5",
-    "date": "Thu, 17 Dec 2026 22:30:23 GMT",
-    "source": "ライブドアニュース"
-   },
-   {
     "title": "Juice=Juice人気メンバー、10年前は朝の顔...「おはスタ」30周年特別番組出演へ「あの子だって気づいて鳥肌立った」 - Yahoo!ニュース",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZTTFiMEZpZ1BnY2d4c1hsQ1hSWHJJZnU0OXVaQUtJRm8zdDViOFY2bHRDS0JoVGNqT1pINmQ3TWs0clZEWHVmOUZuc3VfZ2g5bmRfWWo2SWZ3bm9LZ0tiLWktdTBtTUZ2emlfcWJQSlNUTEp2LUtUb3lXdDVEQkU?oc=5",
     "date": "Fri, 18 Dec 2026 08:00:00 GMT",
@@ -340,7 +293,7 @@
    {
     "title": "Juice=Juice(じゅーすじゅーす)のプロフィール・画像・写真 - WEBザテレビジョン",
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9teFQ3ekticlRTU0JiLXIzXzFxTmlPXzZkVU5lclZ6T2VjYWsxYjd1Vkp3aWNhby13TG5Cdjk1NTdKblZwTEhWaGYtTQ?oc=5",
-    "date": "Wed, 30 Dec 2026 15:01:43 GMT",
+    "date": "Thu, 31 Dec 2026 14:27:36 GMT",
     "source": "WEBザテレビジョン"
    },
    {
@@ -356,12 +309,6 @@
     "source": "Yahoo!ニュース"
    },
    {
-    "title": "KEY TO LIT・Juice=Juice・小林幸子ら出演「ノンストップ!歌謡祭」5日間のスタジオ生パフォーマンス (モデルプレス) - Yahoo!ニュース",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRXhCMGo4WlRjdTBKSFJlcURITjdoU2dDYzYyVFJvVjdyQW9RSmJsVGxUWlh3VFY0N1FzTlVTSTg3TktvTWk1WDlqMTNiM0Z5OTA3eV94b2YxSzJMbU9UVkFENi1iTEFDTWplUWNNVkloS2tSZlAyYmFPSVNqZHZ5RzBGa0hwUWVQeTFtZnZB?oc=5",
-    "date": "Thu, 17 Dec 2026 22:00:05 GMT",
-    "source": "Yahoo!ニュース"
-   },
-   {
     "title": "『プレミアMelodiX!スペシャル2027』Juice=Juice、のん、緑黄色社会ら14組が集結 超とき宣は「きみと青春」を地上波初披露 - Yahoo!ニュース",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsTFlZbnhpWHI2YVhnUWVWQkNpWEViNHJ4N1hrMjU5OTlyWDIwUlhVamxoVzJjSzRaVWRiSUUwU1JsdVFGQjVvMkJSOTRfajZudXBoY1BGOHBtMWt4ZU81dkx3Vi1adjY0VnZVWjBqS2oyNlZhT0tBVXVOTkxqWEk?oc=5",
     "date": "Mon, 28 Dec 2026 00:00:00 GMT",
@@ -374,10 +321,16 @@
     "source": "Yahoo!ニュース"
    },
    {
-    "title": "KEY TO LIT・Juice=Juice・小林幸子ら出演「ノンストップ!歌謡祭」5日間のスタジオ生パフォーマンス - モデルプレス",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAyX2lVLXh0Vm9LcDhpcTdsSHpfMXFGRU9NWWZxOWtrZ0hzVXdYemNfaE1mRXNqOFpSbDhGWVBJeG0zNUxkaXBFck9JWdIBR0FVX3lxTE42cmpVc1dsb3VZelU4WDFtb0NzRDNqdEhDYWl5V2w0bHN4RGNKSml1QmpQN0ZUYU1MNTNMeV9wcEtheEpLTVN3?oc=5",
-    "date": "Thu, 17 Dec 2026 22:00:00 GMT",
-    "source": "モデルプレス"
+    "title": "KEY TO LIT・Juice=Juice・小林幸子ら出演「ノンストップ!歌謡祭」5日間のスタジオ生パフォーマンス - dメニューニュース",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zallKcGlwNlp5eV9la2FLV0lZWWlEWjRGMmlfczNQSmh6LVZ0THlmdWtPbW9wSkdUWnk2R1JXRzhubWZsblJ0MFZuZ3NNLWQ0ZnhUSUlIWWhteWFKNGFDelZCR3RaY3k4R3E3RU9Qdk02ZlRZTnE2QUZVNNIBgAFBVV95cUxOSUNVdURFdmZoUG53THR6OUZURm0xM0Fqa1c5X19ocHUyWVpKaWlOeTZzMk4yWFRVUUlNYTljWHZZdHZRaFVQcUdtTHhNdDFlYUpkRW00TEtoYjd3TlZzODA0SkFvLUJqMEk1TFNiRTZOM01LYmdqU3VqMVpUWTZlaA?oc=5",
+    "date": "Fri, 18 Dec 2026 08:00:00 GMT",
+    "source": "ｄメニューニュース"
+   },
+   {
+    "title": "KEY TO LIT・Juice=Juice・小林幸子ら出演「ノンストップ!歌謡祭」5日間のスタジオ生パフォーマンス (2026年12月18日掲載) - ライブドアニュース",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50SFFxSDZGd3daUXpKbUc2bXEtX25lUFdGeVVWZ09JODNIb3RWUG9zTF9pYnJseUJhbzJKeXNJeUl5R0Itb1d3dnVYa1VkeV9rYk53NWpYbVh5UVRpZVE?oc=5",
+    "date": "Fri, 18 Dec 2026 08:00:00 GMT",
+    "source": "ライブドアニュース"
    }
   ],
   "ini": [
@@ -388,7 +341,7 @@
     "source": "山陽新聞"
    },
    {
-    "title": "「発表!今年イチバン聴いた歌 ~年間ミュージックアワード2026~」全出演アーティストのタイムテーブルを発表!新たな特別企画の情報も|発表!今年イチバン聴いた歌 年間ミュージックアワード2026 - 日本テレビ",
+    "title": "「発表!今年イチバン聴いた歌 ~年間ミュージックアワード2026~」全出演アーティストのタイムテーブルを発表!新たな特別企画の情報も|発表!今年イチバン聴いた歌 年間ミュージックアワード2026|日本テレビ - 日本テレビ",
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LeTB3RGN0SkN4U1o0ajZ3RFpEM0hSRkQxSHlCWHNCWVdpTmhYZzdEMWlWMW9sUUVKVWhnakFCb01GWE9XY3phV3U0TzBOX0YxVnhiS3NvTnJtblBHdjdUTHRUT3FlU0lBd1dhN0FjN0dteWlKQ2tZ?oc=5",
     "date": "Wed, 23 Dec 2026 20:00:00 GMT",
     "source": "日本テレビ"
@@ -407,8 +360,8 @@
    },
    {
     "title": "8・31『CDTVライブ!ライブ!』出演アーティスト発表 BE:FIRST、INI、NCT WISH、TXT、MAZZELら【歌唱曲一覧】 - 山陽新聞",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3c0RNdXY4aTRFZ1gteUMwQ2p2OHZmcnJhTUU4dktPSkJWYnN1UzR3VFhWcGVDV1ZVY04zT2V4dDg0V0tGdkktWTBHXzNDUnVNTV93UHhxTnVZMEpmd0FZVThYVTZmT3Nk?oc=5",
-    "date": "Sun, 27 Dec 2026 18:50:02 GMT",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtSWhsMFI2WlhKazBzXzVmSVV3SVh2OThJVXd1YTVjT0Nrckc4OXQ0VFZPTWtHTU53S0FzRWo1d0ZzTjFITmRERVhHZkVFRGtkel80RThBanFNXzE5V3UxRDBCWHFTREdhMk9GbFlEUUdyN2hNczU4OFRzSnBoXzQ?oc=5",
+    "date": "Mon, 28 Dec 2026 19:42:08 GMT",
     "source": "山陽新聞"
    },
    {
@@ -416,12 +369,6 @@
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LUWxic0JFVWRPVWxmUzV0bUd3aGhPM0hINFNMWThhWlNnWXM0VHJLY2FoTExqX194UWg3ekUzQ2gwc1RzMFhNRWZvUEUwcFdVeFdjS0VJa1h2c0E?oc=5",
     "date": "Fri, 18 Dec 2026 08:00:00 GMT",
     "source": "オリコンニュース"
-   },
-   {
-    "title": "INI、=LOVE、EBiDAN、CUTIE STREET、TXTが『Venue101』出演 総勢49人で“夏の思い出”披露 - 山陽新聞",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GTjFLajlkTlJqa3F5cGp2LVc4WThxNmdOZ1piTnJVSklMaTdyaW1pY0hzNDZHdEppeFJtVENYZ05uTmwyMFJmM2FRcXN0ZlRoWnJFSGw1dWZlUEJrdnRZUmdVZlVfX1k?oc=5",
-    "date": "Thu, 31 Dec 2026 04:29:16 GMT",
-    "source": "山陽新聞"
    },
    {
     "title": "INI・佐野雄大&高塚大夢、サッカー元日本代表と対決へ 『THE GAME CENTER -FOOTBALL DREAM MATCH』出演決定 - 山陽新聞",
@@ -465,13 +412,13 @@
   {
    "name": "Gガイド 番組表（札幌 地上波）",
    "ok": true,
-   "count": 1924,
+   "count": 1976,
    "note": "8/8日分"
   },
   {
    "name": "Gガイド 番組表（BS）",
    "ok": true,
-   "count": 5018,
+   "count": 5012,
    "note": "8/8日分"
   },
   {
@@ -501,7 +448,7 @@
   {
    "name": "番組公式：CDTVライブ!ライブ!",
    "ok": true,
-   "count": 3,
+   "count": 1,
    "note": ""
   },
   {
@@ -555,7 +502,7 @@
   {
    "name": "Gガイド 番組詳細",
    "ok": true,
-   "count": 75,
+   "count": 63,
    "note": ""
   },
   {
@@ -573,7 +520,7 @@
   {
    "name": "ニュース（INI）",
    "ok": true,
-   "count": 13,
+   "count": 12,
    "note": ""
   }
  ],
