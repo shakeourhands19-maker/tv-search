@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T19:53:46.370338+09:00",
+ "updated_at": "2027-01-02T02:18:33.443541+09:00",
  "artists": [
   {
    "id": "mei",
@@ -54,7 +54,7 @@
    "station": null,
    "start": null,
    "end": null,
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "url": "https://www.tbs.co.jp/cdtv_livelive/",
    "terms": [
     "INI"
@@ -151,14 +151,20 @@
  "news": {
   "mei": [
    {
+    "title": "ME:I、〈COUNTDOWN JAPAN 26/27〉に出演 新曲「Bestie」のダンスを初披露 - CDJournal.com",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BeXdaeUhncXBwYmVqVmdqLWVsNzVZWmt6U3JkZFJMTHJKRmVsY0E2UDd0RVBHU1Z2MzdvUFhQUGEyVlBfM3VKYmVvd3o0VUpQSmprbW04anZ5Zw?oc=5",
+    "date": "Wed, 30 Dec 2026 10:23:00 GMT",
+    "source": "CDJournal.com"
+   },
+   {
     "title": "ME:I、『テレ朝ドリフェス2026』に初出演 新曲「Rock & Roll Pretty」では特効演出も - 山陽新聞",
     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iOWVQM2gtWUdjOHItOWNoTlcwVGNTWGNuWDRtSmV6eTRZM0paeHBDRUtkbTdaYTU0bmwzQ2VuSUJCZnRCMXlaNkxmMXdZcnZJQmtJcU5saENGQUU2SVc2eG8zWDVZVlZ2WS11cERRUmJOdjg?oc=5",
     "date": "Sun, 27 Dec 2026 15:49:15 GMT",
     "source": "山陽新聞"
    },
    {
-    "title": "ME:I、〈COUNTDOWN JAPAN 26/27〉に出演 新曲「Bestie」のダンスを初披露(CDJournal) - Yahoo!ニュース",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50TmFaMVFuaWpHbEx3R1ZJT2NfNFFwT3BSTXlhelJUWm52ZDZpQjlKZlkzVW00VVVpRjFoSEFNNU5vMS1ydWZDNklCZmRYQmFkNVZOcjN3eFVPMmpPeW9rSUxheTNWWVowa1BrWm5Makw0UjRaUHVRQlVhRGtuMTg?oc=5",
+    "title": "ME:I、〈COUNTDOWN JAPAN 26/27〉に出演 新曲「Bestie」のダンスを初披露 (CDJournal) - Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTXpPVVNuOE9lU2tOOE92b2p1QU9vX1NJUXoyeGhEYmQ2Y0QwQnFXeHF1Ny1PcHZadjl6UFRDdm1XQXBseEFSUm0wSDNfMHdnelRJWmliS1lWU3dURUxJSnh3TVpUSTBLM3pvM2VwVnh4aGxDV21LLWh3cDd3V0xLd1k2UVFTdmlwV0JtdXJB?oc=5",
     "date": "Wed, 30 Dec 2026 10:32:11 GMT",
     "source": "Yahoo!ニュース"
    },
@@ -181,16 +187,16 @@
     "source": "TBSテレビ"
    },
    {
-    "title": "【イベントレポ】「PRODUCE 101 JAPAN THE GIRLS」発ガールズグループ ME:I(ミーアイ)、「COUNTDOWN JAPAN 26/27」に出演!2026年を締めくくるクール&キュート―「2026年も1年間ありがとう」 - 韓スタ!",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ZY1hMeS1VU2JLbEFtelpfWmlUN004RzBvTHQwdjJNTS01RHBvSXROOUQxenRSckt4QmlvVnE3WDNGdld3NFRyQU13?oc=5",
-    "date": "Wed, 30 Dec 2026 10:53:08 GMT",
-    "source": "韓スタ！"
-   },
-   {
     "title": "ME:I、“CDJ”で新曲「Bestie」ダンス初披露 全9曲で2026年最後のフェスを締めくくる - WEBザテレビジョン",
     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wY2kzRThUR08xY003eXVUWlFIVTQwT0hDaFpxUjZJTlNQd2FsTno5eTRmZThicDVhRzRjQkZpYm9Ua2FNYXFhaG5FYWpHZw?oc=5",
     "date": "Wed, 30 Dec 2026 12:16:00 GMT",
     "source": "WEBザテレビジョン"
+   },
+   {
+    "title": "【イベントレポ】「PRODUCE 101 JAPAN THE GIRLS」発ガールズグループ ME:I(ミーアイ)、「COUNTDOWN JAPAN 26/27」に出演!2026年を締めくくるクール&キュート―「2026年も1年間ありがとう」 - 韓スタ!",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ZY1hMeS1VU2JLbEFtelpfWmlUN004RzBvTHQwdjJNTS01RHBvSXROOUQxenRSckt4QmlvVnE3WDNGdld3NFRyQU13?oc=5",
+    "date": "Wed, 30 Dec 2026 10:53:08 GMT",
+    "source": "韓スタ！"
    },
    {
     "title": "「CDTVライブ!ライブ!年越しFes.」出演者は=LOVE、KEY TO LIT、HANA、ミセス、M!LKら70組以上 - ナタリー",
@@ -203,12 +209,6 @@
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzRjhBWWNYQm5ad01oMmM4ZTFwUnpzM1Vjc0w0NzI3aHJtWmNnZEFFT1RZaUl0UXpMZUQxU1JhR1E1eUFVX041WkFETWgtWFlPdDBCcTV0STFUQ2xBWndfTTlOUjFmeGs?oc=5",
     "date": "Tue, 29 Dec 2026 18:02:40 GMT",
     "source": "山陽新聞"
-   },
-   {
-    "title": "ME:I、〈COUNTDOWN JAPAN 26/27〉に出演 新曲「Bestie」のダンスを初披露 (CDJournal) - Yahoo!ニュース",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTXpPVVNuOE9lU2tOOE92b2p1QU9vX1NJUXoyeGhEYmQ2Y0QwQnFXeHF1Ny1PcHZadjl6UFRDdm1XQXBseEFSUm0wSDNfMHdnelRJWmliS1lWU3dURUxJSnh3TVpUSTBLM3pvM2VwVnh4aGxDV21LLWh3cDd3V0xLd1k2UVFTdmlwV0JtdXJB?oc=5",
-    "date": "Wed, 30 Dec 2026 10:32:11 GMT",
-    "source": "Yahoo!ニュース"
    },
    {
     "title": "ME:Iが新曲「Rock & Roll Pretty」の特効演出や360度ステージでKアリーナ横浜を魅了 - WEBザテレビジョン",
@@ -243,16 +243,16 @@
   ],
   "juicejuice": [
    {
-    "title": "Juice=Juice江端妃咲、体調不良できょう16日のコンサート欠席を発表 あす17日の出演は改めて案内 - 山陽新聞",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DOWI5bjV4XzFmUVFYMFdNVjBLc2VQMnNyNEhFRkFYSUYzOFNZT0FCRXJzZ1VZa1dsWkhHaXk4MTF6SmdMcFlhNHotbGN5MVh1OUE?oc=5",
-    "date": "Wed, 30 Dec 2026 21:01:08 GMT",
-    "source": "山陽新聞"
-   },
-   {
     "title": "KO1KEYZ・Juice=Juiceら「プレミアMelodiX!スペシャル2027」出演 活動終了控える超ときめき宣伝部は「きみと青春」地上波初披露 - モデルプレス",
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mV2h3b1hmb3NNTFVKRnZ0MWVKZUlUaWJjY1J5R1pxUkltS21uZ1FNeWN0aml0VDhwM013aVdhamF2LU01WDE5OFF4RdIBR0FVX3lxTE1uelh0TDVWYkM1RzdFNXdrUERHLWZNN1JWcGR1bzFYcFdqM2MtLUlXb05hX1RtTUdQcktKa0d0elNTSzRoSzQw?oc=5",
     "date": "Mon, 28 Dec 2026 00:00:00 GMT",
     "source": "モデルプレス"
+   },
+   {
+    "title": "Juice=Juice江端妃咲、体調不良できょう16日のコンサート欠席を発表 あす17日の出演は改めて案内 - 山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DOWI5bjV4XzFmUVFYMFdNVjBLc2VQMnNyNEhFRkFYSUYzOFNZT0FCRXJzZ1VZa1dsWkhHaXk4MTF6SmdMcFlhNHotbGN5MVh1OUE?oc=5",
+    "date": "Wed, 30 Dec 2026 21:01:08 GMT",
+    "source": "山陽新聞"
    },
    {
     "title": "TBS安住アナ、生放送での“台本なし”対応 Juice=Juiceの井上玲音が感激 - オリコンニュース",
@@ -275,8 +275,14 @@
    {
     "title": "KO1KEYZ・Juice=Juiceら「プレミアMelodiX!スペシャル2027」出演 活動終了控える超ときめき宣伝部は「きみと青春」地上波初披露 (モデルプレス) - Yahoo!ニュース",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT2Q1cnN0X0c0STBHSkJvX05jVXhZWWljOVo2ejE1OW52UmlRalROQkhNeFNKdVNFV0x2a2gwNGs2QXh4dDZ6c1hSTjRINjkxVFZpWkkzY2dPU2E1ak1tZk5ScEtrNnhaYkdPLVVhTGR1UzFfbjBaOGNTWjNFRDc4LVNORjh2VEUzaGVQY3Z3?oc=5",
-    "date": "Mon, 28 Dec 2026 00:24:33 GMT",
+    "date": "Mon, 28 Dec 2026 00:00:04 GMT",
     "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "関連写真 | TBS安住アナ、生放送での“台本なし”対応 Juice=Juiceの井上玲音が感激 - オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zbjJGNE1wc0xIcTBUXzlleS14ZktremJOd3pYTkJVU1dyNnlfQ2JwVGJqRDZla1ZVekN4TDNlZ1BfRldOYWNRdWdGUlZfWnpURm4yUDVLb2NpYjhZNk5qelNsODlqWkNjWnc?oc=5",
+    "date": "Thu, 31 Dec 2026 02:42:00 GMT",
+    "source": "オリコンニュース"
    },
    {
     "title": "Juice=Juiceは何時から? 話題の「盛れ!ミ・アモーレ」を生披露【Mステスーパーライブ2026】(映画チャンネル) - Yahoo!ニュース",
@@ -291,16 +297,16 @@
     "source": "Yahoo!ニュース"
    },
    {
-    "title": "“アイドルがアイドルを褒める”番組、関西で4週連続放送 Juice=Juice、SWEET STEADY、いぎなり東北産、OCHA NORMA【出演一覧】 - 山陽新聞",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDeDg0cnVkNXNPQ3dWbldjVjAxQnVBTDdqUW90dm1qWTVJYWltWWNhRjluU0ZDb2NJY1RtV2tTWlNadGtEeGhWOFRQc3pMRlMxQ1kza2h5Z2c4MTBsSmc?oc=5",
-    "date": "Thu, 31 Dec 2026 17:48:01 GMT",
-    "source": "山陽新聞"
-   },
-   {
     "title": "「日本レコード大賞」生放送、ハロプロ2名が出演見合わせ(音楽ナタリー) - Yahoo!ニュース",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xRDVkMmRqWUFqZ2xnQkFIZlJSNjlZelQ1MC1ZUUxEYmVoMnZIcHBJSlMxblpqN2gySmF2OXREdVdWanctXzVoVFM4dF8wVUhPQTJUT0pydDBZWWlFWmQxRF9XMTR6a0tqNEFMTVlCZnNNMkVDUU0wNGNVN2JQY28?oc=5",
     "date": "Tue, 29 Dec 2026 15:00:26 GMT",
     "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "“アイドルがアイドルを褒める”番組、関西で4週連続放送 Juice=Juice、SWEET STEADY、いぎなり東北産、OCHA NORMA【出演一覧】 - 山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDeDg0cnVkNXNPQ3dWbldjVjAxQnVBTDdqUW90dm1qWTVJYWltWWNhRjluU0ZDb2NJY1RtV2tTWlNadGtEeGhWOFRQc3pMRlMxQ1kza2h5Z2c4MTBsSmc?oc=5",
+    "date": "Thu, 31 Dec 2026 17:48:01 GMT",
+    "source": "山陽新聞"
    },
    {
     "title": "KO1KEYZ・Juice=Juiceら「プレミアMelodiX!スペシャル2027」出演 活動終了控える超ときめき宣伝部は「きみと青春」地上波初披露 - ライブドアニュース",
@@ -325,12 +331,6 @@
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNdlBXN0FZb3RHc1duQ2FQSjlYdFlINjRwdFphQlV6S2d4bVdSNEk0aVFsWDUyQkhsTzRiVExZSW9DZVBWakkxM0RxZFl4VlFYay11czVQdDlwUUk?oc=5",
     "date": "Thu, 24 Dec 2026 23:30:00 GMT",
     "source": "オリコンニュース"
-   },
-   {
-    "title": "『LuckyFes'26』ABEMAで過去最多61組を無料独占生中継 西川貴教、FRUITS ZIPPER、ILLIT、NiziU、NEWS、Juice=Juiceら出演 - 山陽新聞",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tSjBEVnppY3pyS0NMbXNUei1lYjJOSHdOZWoyaDNUdmZLN0RiRWJ4dXg5Z0ZKNjNoMWlZaVJaMGZyUVI4U3k2VlBHVEJDQ3ptY2pwUTQ2VmhjTXlh?oc=5",
-    "date": "Sun, 27 Dec 2026 19:12:47 GMT",
-    "source": "山陽新聞"
    }
   ],
   "ini": [
@@ -348,9 +348,15 @@
    },
    {
     "title": "8・31『CDTVライブ!ライブ!』出演アーティスト発表 BE:FIRST、INI、NCT WISH、TXT、MAZZELら【歌唱曲一覧】 - 山陽新聞",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtSWhsMFI2WlhKazBzXzVmSVV3SVh2OThJVXd1YTVjT0Nrckc4OXQ0VFZPTWtHTU53S0FzRWo1d0ZzTjFITmRERVhHZkVFRGtkel80RThBanFNXzE5V3UxRDBCWHFTREdhMk9GbFlEUUdyN2hNczU4OFRzSnBoXzQ?oc=5",
-    "date": "Mon, 28 Dec 2026 19:42:08 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3c0RNdXY4aTRFZ1gteUMwQ2p2OHZmcnJhTUU4dktPSkJWYnN1UzR3VFhWcGVDV1ZVY04zT2V4dDg0V0tGdkktWTBHXzNDUnVNTV93UHhxTnVZMEpmd0FZVThYVTZmT3Nk?oc=5",
+    "date": "Thu, 31 Dec 2026 01:33:16 GMT",
     "source": "山陽新聞"
+   },
+   {
+    "title": "『Mステ SUPER LIVE 2026』タイムテーブル公開 豪華60組が出演&6時間40分生放送【全アーティスト出演時間】 - オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zR09aV2h1blhWV0E0UUZCbFY1YXgyVUtvT1ZqbWtWTC1mM2FWWVMxZnVRUktYSmJzXzd4alpWbGpfY2RXMUowVV80TXVPdkhuVXFfUkZCd2VZUDg?oc=5",
+    "date": "Thu, 24 Dec 2026 23:30:00 GMT",
+    "source": "オリコンニュース"
    },
    {
     "title": "INI、=LOVE、EBiDAN、CUTIE STREET、TXTが『Venue101』出演 総勢49人で“夏の思い出”披露 - 山陽新聞",
@@ -376,13 +382,13 @@
   {
    "name": "Gガイド 番組表（札幌 地上波）",
    "ok": true,
-   "count": 1977,
+   "count": 2048,
    "note": "8/8日分"
   },
   {
    "name": "Gガイド 番組表（BS）",
    "ok": true,
-   "count": 5012,
+   "count": 5154,
    "note": "8/8日分"
   },
   {
@@ -405,7 +411,7 @@
   },
   {
    "name": "番組公式：ミュージックステーション",
-   "ok": false,
+   "ok": true,
    "count": 0,
    "note": ""
   },
@@ -466,7 +472,7 @@
   {
    "name": "Gガイド 番組詳細",
    "ok": true,
-   "count": 62,
+   "count": 66,
    "note": ""
   },
   {
@@ -484,7 +490,7 @@
   {
    "name": "ニュース（INI）",
    "ok": true,
-   "count": 6,
+   "count": 7,
    "note": ""
   }
  ],
