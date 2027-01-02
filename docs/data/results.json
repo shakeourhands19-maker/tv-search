@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T19:09:08.213578+09:00",
+ "updated_at": "2027-01-03T01:12:13.086785+09:00",
  "artists": [
   {
    "id": "mei",
@@ -47,27 +47,6 @@
  ],
  "items": [
   {
-   "artist": "ini",
-   "status": "show_site",
-   "title": "CDTVライブ!ライブ!",
-   "desc": "",
-   "station": null,
-   "start": null,
-   "end": null,
-   "date": "2027-01-02",
-   "url": "https://www.tbs.co.jp/cdtv_livelive/",
-   "terms": [
-    "INI"
-   ],
-   "sources": [
-    "番組公式サイト"
-   ],
-   "band": "地上波",
-   "notes": [
-    "「CDTVライブ!ライブ!」公式サイトに名前あり（どの回かは公式サイトで確認を）。札幌の番組表に該当回が見つかりません"
-   ]
-  },
-  {
    "artist": "juicejuice",
    "status": "sapporo",
    "title": "MelodiX!新春スペシャル★MAZZEL/のん/KO1KEYZ/緑黄色社会/ROIROM/とき宣字",
@@ -105,6 +84,27 @@
    "band": "地上波",
    "notes": [
     "東京での放送日時。札幌の番組表ではまだ確認できていません（時差放送・未放送の可能性）"
+   ]
+  },
+  {
+   "artist": "ini",
+   "status": "show_site",
+   "title": "CDTVライブ!ライブ!",
+   "desc": "",
+   "station": null,
+   "start": null,
+   "end": null,
+   "date": "2027-01-03",
+   "url": "https://www.tbs.co.jp/cdtv_livelive/",
+   "terms": [
+    "INI"
+   ],
+   "sources": [
+    "番組公式サイト"
+   ],
+   "band": "地上波",
+   "notes": [
+    "「CDTVライブ!ライブ!」公式サイトに名前あり（どの回かは公式サイトで確認を）。札幌の番組表に該当回が見つかりません"
    ]
   },
   {
@@ -181,16 +181,16 @@
     "source": "OTOTOY"
    },
    {
-    "title": "【イベントレポ】「PRODUCE 101 JAPAN THE GIRLS」発ガールズグループ ME:I(ミーアイ)、「COUNTDOWN JAPAN 26/27」に出演!2026年を締めくくるクール&キュート―「2026年も1年間ありがとう」 - 韓スタ!",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ZY1hMeS1VU2JLbEFtelpfWmlUN004RzBvTHQwdjJNTS01RHBvSXROOUQxenRSckt4QmlvVnE3WDNGdld3NFRyQU13?oc=5",
-    "date": "Wed, 30 Dec 2026 10:53:08 GMT",
-    "source": "韓スタ！"
-   },
-   {
     "title": "「CDTVライブ!ライブ!年越しFes.」出演者は=LOVE、KEY TO LIT、HANA、ミセス、M!LKら70組以上 - ナタリー",
     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zWklhbmVnZ1NITXFmemU0SS1rcXNiSEpaRDN0ZXhYZjR2YTlfNDgtV0hkWXNRNjhNRzBMT09hNVIyempyeFdjU1NrM2M?oc=5",
     "date": "Mon, 21 Dec 2026 08:00:00 GMT",
     "source": "ナタリー"
+   },
+   {
+    "title": "【イベントレポ】「PRODUCE 101 JAPAN THE GIRLS」発ガールズグループ ME:I(ミーアイ)、「COUNTDOWN JAPAN 26/27」に出演!2026年を締めくくるクール&キュート―「2026年も1年間ありがとう」 - 韓スタ!",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ZY1hMeS1VU2JLbEFtelpfWmlUN004RzBvTHQwdjJNTS01RHBvSXROOUQxenRSckt4QmlvVnE3WDNGdld3NFRyQU13?oc=5",
+    "date": "Wed, 30 Dec 2026 10:53:08 GMT",
+    "source": "韓スタ！"
    },
    {
     "title": "ME:I、“CDJ”で新曲「Bestie」ダンス初披露 全9曲で2026年最後のフェスを締めくくる - WEBザテレビジョン",
@@ -199,21 +199,15 @@
     "source": "WEBザテレビジョン"
    },
    {
-    "title": "ME:I、〈COUNTDOWN JAPAN 26/27〉に出演 新曲「Bestie」のダンスを初披露 - au Webポータル",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jV0JtcUVwQzcwQ1ZUb3oyOENqOEZzYkNGczYtSHVQdUhRQ1hfZHR6VVVJOXlCTmdTdC1NOEJMa01HWEVfQ2FEbUpkdHQzTEFPSU9mbWpKYmFKeHpybGhCNkd4TTNDN2s3aEJGN0ZR?oc=5",
-    "date": "Wed, 30 Dec 2026 10:26:36 GMT",
-    "source": "au Webポータル"
-   },
-   {
     "title": "ME:I、『テレ朝ドリフェス2026』に初出演 新曲「Rock & Roll Pretty」では特効演出も - 山陽新聞",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzRjhBWWNYQm5ad01oMmM4ZTFwUnpzM1Vjc0w0NzI3aHJtWmNnZEFFT1RZaUl0UXpMZUQxU1JhR1E1eUFVX041WkFETWgtWFlPdDBCcTV0STFUQ2xBWndfTTlOUjFmeGs?oc=5",
     "date": "Tue, 29 Dec 2026 18:02:40 GMT",
     "source": "山陽新聞"
    },
    {
-    "title": "ME:I、『LuckyFes’26』初出演 新曲「FLUTE」をパワフルに披露 - 山陽新聞",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwZnhFc1dWQlhiYlBSdE9UczZwVmd6b2psQjRfangtQ2ZFcVAyOVRYMGNwblI4Zlo2RnBraFphdGFtUGl4bEstajhobDFXQjdqbTd5am15OTVXQ3p2MUFmbkN2aUJRelk?oc=5",
-    "date": "Fri, 01 Jan 2027 15:22:18 GMT",
+    "title": "元ME:I・佐々木心菜、MV初出演「楽しく撮影することができました」【コメント全文】 - 山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aUTBxY0YyaXpnNnhQVEg0RlNKb1hqTHdpdkVKMGM0Z0xXMnRkQzB5UW9uYVJuNkVmY04tc2c3SmNWenlIaUs3dGlleXJsRXNrOEE?oc=5",
+    "date": "Sat, 02 Jan 2027 02:56:53 GMT",
     "source": "山陽新聞"
    },
    {
@@ -223,9 +217,9 @@
     "source": "Yahoo!ニュース"
    },
    {
-    "title": "元ME:I・佐々木心菜、MV初出演「楽しく撮影することができました」【コメント全文】 - 山陽新聞",
-    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOWjRqb3k1a0E0UWpfS2oxbGplZG5UTG1xcW1XVFZCX3FHdzhRd0NmZjhiLXBfWTJ4TUgzRktESnBGMzNSQXV0Y2tsYjRxNTN2eU9ZM3RXX01fWUtjSmJjdWRYMXdQMWV1QUlpYXNVSGNwZVBBR2M0b1JnOWk4bE1YbnpvRGFNNVk3Y1JvU042STU1dUJoMkZZQ3VkTzRDdEUwU3hLNk5UeThyVGN2WHFhZTNnWnBldjh1VmpDeFRCbFlHRk9zekozYU9fcGpKYV9VSE9sbjFuODJCOURlcXpUblBkUlFsY2F1ZE96UTdmMlVwUm5ZNkNlbWdDeDF6WUFOMmVFclgtWFZFVUFLUXE5U3JiRURianJzNll1dGlkU29Ka0JYcGV6Rlk4MHlXT2xUREVfanZIOHpzNXd2VGhDeWdDUVR3Q2JvR0k4aUZXM0taa0c2aXBSMkY5M19CUG8wTl8yTg?oc=5",
-    "date": "Sun, 27 Dec 2026 21:58:35 GMT",
+    "title": "ME:I、『LuckyFes’26』初出演 新曲「FLUTE」をパワフルに披露 - 山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwZnhFc1dWQlhiYlBSdE9UczZwVmd6b2psQjRfangtQ2ZFcVAyOVRYMGNwblI4Zlo2RnBraFphdGFtUGl4bEstajhobDFXQjdqbTd5am15OTVXQ3p2MUFmbkN2aUJRelk?oc=5",
+    "date": "Fri, 01 Jan 2027 15:22:18 GMT",
     "source": "山陽新聞"
    },
    {
@@ -233,6 +227,12 @@
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMGR4LUNQel9aX2lGb3pOd19xa0lfa29GVDItbUY1X0ZVQVl1MVZRS1Nyb0toWWozYmtxeVFTbER6bFp0REZnM2ZoZUw4cVlNYmtrX09mQ2lrX2NxaU1UTHRISHZsVndVeEdwNlVLLVVUZUV4dzVkbG5pV0dfTmxMY2EtcDVnZw?oc=5",
     "date": "Tue, 29 Dec 2026 21:21:15 GMT",
     "source": "山陽新聞"
+   },
+   {
+    "title": "ME:I、〈COUNTDOWN JAPAN 26/27〉に出演 新曲「Bestie」のダンスを初披露 - au Webポータル",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jV0JtcUVwQzcwQ1ZUb3oyOENqOEZzYkNGczYtSHVQdUhRQ1hfZHR6VVVJOXlCTmdTdC1NOEJMa01HWEVfQ2FEbUpkdHQzTEFPSU9mbWpKYmFKeHpybGhCNkd4TTNDN2s3aEJGN0ZR?oc=5",
+    "date": "Wed, 30 Dec 2026 10:26:36 GMT",
+    "source": "au Webポータル"
    },
    {
     "title": "『FNS歌謡祭』出演者情報で訂正・謝罪 ポルノグラフィティ5年ぶり→10年ぶり出演【出演者一覧】 - 山陽新聞",
@@ -341,7 +341,7 @@
     "source": "山陽新聞"
    },
    {
-    "title": "「発表!今年イチバン聴いた歌 ~年間ミュージックアワード2026~」全出演アーティストのタイムテーブルを発表!新たな特別企画の情報も|発表!今年イチバン聴いた歌 年間ミュージックアワード2026|日本テレビ - 日本テレビ",
+    "title": "「発表!今年イチバン聴いた歌 ~年間ミュージックアワード2026~」全出演アーティストのタイムテーブルを発表!新たな特別企画の情報も|発表!今年イチバン聴いた歌 年間ミュージックアワード2026 - 日本テレビ",
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LeTB3RGN0SkN4U1o0ajZ3RFpEM0hSRkQxSHlCWHNCWVdpTmhYZzdEMWlWMW9sUUVKVWhnakFCb01GWE9XY3phV3U0TzBOX0YxVnhiS3NvTnJtblBHdjdUTHRUT3FlU0lBd1dhN0FjN0dteWlKQ2tZ?oc=5",
     "date": "Thu, 24 Dec 2026 08:00:00 GMT",
     "source": "日本テレビ"
@@ -376,13 +376,13 @@
   {
    "name": "Gガイド 番組表（札幌 地上波）",
    "ok": true,
-   "count": 2109,
+   "count": 2178,
    "note": "8/8日分"
   },
   {
    "name": "Gガイド 番組表（BS）",
    "ok": true,
-   "count": 5156,
+   "count": 5282,
    "note": "8/8日分"
   },
   {
@@ -466,7 +466,7 @@
   {
    "name": "Gガイド 番組詳細",
    "ok": true,
-   "count": 67,
+   "count": 70,
    "note": ""
   },
   {
